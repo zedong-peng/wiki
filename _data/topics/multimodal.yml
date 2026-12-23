@@ -1,0 +1,46 @@
+# Multimodal: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Long video"
+  zh: "长视频"
+  note_en: "Keep fewer visual tokens, so that hours of video fit."
+  note_zh: "减少视觉 token，让很长的视频放得下。"
+  items:
+    - id: "moviechat-2023"
+      title: "MovieChat: From Dense Token to Sparse Memory for Long Video Understanding"
+      authors: ["Enxin Song", "Wenhao Chai", "Guanhong Wang", "Yucheng Zhang", "Haoyang Zhou", "Feiyang Wu", "Haozhe Chi", "Xun Guo", "Tian Ye", "Yanting Zhang", "Yan Lu", "Jenq-Neng Hwang", "Gaoang Wang"]
+      year: 2023
+      venue: "CVPR 2024"
+      url: "https://arxiv.org/abs/2307.16449"
+      code: "https://github.com/wenhaochai/MovieChat"
+    - id: "moviechat-plus-2024"
+      title: "MovieChat+: Question-aware Sparse Memory for Long Video Question Answering"
+      authors: ["Enxin Song", "Wenhao Chai", "Tian Ye", "Jenq-Neng Hwang", "Xi Li", "Gaoang Wang"]
+      year: 2024
+      venue: "IEEE TPAMI"
+      url: "https://arxiv.org/abs/2404.17176"
+    - id: "auroracap-2024"
+      title: "AuroraCap: Efficient, Performant Video Detailed Captioning and a New Benchmark"
+      authors: ["Wenhao Chai", "Enxin Song", "Yilun Du", "Chenlin Meng", "Vashisht Madhavan", "Omer Bar-Tal", "Jenq-Neng Hwang", "Saining Xie", "Christopher D. Manning"]
+      year: 2024
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2410.03051"
+      code: "https://github.com/wenhaochai/aurora"
+- en: "Efficient image encoding"
+  zh: "高效图像编码"
+  items:
+    - id: "fastvlm-2025"
+      title: "FastVLM: Efficient Vision Encoding for Vision Language Models"
+      authors: ["Pavan Kumar Anasosalu Vasu", "Fartash Faghri", "Chun-Liang Li", "Cem Koc", "Nate True", "Albert Antony", "Gokul Santhanam", "James Gabriel", "Peter Grasch", "Oncel Tuzel", "Hadi Pouransari"]
+      year: 2024
+      venue: "CVPR 2025"
+      url: "https://arxiv.org/abs/2412.13303"
+      code: "https://github.com/apple-aiml-research/ml-fastvlm"
+- en: "Are the benchmarks sound"
+  zh: "评测可不可靠"
+  items:
+    - id: "video-index-2026"
+      title: "Video-Index: A Curated Meta-Benchmark for Video Understanding"
+      authors: ["Enxin Song", "Yinuo Xu", "Shusheng Yang", "Wenhao Chai", "Jiatao Gu"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.00960"
+      code: "https://github.com/Espere-1119-Song/Video-Index"

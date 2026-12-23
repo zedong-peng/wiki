@@ -13,7 +13,7 @@ layout: default
         {% for w in s.items %}
           <li>
             {% if w.page %}<a class="w-name" href="{{ page.url | append: w.page | append: '/' | relative_url }}">{{ w.title }}</a>{% else %}<a class="w-name w-out" href="{{ w.url }}">{{ w.title }}</a>{% endif %}
-            <span class="w-meta">{{ w.authors[0] }}{% if w.authors.size > 1 %}{% if zh %} 等{% else %} et al.{% endif %}{% endif %} · {{ w.year }}{% unless w.venue == 'arXiv' %} · {{ w.venue }}{% endunless %}{% if w.code %} · <a href="{{ w.code }}">{% if zh %}代码{% else %}code{% endif %}</a>{% endif %}</span>
+            {% assign year = w.year | append: "" %}<span class="w-meta">{% if w.aka %}{{ w.aka }} · {% endif %}{{ w.authors[0] }}{% if w.authors.size > 1 %}{% if zh %} 等{% else %} et al.{% endif %}{% endif %}{% unless w.venue contains year %} · {{ year }}{% endunless %}{% unless w.venue == 'arXiv' or w.venue == '' %} · {{ w.venue }}{% endunless %}{% if w.code %} · <a href="{{ w.code }}">{% if zh %}代码{% else %}code{% endif %}</a>{% endif %}</span>
           </li>
         {% endfor %}
       </ul>

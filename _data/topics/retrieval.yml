@@ -1,0 +1,187 @@
+# Retrieval: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Retrievers"
+  zh: "检索模型"
+  items:
+    - id: "dpr-2020"
+      title: "Dense Passage Retrieval for Open-Domain Question Answering"
+      aka: "DPR"
+      authors: ["Vladimir Karpukhin", "Barlas Oğuz", "Sewon Min", "Patrick Lewis", "Ledell Wu", "Sergey Edunov", "Danqi Chen", "Wen-tau Yih"]
+      year: 2020
+      venue: "EMNLP 2020"
+      url: "https://arxiv.org/abs/2004.04906"
+      code: "https://github.com/facebookresearch/DPR"
+    - id: "colbert-2020"
+      title: "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT"
+      authors: ["Omar Khattab", "Matei Zaharia"]
+      year: 2020
+      venue: "SIGIR 2020"
+      url: "https://arxiv.org/abs/2004.12832"
+      code: "https://github.com/stanford-futuredata/ColBERT"
+    - id: "splade-v2-2021"
+      title: "SPLADE v2: Sparse Lexical and Expansion Model for Information Retrieval"
+      authors: ["Thibault Formal", "Carlos Lassance", "Benjamin Piwowarski", "Stéphane Clinchant"]
+      year: 2021
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2109.10086"
+      code: "https://github.com/naver/splade"
+    - id: "tart-2023"
+      title: "Task-aware Retrieval with Instructions"
+      aka: "TART"
+      authors: ["Akari Asai", "Timo Schick", "Patrick Lewis", "Xilun Chen", "Gautier Izacard", "Sebastian Riedel", "Hannaneh Hajishirzi", "Wen-tau Yih"]
+      year: 2022
+      venue: "Findings of ACL 2023"
+      url: "https://arxiv.org/abs/2211.09260"
+      code: "https://github.com/facebookresearch/tart"
+- en: "Rewriting the query"
+  zh: "改写查询"
+  note_en: "Have a language model write what an answer might look like, then search with it."
+  note_zh: "先让语言模型写出答案可能的样子，再拿它去检索。"
+  items:
+    - id: "hyde-2023"
+      title: "Precise Zero-Shot Dense Retrieval without Relevance Labels"
+      aka: "HyDE"
+      authors: ["Luyu Gao", "Xueguang Ma", "Jimmy Lin", "Jamie Callan"]
+      year: 2022
+      venue: "ACL 2023"
+      url: "https://arxiv.org/abs/2212.10496"
+      code: "https://github.com/texttron/hyde"
+    - id: "query2doc-2023"
+      title: "Query2doc: Query Expansion with Large Language Models"
+      authors: ["Liang Wang", "Nan Yang", "Furu Wei"]
+      year: 2023
+      venue: "EMNLP"
+      url: "https://arxiv.org/abs/2303.07678"
+- en: "Retrieval interleaved with reasoning"
+  zh: "检索和推理交替进行"
+  note_en: "The model decides when to search again, and for what."
+  note_zh: "由模型决定什么时候再搜、搜什么。"
+  items:
+    - id: "ircot-2023"
+      title: "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions"
+      aka: "IRCoT"
+      authors: ["Harsh Trivedi", "Niranjan Balasubramanian", "Tushar Khot", "Ashish Sabharwal"]
+      year: 2022
+      venue: "ACL"
+      url: "https://arxiv.org/abs/2212.10509"
+      code: "https://github.com/StonyBrookNLP/ircot"
+    - id: "flare-2023"
+      title: "Active Retrieval Augmented Generation"
+      aka: "FLARE"
+      authors: ["Zhengbao Jiang", "Frank F. Xu", "Luyu Gao", "Zhiqing Sun", "Qian Liu", "Jane Dwivedi-Yu", "Yiming Yang", "Jamie Callan", "Graham Neubig"]
+      year: 2023
+      venue: "EMNLP"
+      url: "https://arxiv.org/abs/2305.06983"
+      code: "https://github.com/jzbjyb/FLARE"
+    - id: "iter-retgen-2023"
+      title: "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy"
+      aka: "Iter-RetGen"
+      authors: ["Zhihong Shao", "Yeyun Gong", "Yelong Shen", "Minlie Huang", "Nan Duan", "Weizhu Chen"]
+      year: 2023
+      venue: "EMNLP 2023"
+      url: "https://arxiv.org/abs/2305.15294"
+    - id: "self-rag-2024"
+      title: "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+      authors: ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2310.11511"
+      code: "https://github.com/AkariAsai/self-rag"
+    - id: "dsp-2022"
+      title: "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP"
+      aka: "DSP"
+      authors: ["Omar Khattab", "Keshav Santhanam", "Xiang Lisa Li", "David Hall", "Percy Liang", "Christopher Potts", "Matei Zaharia"]
+      year: 2022
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2212.14024"
+      code: "https://github.com/stanfordnlp/dspy"
+- en: "Graphs and global memory"
+  zh: "图结构与全局记忆"
+  note_en: "For questions whose evidence is spread over many documents."
+  note_zh: "用来回答证据分散在很多文档里的问题。"
+  items:
+    - id: "hipporag-2024"
+      title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for LLMs"
+      authors: ["Bernal Jiménez Gutiérrez", "Yiheng Shu", "Yu Gu", "Michihiro Yasunaga", "Yu Su"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2405.14831"
+      code: "https://github.com/OSU-NLP-Group/HippoRAG"
+    - id: "think-on-graph-2-2025"
+      title: "Think-on-Graph 2.0: Deep and Faithful Large Language Model Reasoning with Knowledge-guided Retrieval Augmented Generation"
+      authors: ["Shengjie Ma", "Chengjin Xu", "Xuhui Jiang", "Muzhi Li", "Huaren Qu", "Cehao Yang", "Jiaxin Mao", "Jian Guo"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2407.10805"
+      code: "https://github.com/DataArcTech/ToG-2"
+    - id: "memorag-2025"
+      title: "MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation"
+      authors: ["Hongjin Qian", "Zheng Liu", "Peitian Zhang", "Kelong Mao", "Defu Lian", "Zhicheng Dou", "Tiejun Huang"]
+      year: 2024
+      venue: "WWW 2025"
+      url: "https://arxiv.org/abs/2409.05591"
+      code: "https://github.com/qhjqhj00/MemoRAG"
+- en: "Benchmarks and diagnosis"
+  zh: "评测与诊断"
+  items:
+    - id: "beir-2021"
+      title: "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models"
+      authors: ["Nandan Thakur", "Nils Reimers", "Andreas Rücklé", "Abhishek Srivastava", "Iryna Gurevych"]
+      year: 2021
+      venue: "NeurIPS 2021"
+      url: "https://arxiv.org/abs/2104.08663"
+      code: "https://github.com/beir-cellar/beir"
+    - id: "bright-2025"
+      title: "BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval"
+      authors: ["Hongjin Su", "Howard Yen", "Mengzhou Xia", "Weijia Shi", "Niklas Muennighoff", "Han-yu Wang", "Haisu Liu", "Quan Shi", "Zachary S. Siegel", "Michael Tang", "Ruoxi Sun", "Jinsung Yoon", "Sercan O. Arik", "Danqi Chen", "Tao Yu"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2407.12883"
+      code: "https://github.com/xlang-ai/BRIGHT"
+    - id: "followir-2025"
+      title: "FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions"
+      authors: ["Orion Weller", "Benjamin Chang", "Sean MacAvaney", "Kyle Lo", "Arman Cohan", "Benjamin Van Durme", "Dawn Lawrie", "Luca Soldaini"]
+      year: 2024
+      venue: "NAACL 2025"
+      url: "https://arxiv.org/abs/2403.15246"
+      code: "https://github.com/orionw/FollowIR"
+    - id: "ragchecker-2024"
+      title: "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation"
+      authors: ["Dongyu Ru", "Lin Qiu", "Xiangkun Hu", "Tianhang Zhang", "Peng Shi", "Shuaichen Chang", "Jiayang Cheng", "Cunxiang Wang", "Shichao Sun", "Huanyu Li", "Zizhao Zhang", "Binjie Wang", "Jiarong Jiang", "Tong He", "Zhiguo Wang", "Pengfei Liu", "Yue Zhang", "Zheng Zhang"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2408.08067"
+      code: "https://github.com/amazon-science/RAGChecker"
+    - id: "codesearchnet-2019"
+      title: "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search"
+      authors: ["Hamel Husain", "Ho-Hsiang Wu", "Tiferet Gazit", "Miltiadis Allamanis", "Marc Brockschmidt"]
+      year: 2019
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/1909.09436"
+      code: "https://github.com/github/CodeSearchNet"
+    - id: "coir-2024"
+      title: "CoIR: A Comprehensive Benchmark for Code Information Retrieval Models"
+      authors: ["Xiangyang Li", "Kuicai Dong", "Yi Quan Lee", "Wei Xia", "Yichun Yin", "Hao Zhang", "Yong Liu", "Defu Lian", "Yasheng Wang"]
+      year: 2024
+      venue: "ACL 2025"
+      url: "https://arxiv.org/abs/2407.02883"
+      code: "https://github.com/CoIR-team/coir"
+- en: "Language models as data operators"
+  zh: "把语言模型当数据算子"
+  note_en: "Filter, join and rank tables of text with prompts, and let a system optimise the plan."
+  note_zh: "用提示对文本表做过滤、连接和排序，由系统来优化执行计划。"
+  items:
+    - id: "lotus-2025"
+      title: "Semantic Operators: A Declarative Model for Rich, AI-based Data Processing"
+      aka: "LOTUS"
+      authors: ["Liana Patel", "Siddharth Jha", "Melissa Pan", "Harshit Gupta", "Parth Asawa", "Carlos Guestrin", "Matei Zaharia"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2407.11418"
+      code: "https://github.com/lotus-data/lotus"
+    - id: "palimpzest-2024"
+      title: "Palimpzest: A Declarative System for Optimizing AI Workloads"
+      authors: ["Chunwei Liu", "Matthew Russo", "Michael Cafarella", "Lei Cao", "Peter Baille Chen", "Zui Chen", "Michael Franklin", "Tim Kraska", "Samuel Madden", "Gerardo Vitagliano"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2405.14696"
+      code: "https://github.com/mitdbg/palimpzest"

@@ -1,0 +1,122 @@
+# Benchmarks: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Software engineering"
+  zh: "软件工程"
+  items:
+    - id: "swebench-2024"
+      title: "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
+      authors: ["Carlos E. Jimenez", "John Yang", "Alexander Wettig", "Shunyu Yao", "Kexin Pei", "Ofir Press", "Karthik Narasimhan"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2310.06770"
+      code: "https://github.com/SWE-bench/SWE-bench"
+    - id: "swe-bench-pro-2025"
+      title: "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?"
+      authors: ["Xiang Deng", "Jeff Da", "Edwin Pan", "Yannis Yiming He", "Charles Ide", "Kanak Garg", "Niklas Lauffer", "Andrew Park", "Nitin Pasari", "Chetan Rane", "Karmini Sampath", "Maya Krishnan", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2509.16941"
+      code: "https://github.com/scaleapi/SWE-bench_Pro-os"
+    - id: "swe-bench-live"
+      title: "SWE-bench Goes Live!"
+      authors: ["Linghao Zhang", "Shilin He", "Chaoyun Zhang", "Yu Kang", "Bowen Li", "Chengxing Xie", "Junhao Wang", "Maoquan Wang", "Yufan Huang", "Shengyu Fu", "Elsie Nallipogu", "Qingwei Lin", "Yingnong Dang", "Saravan Rajmohan", "Dongmei Zhang"]
+      year: 2025
+      venue: "NeurIPS 2025"
+      url: "https://arxiv.org/abs/2505.23419"
+      code: "https://github.com/microsoft/SWE-bench-Live"
+    - id: "terminal-bench-2026"
+      title: "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces"
+      authors: ["Mike A. Merrill", "Alexander G. Shaw", "Nicholas Carlini", "Boxuan Li", "Harsh Raj", "Ivan Bercovich", "Lin Shi", "Jeong Yeon Shin", "Thomas Walshe", "E. Kelly Buchanan", "Junhong Shen", "Guanghao Ye", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.11868"
+      code: "https://github.com/harbor-framework/terminal-bench-1"
+    - id: "scicode-2024"
+      title: "SciCode: A Research Coding Benchmark Curated by Scientists"
+      authors: ["Minyang Tian", "Luyu Gao", "Shizhuo Dylan Zhang", "Xinan Chen", "Cunwei Fan", "Xuefei Guo", "Roland Haas", "Pan Ji", "Kittithat Krongchon", "Yao Li", "Shengyan Liu", "Di Luo", "others"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2407.13168"
+      code: "https://github.com/scicode-bench/SciCode"
+    - id: "multikernelbench-2025"
+      title: "MultiKernelBench: A Multi-Platform Benchmark for Kernel Generation"
+      authors: ["Zhongzhen Wen", "Yinghui Zhang", "Zhong Li", "Zhongxin Liu", "Linna Xie", "Tian Zhang"]
+      year: 2025
+      venue: "ASE"
+      url: "https://arxiv.org/abs/2507.17773"
+      code: "https://github.com/wzzll123/MultiKernelBench"
+- en: "Agents at work"
+  zh: "agent 干活"
+  note_en: "Computers, browsers, customer service and office work, scored on whether the job got done."
+  note_zh: "操作电脑、上网查资料、客服和办公，看事情有没有办成。"
+  items:
+    - id: "osworld-2024"
+      title: "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments"
+      authors: ["Tianbao Xie", "Danyang Zhang", "Jixuan Chen", "Xiaochuan Li", "Siheng Zhao", "Ruisheng Cao", "Toh Jing Hua", "Zhoujun Cheng", "Dongchan Shin", "Fangyu Lei", "Yitao Liu", "Yiheng Xu", "others"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2404.07972"
+      code: "https://github.com/xlang-ai/OSWorld"
+    - id: "browsecomp-2025"
+      title: "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents"
+      authors: ["Jason Wei", "Zhiqing Sun", "Spencer Papay", "Scott McKinney", "Jeffrey Han", "Isa Fulford", "Hyung Won Chung", "Alex Tachard Passos", "William Fedus", "Amelia Glaese"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2504.12516"
+    - id: "tau2-bench-2025"
+      title: "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment"
+      authors: ["Victor Barres", "Honghua Dong", "Soham Ray", "Xujie Si", "Karthik Narasimhan"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2506.07982"
+      code: "https://github.com/sierra-research/tau2-bench"
+    - id: "gdpval-2025"
+      title: "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks"
+      authors: ["Tejal Patwardhan", "Rachel Dias", "Elizabeth Proehl", "Grace Kim", "Michele Wang", "Olivia Watkins", "Simón Posada Fishman", "Marwan Aljubeh", "Phoebe Thacker", "Laurance Fauconnet", "Natalie S. Kim", "Patrick Chao", "others"]
+      year: 2025
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2510.04374"
+    - id: "vending-bench-2025"
+      title: "Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents"
+      authors: ["Axel Backlund", "Lukas Petersson"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2502.15840"
+    - id: "itbench-2025"
+      title: "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks"
+      authors: ["Saurabh Jha", "Rohan Arora", "Yuji Watanabe", "Takumi Yanagawa", "Yinfang Chen", "Jackson Clark", "Bhavya Bhavya", "Mudit Verma", "Harshit Kumar", "Hirokuni Kitahara", "Noah Zheutlin", "Saki Takano", "others"]
+      year: 2025
+      venue: "ICML"
+      url: "https://arxiv.org/abs/2502.05352"
+      code: "https://github.com/itbench-hub/ITBench"
+- en: "General ability"
+  zh: "通用能力"
+  items:
+    - id: "hle-2025"
+      title: "Humanity's Last Exam"
+      aka: "HLE"
+      authors: ["Long Phan", "Alice Gatti", "Ziwen Han", "Nathaniel Li", "Josephina Hu", "Hugh Zhang", "Chen Bo Calvin Zhang", "Mohamed Shaaban", "John Ling", "Sean Shi", "Michael Choi", "Anish Agrawal", "others"]
+      year: 2025
+      venue: "Nature"
+      url: "https://arxiv.org/abs/2501.14249"
+      code: "https://github.com/centerforaisafety/hle"
+    - id: "ifbench-2025"
+      title: "Generalizing Verifiable Instruction Following"
+      aka: "IFBench"
+      authors: ["Valentina Pyatkin", "Saumya Malik", "Victoria Graf", "Hamish Ivison", "Shengyi Huang", "Pradeep Dasigi", "Nathan Lambert", "Hannaneh Hajishirzi"]
+      year: 2025
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2507.02833"
+      code: "https://github.com/allenai/IFBench"
+    - id: "ruler-2024"
+      title: "RULER: What's the Real Context Size of Your Long-Context Language Models?"
+      authors: ["Cheng-Ping Hsieh", "Simeng Sun", "Samuel Kriman", "Shantanu Acharya", "Dima Rekesh", "Fei Jia", "Yang Zhang", "Boris Ginsburg"]
+      year: 2024
+      venue: "COLM"
+      url: "https://arxiv.org/abs/2404.06654"
+      code: "https://github.com/NVIDIA/RULER"
+    - id: "artificial-analysis-evals-2026"
+      title: "Artificial Analysis Intelligence Index"
+      authors: ["Artificial Analysis"]
+      year: 2026
+      venue: ""
+      url: "https://artificialanalysis.ai/evaluations"

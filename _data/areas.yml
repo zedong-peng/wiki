@@ -1,16 +1,16 @@
-# The research areas on the home page. An area with a `slug` has its page and its data in _data/topics/<slug>.yml.
+# The research areas on the home page, in order. Each has its page at <slug>/ and its works in _data/topics/<slug>.yml.
 - { slug: test-time-learning, en: "Test-time learning", zh: "测试时学习", note_en: "How a model can keep learning after it is deployed.", note_zh: "模型部署以后怎么继续学习。" }
-- { en: "Learning from feedback", zh: "从反馈中学习" }
-- { en: "Agents", zh: "Agent" }
-- { en: "Agent memory", zh: "Agent 记忆" }
-- { en: "Retrieval", zh: "检索" }
-- { en: "Benchmarks", zh: "评测基准" }
-- { en: "LLM inference", zh: "LLM 推理" }
-- { en: "FPGA LLM inference", zh: "FPGA 上的 LLM 推理" }
-- { en: "Linear attention", zh: "线性注意力" }
-- { en: "Diffusion language models", zh: "扩散语言模型" }
-- { en: "EDA and HLS", zh: "EDA 与 HLS" }
-- { en: "Embodied AI", zh: "具身智能" }
-- { en: "Multimodal", zh: "多模态" }
-- { en: "Poker AI", zh: "扑克 AI" }
-- { en: "Research taste", zh: "科研品味" }
+- { slug: learning-from-feedback, en: "Learning from feedback", zh: "从反馈中学习", note_en: "How rewards, stronger models and plain language change a model after pretraining.", note_zh: "预训练之后，奖励、更强的模型和人说的话怎么改变一个模型。" }
+- { slug: agents, en: "Agents", zh: "Agent", note_en: "Language models that act: methods and coding agents.", note_zh: "让语言模型动手做事：方法和编码 agent。" }
+- { slug: agent-memory, en: "Agent memory", zh: "Agent 记忆", note_en: "How an agent keeps what happened in earlier sessions, and finds it again.", note_zh: "agent 怎么记住以前的对话和经历，又怎么找回来。" }
+- { slug: retrieval, en: "Retrieval", zh: "检索", note_en: "Finding the right text, and using it in an answer.", note_zh: "找到对的文本，并用它来回答。" }
+- { slug: benchmarks, en: "Benchmarks", zh: "评测基准", note_en: "The tests that models and agents are commonly measured by.", note_zh: "现在常用来衡量模型和 agent 的测试。" }
+- { slug: llm-inference, en: "LLM inference", zh: "LLM 推理", note_en: "Making a trained model answer faster and cheaper.", note_zh: "让训练好的模型跑得更快、更便宜。" }
+- { slug: fpga-llm-inference, en: "FPGA LLM inference", zh: "FPGA 上的 LLM 推理", note_en: "Running language models on reconfigurable hardware.", note_zh: "在可重构硬件上跑大语言模型。" }
+- { slug: linear-attention, en: "Linear attention", zh: "线性注意力", note_en: "Sequence models whose cost per token does not grow with length.", note_zh: "每个 token 的开销不随长度增长的序列模型。" }
+- { slug: diffusion-language-models, en: "Diffusion language models", zh: "扩散语言模型", note_en: "Language models that fill in many positions at once instead of writing left to right.", note_zh: "不从左往右写，一次填很多位置的语言模型。" }
+- { slug: eda, en: "EDA and HLS", zh: "EDA 与 HLS", note_en: "Machine learning, compilers and language models for designing hardware.", note_zh: "用机器学习、编译器和语言模型来设计硬件。" }
+- { slug: embodied-ai, en: "Embodied AI", zh: "具身智能", note_en: "Models that perceive and act in a physical or simulated world.", note_zh: "在物理世界或仿真世界里感知和行动的模型。" }
+- { slug: multimodal, en: "Multimodal", zh: "多模态", note_en: "Models that take in images and video.", note_zh: "能看图和视频的模型。" }
+- { slug: poker-ai, en: "Poker AI", zh: "扑克 AI", note_en: "How computers learned to play no-limit Texas hold'em, and other games with hidden information.", note_zh: "计算机怎么学会打无限注德州，以及其他有隐藏信息的游戏。" }
+- { slug: research-taste, en: "Research taste", zh: "科研品味", note_en: "Whether AI can do research, and tell a good idea from a poor one.", note_zh: "AI 能不能做科研，能不能分辨想法的好坏。" }

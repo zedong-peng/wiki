@@ -9,4 +9,3 @@
 .w-out { font-weight: 400; }
 .w-out::after { content: " ↗"; color: var(--muted); }
 .w-meta { display: block; margin-top: 2px; font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; color: var(--muted); }
-.w-soon { font-family: var(--sans); font-size: var(--size-small); color: var(--muted); }

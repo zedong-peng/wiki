@@ -1,0 +1,61 @@
+# Agents: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Methods"
+  zh: "方法"
+  items:
+    - id: "react-2022"
+      title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+      authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
+      year: 2022
+      venue: "ICLR 2023"
+      url: "https://arxiv.org/abs/2210.03629"
+      code: "https://github.com/ysymyth/ReAct"
+    - id: "agentless-2024"
+      title: "Agentless: Demystifying LLM-based Software Engineering Agents"
+      authors: ["Chunqiu Steven Xia", "Yinlin Deng", "Soren Dunn", "Lingming Zhang"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2407.01489"
+      code: "https://github.com/OpenAutoCoder/Agentless"
+    - id: "rlm-2026"
+      title: "Recursive Language Models"
+      authors: ["Alex L. Zhang", "Tim Kraska", "Omar Khattab"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2512.24601"
+      code: "https://github.com/alexzhang13/rlm"
+    - id: "meta-harness"
+      title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
+      authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
+      year: 2026
+      venue: "COLM 2026"
+      url: "https://arxiv.org/abs/2603.28052"
+      code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
+    - id: "anthropic-context-engineering-2025"
+      title: "Effective context engineering for AI agents"
+      authors: ["Prithvi Rajasekaran", "Ethan Dixon", "Carly Ryan", "Jeremy Hadfield"]
+      year: 2025
+      venue: "Anthropic (blog)"
+      url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+- en: "Coding agents"
+  zh: "编码 agent"
+  note_en: "Two open-source agents worth reading, and a measurement of how much the agent around the model matters."
+  note_zh: "两个值得读源码的开源 agent，还有一篇测量模型外面这层 agent 到底有多大影响。"
+  items:
+    - id: "codex-cli-2026"
+      title: "Codex CLI"
+      authors: ["OpenAI"]
+      year: 2025
+      venue: "GitHub"
+      url: "https://github.com/openai/codex"
+    - id: "pi-coding-agent-2025"
+      title: "pi"
+      authors: ["Mario Zechner"]
+      year: 2025
+      venue: "GitHub"
+      url: "https://github.com/earendil-works/pi"
+    - id: "harnesstax-2026"
+      title: "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
+      authors: ["Melissa Z. Pan", "Shuo Yang", "Negar Arabzadeh", "Wei-Lin Chiang", "Ion Stoica", "Matei Zaharia"]
+      year: 2026
+      venue: "Arena (blog)"
+      url: "https://arena.ai/blog/coding-agents-harness-tax/"

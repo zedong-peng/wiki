@@ -4,18 +4,20 @@ A public site at https://zedongpeng.com/wiki/: Research, then an area, then its 
 
 ## Where things are
 
-- `_data/areas.yml`: the areas on the home page.
-- `_data/topics/<area>.yml`: the area's sections and works, with authors, links and BibTeX. Both languages read it, so a fact about a work is written once.
+- `_data/areas.yml`: the areas on the home page, in order.
+- `_data/topics/<area>.yml`: the area's sections and works, with authors, links and BibTeX. Both languages read it, so a fact about a work is written once. `year` is when the work first appeared and `venue` where it was published, with its own year when known. `aka` is the name people use when the title does not say it. More than 20 authors are the first and `others`; a work with a page lists them all.
+- `<area>/index.md` and `zh/<area>/index.md`: an area's introduction.
 - `<area>/<page>.md` and `zh/<area>/<page>.md`: a work's page in each language. `ref` is the work's `id` in the data file, whose `page` names the file.
 - The style, header and footer come from the homepage (`/assets/` on zedongpeng.com). `assets/wiki.css` holds only what the wiki adds.
 
 ## Adding a work
 
-1. Add it only if it is worth keeping: much used by others, or evidence that changes the picture. A work that only needs a link gets no page.
-2. Read the original, not a summary of it. Every number on the page comes from there.
-3. Write for someone who has not read it: what problem, how it works, what was found, where it falls short.
-4. Link the paper, code or post. Do not store PDFs or code. For a blog post, add a Wayback Machine link as `archive`.
-5. Write both languages. When one changes, change the other.
-6. `reviewed: <date>` in the page's front matter says Zedong checked it against the original. Only Zedong adds it. Zedong's opinions go under a `## My view` heading, in Zedong's words.
+1. Add it only if it is worth keeping: much used by others (about 90 citations is a fair sign), or evidence that changes the picture. Most works need only their entry in the data file; write a page for one Zedong has read or keeps coming back to.
+2. Check the title, first author and link against the original.
+3. For a page, read the original, not a summary of it. Every number comes from there.
+4. Write for someone who has not read it: what problem, how it works, what was found, where it falls short.
+5. Link the paper, code or post. Do not store PDFs or code. For a blog post, add a Wayback Machine link as `archive`.
+6. Write both languages. When one changes, change the other.
+7. `reviewed: <date>` in the page's front matter says Zedong checked it against the original. Only Zedong adds it. Zedong's opinions go under a `## My view` heading, in Zedong's words.
 
 Check with `python3 preview.py`, which builds the site and writes a copy to open from disk.
