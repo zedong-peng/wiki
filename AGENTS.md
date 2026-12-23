@@ -4,7 +4,7 @@ A public site at https://zedongpeng.com/wiki/: Research, then an area, then its 
 
 ## Where things are
 
-- `_data/areas.yml`: the areas on the home page, in order.
+- `_data/areas.yml`: the areas on the home page, by group and in order.
 - `_data/topics/<area>.yml`: the area's sections and works, with authors, links and BibTeX. Both languages read it, so a fact about a work is written once. `year` is when the work first appeared and `venue` where it was published, with its own year when known. `aka` is the name people use when the title does not say it. More than 20 authors are the first and `others`; a work with a page lists them all.
 - `<area>/index.md` and `zh/<area>/index.md`: an area's introduction.
 - `<area>/<page>.md` and `zh/<area>/<page>.md`: a work's page in each language. `ref` is the work's `id` in the data file, whose `page` names the file.

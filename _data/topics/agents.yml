@@ -59,3 +59,34 @@
       year: 2026
       venue: "Arena (blog)"
       url: "https://arena.ai/blog/coding-agents-harness-tax/"
+- en: "Agents on screens and in games"
+  zh: "操作屏幕和玩游戏的 agent"
+  items:
+    - id: "sima-2024"
+      title: "Scaling Instructable Agents Across Many Simulated Worlds"
+      aka: "SIMA"
+      authors: ["SIMA Team"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2404.10179"
+    - id: "ui-tars-2025"
+      title: "UI-TARS: Pioneering Automated GUI Interaction with Native Agents"
+      authors: ["Yujia Qin", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2501.12326"
+      code: "https://github.com/bytedance/UI-TARS"
+    - id: "magma-2025"
+      title: "Magma: A Foundation Model for Multimodal AI Agents"
+      authors: ["Jianwei Yang", "Reuben Tan", "Qianhui Wu", "Ruijie Zheng", "Baolin Peng", "Yongyuan Liang", "Yu Gu", "Mu Cai", "Seonghyeon Ye", "Joel Jang", "Yuquan Deng", "Lars Liden", "Jianfeng Gao"]
+      year: 2025
+      venue: "CVPR"
+      url: "https://arxiv.org/abs/2502.13130"
+      code: "https://github.com/microsoft/Magma"
+    - id: "balrog-2024"
+      title: "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games"
+      authors: ["Davide Paglieri", "Bartłomiej Cupiał", "Samuel Coward", "Ulyana Piterbarg", "Maciej Wolczyk", "Akbir Khan", "Eduardo Pignatelli", "Łukasz Kuciński", "Lerrel Pinto", "Rob Fergus", "Jakob Nicolaus Foerster", "Jack Parker-Holder", "Tim Rocktäschel"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2411.13543"
+      code: "https://github.com/balrog-ai/BALROG"

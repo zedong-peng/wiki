@@ -1,0 +1,105 @@
+# Interpretability: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "What training changes inside the model"
+  zh: "训练在模型内部改了什么"
+  note_en: "Refusal, persona and other traits can often be found, and sometimes changed, as a direction in the activations."
+  note_zh: "拒答、人格这类特征，常常能在激活里找到一个对应的方向，有时还能沿着它去改。"
+  items:
+    - id: "refusal-direction-2024"
+      title: "Refusal in Language Models Is Mediated by a Single Direction"
+      authors: ["Andy Arditi", "Oscar Obeso", "Aaquib Syed", "Daniel Paleka", "Nina Panickssery", "Wes Gurnee", "Neel Nanda"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.11717"
+      code: "https://github.com/andyrdt/refusal_direction"
+    - id: "persona-vectors-2025"
+      title: "Persona Vectors: Monitoring and Controlling Character Traits in Language Models"
+      authors: ["Runjin Chen", "Andy Arditi", "Henry Sleight", "Owain Evans", "Jack Lindsey"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2507.21509"
+      code: "https://github.com/safety-research/persona_vectors"
+    - id: "persona-features-em-2025"
+      title: "Persona Features Control Emergent Misalignment"
+      authors: ["Miles Wang", "Tom Dupré la Tour", "Olivia Watkins", "Alex Makelov", "Ryan A. Chi", "Samuel Miserendino", "Jeffrey Wang", "Achyuta Rajaram", "Johannes Heidecke", "Tejal Patwardhan", "Dan Mossing"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2506.19823"
+      code: "https://github.com/openai/emergent-misalignment-persona-features"
+    - id: "assistant-axis-2026"
+      title: "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models"
+      authors: ["Christina Lu", "Jack Gallagher", "Jonathan Michala", "Kyle Fish", "Jack Lindsey"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.10387"
+      code: "https://github.com/safety-research/assistant-axis"
+    - id: "persona-selection-2026"
+      title: "The Persona Selection Model: Why AI Assistants might Behave like Humans"
+      authors: ["Sam Marks", "Jack Lindsey", "Christopher Olah"]
+      year: 2026
+      venue: "Anthropic (blog)"
+      url: "https://alignment.anthropic.com/2026/psm"
+    - id: "subliminal-learning-2025"
+      title: "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data"
+      authors: ["Alex Cloud", "Minh Le", "James Chua", "Jan Betley", "Anna Sztyber-Betley", "Jacob Hilton", "Samuel Marks", "Owain Evans"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2507.14805"
+      code: "https://github.com/MinhxLe/subliminal-learning"
+    - id: "shallow-safety-2024"
+      title: "Safety Alignment Should Be Made More Than Just a Few Tokens Deep"
+      authors: ["Xiangyu Qi", "Ashwinee Panda", "Kaifeng Lyu", "Xiao Ma", "Subhrajit Roy", "Ahmad Beirami", "Prateek Mittal", "Peter Henderson"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2406.05946"
+      code: "https://github.com/Unispac/shallow-vs-deep-alignment"
+- en: "Steering from the inside"
+  zh: "从内部操控模型"
+  note_en: "Editing activations instead of the prompt or the weights, and how that compares with a plain prompt."
+  note_zh: "不改提示也不改权重，直接改激活，以及它和普通提示相比怎么样。"
+  items:
+    - id: "reft-2024"
+      title: "ReFT: Representation Finetuning for Language Models"
+      authors: ["Zhengxuan Wu", "Aryaman Arora", "Zheng Wang", "Atticus Geiger", "Dan Jurafsky", "Christopher D. Manning", "Christopher Potts"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2404.03592"
+      code: "https://github.com/stanfordnlp/pyreft"
+    - id: "axbench-2025"
+      title: "AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders"
+      authors: ["Zhengxuan Wu", "Aryaman Arora", "Atticus Geiger", "Zheng Wang", "Jing Huang", "Dan Jurafsky", "Christopher D. Manning", "Christopher Potts"]
+      year: 2025
+      venue: "ICML 2025"
+      url: "https://arxiv.org/abs/2501.17148"
+      code: "https://github.com/stanfordnlp/axbench"
+- en: "What in-context learning does"
+  zh: "上下文学习在做什么"
+  note_en: "How a prompt changes behaviour without changing weights."
+  note_zh: "权重不变，提示是怎么改变行为的。"
+  items:
+    - id: "icl-bayes-2021"
+      title: "An Explanation of In-context Learning as Implicit Bayesian Inference"
+      authors: ["Sang Michael Xie", "Aditi Raghunathan", "Percy Liang", "Tengyu Ma"]
+      year: 2021
+      venue: "ICLR 2022"
+      url: "https://arxiv.org/abs/2111.02080"
+      code: "https://github.com/p-lambda/incontext-learning"
+    - id: "task-vectors-icl-2023"
+      title: "In-Context Learning Creates Task Vectors"
+      authors: ["Roee Hendel", "Mor Geva", "Amir Globerson"]
+      year: 2023
+      venue: "Findings of EMNLP 2023"
+      url: "https://arxiv.org/abs/2310.15916"
+      code: "https://github.com/roeehendel/icl_task_vectors"
+    - id: "function-vectors-2023"
+      title: "Function Vectors in Large Language Models"
+      authors: ["Eric Todd", "Millicent L. Li", "Arnab Sen Sharma", "Aaron Mueller", "Byron C. Wallace", "David Bau"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2310.15213"
+      code: "https://github.com/ericwtodd/function_vectors"
+    - id: "llm-explore-icl-2024"
+      title: "Can large language models explore in-context?"
+      authors: ["Akshay Krishnamurthy", "Keegan Harris", "Dylan J. Foster", "Cyril Zhang", "Aleksandrs Slivkins"]
+      year: 2024
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2403.15371"

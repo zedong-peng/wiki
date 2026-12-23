@@ -8,6 +8,7 @@ kramdown:
   input: GFM
   syntax_highlighter_opts:
     disable: true
+strict_front_matter: true
 exclude: [AGENTS.md, CLAUDE.md, README.md, preview.py, _preview]
 defaults:
   - scope: { path: "" }

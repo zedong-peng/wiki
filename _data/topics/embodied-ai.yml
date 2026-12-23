@@ -190,30 +190,6 @@
       venue: "ICLR"
       url: "https://arxiv.org/abs/2209.14916"
       code: "https://github.com/GuyTevet/motion-diffusion-model"
-- en: "Agents in games and on screens"
-  zh: "游戏和屏幕里的 agent"
-  items:
-    - id: "sima-2024"
-      title: "Scaling Instructable Agents Across Many Simulated Worlds"
-      aka: "SIMA"
-      authors: ["SIMA Team"]
-      year: 2024
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2404.10179"
-    - id: "ui-tars-2025"
-      title: "UI-TARS: Pioneering Automated GUI Interaction with Native Agents"
-      authors: ["Yujia Qin", "others"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2501.12326"
-      code: "https://github.com/bytedance/UI-TARS"
-    - id: "magma-2025"
-      title: "Magma: A Foundation Model for Multimodal AI Agents"
-      authors: ["Jianwei Yang", "Reuben Tan", "Qianhui Wu", "Ruijie Zheng", "Baolin Peng", "Yongyuan Liang", "Yu Gu", "Mu Cai", "Seonghyeon Ye", "Joel Jang", "Yuquan Deng", "Lars Liden", "Jianfeng Gao"]
-      year: 2025
-      venue: "CVPR"
-      url: "https://arxiv.org/abs/2502.13130"
-      code: "https://github.com/microsoft/Magma"
 - en: "Benchmarks and simulators"
   zh: "评测与仿真"
   items:
@@ -245,13 +221,6 @@
       venue: "RSS"
       url: "https://arxiv.org/abs/2403.10506"
       code: "https://github.com/carlosferrazza/humanoid-bench"
-    - id: "balrog-2024"
-      title: "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games"
-      authors: ["Davide Paglieri", "Bartłomiej Cupiał", "Samuel Coward", "Ulyana Piterbarg", "Maciej Wolczyk", "Akbir Khan", "Eduardo Pignatelli", "Łukasz Kuciński", "Lerrel Pinto", "Rob Fergus", "Jakob Nicolaus Foerster", "Jack Parker-Holder", "Tim Rocktäschel"]
-      year: 2024
-      venue: "ICLR 2025"
-      url: "https://arxiv.org/abs/2411.13543"
-      code: "https://github.com/balrog-ai/BALROG"
     - id: "mujoco-playground-2025"
       title: "MuJoCo Playground"
       authors: ["Kevin Zakka", "Baruch Tabanpour", "Qiayuan Liao", "Mustafa Haiderbhai", "Samuel Holt", "Jing Yuan Luo", "Arthur Allshire", "Erik Frey", "Koushil Sreenath", "Lueder A. Kahrs", "Carmelo Sferrazza", "Yuval Tassa", "Pieter Abbeel"]
