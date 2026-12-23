@@ -1,0 +1,51 @@
+# The Websites page, websites/ and zh/websites/: groups in order, each with its sites. A site has a url, or links when it has several.
+- en: Models
+  zh: 模型
+  sites:
+    - name: Artificial Analysis
+      url: https://artificialanalysis.ai/
+      en: Independent tests of models and API providers, on quality, price and speed.
+      zh: 独立测评各家模型和 API 服务商，比质量、价格和速度。
+    - name: Slopalytics
+      url: https://slopalytics.com/
+      en: Charts of Artificial Analysis's data, comparing models by intelligence, cost, speed and how much they think.
+      zh: 把 Artificial Analysis 的数据画成图，比较模型的智能、成本、速度和思考量。
+    - name: Priors
+      url: https://mypriors.com/
+      en: Hundreds of benchmarks in one place. Set your own weights to make your own ranking, or see what a task costs on a subscription.
+      zh: 汇总了几百个基准测试，可以自己定权重排名，也能看用订阅做一个任务要花多少钱。
+    - name: GDPx
+      url: https://gdpx.semianalysis.com/
+      en: SemiAnalysis's benchmark of expert work, 206 tasks in 11 domains from chip design to law.
+      zh: SemiAnalysis 的专家工作基准，206 个任务，从芯片设计到法律共 11 个领域。
+- en: Chips
+  zh: 芯片
+  sites:
+    - name: InferenceX
+      url: https://inferencex.semianalysis.com/
+      en: SemiAnalysis's benchmark of inference on different chips and frameworks.
+      zh: SemiAnalysis 的推理基准，比较不同芯片和框架。
+    - name: AI Chip Flow Map
+      url: https://flow.kydo.sh/
+      en: Who makes the AI chips, who owns them and who uses them, with the investments between the companies.
+      zh: AI 芯片由谁造、归谁、给谁用，以及这些公司之间的投资关系。
+- en: People
+  zh: 人
+  sites:
+    - name: Wenhao Chai
+      links:
+        - { en: Blog, zh: 博客, url: "https://wenhaochai.com/blogs.html" }
+        - { en: Experiments, zh: 实验, url: "https://wenhaochai.com/experiments.html" }
+      en: PhD student at Princeton, working on recursive self-improvement.
+      zh: 普林斯顿博士生，研究递归自我改进。
+    - name: Theo
+      links:
+        - { en: X, zh: X, url: "https://x.com/theo" }
+      en: Maker of T3 Code and T3 Chat.
+      zh: T3 Code 和 T3 Chat 的作者。
+    - name: Zedong Peng
+      links:
+        - { en: Blog, zh: 博客, url: "https://zedongpeng.com/blog/" }
+        - { en: Experiments, zh: 实验, url: "https://zedongpeng.com/experiments/" }
+      en: The author of this wiki.
+      zh: 这个 wiki 的作者。

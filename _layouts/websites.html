@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<header class="col page-head">
+  <div class="post-meta">
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a></p>
+    {% include lang.html %}
+  </div>
+  <h1>{{ page.title }}</h1>
+</header>
+<div class="col prose">
+  {% for g in site.data.websites %}
+  <h2>{% if zh %}{{ g.zh }}{% else %}{{ g.en }}{% endif %}</h2>
+  <ul class="w-sites">
+    {% for s in g.sites %}
+    <li>
+      <span>{% if s.url %}<a class="w-name" href="{{ s.url }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{% for l in s.links %} <a class="w-link" href="{{ l.url }}">{% if zh %}{{ l.zh }}{% else %}{{ l.en }}{% endif %}</a>{% endfor %}</span>
+      <span class="w-meta">{% if zh %}{{ s.zh }}{% else %}{{ s.en }}{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</div>

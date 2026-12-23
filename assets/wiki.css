@@ -1,4 +1,4 @@
-/* What the wiki adds to the homepage's site.css: the areas, the list of works under an article and the facts box on a work's page. */
+/* What the wiki adds to the homepage's site.css: the areas, the list of works under an article, the list of websites and the facts box on a work's page. */
 .w-areas { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--edge); font-family: var(--sans); }
 .w-areas li { border-top: 1px solid var(--edge); }
 .w-areas a { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 0; line-height: 1.4; font-weight: 600; text-decoration: none; }
@@ -14,6 +14,11 @@
 .w-aka { margin-left: 6px; }
 .w-links { white-space: nowrap; }
 .w-links a { margin-left: 8px; }
+.prose .w-sites { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--edge); font-family: var(--sans); }
+.prose .w-sites li { margin: 0; padding: 12px 0; border-top: 1px solid var(--edge); line-height: 1.4; }
+.w-sites li > span { display: block; }
+.w-sites .w-meta { margin-top: 2px; }
+.w-link { margin-left: 8px; font-size: var(--size-small); }
 .w-box { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 20px; margin: 0 0 32px; padding: 16px 0; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; }
 .w-box dt { color: var(--muted); }
 .w-box dd { margin: 0; }

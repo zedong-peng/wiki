@@ -15,5 +15,7 @@ layout: default
     {% for a in site.data.areas %}
     <li><a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %} <span>{{ site.data.topics[a.slug].size }}</span></a></li>
     {% endfor %}
+    {% assign sites = 0 %}{% for g in site.data.websites %}{% assign sites = sites | plus: g.sites.size %}{% endfor %}
+    <li><a href="{{ root | append: 'websites/' | relative_url }}">{% if zh %}网站{% else %}Websites{% endif %} <span>{{ sites }}</span></a></li>
   </ul>
 </div>
