@@ -1,6 +1,5 @@
-# The works of Agents, read by the page in both languages. `group` is the section, from _data/groups.yml.
+# The works of Agents. The page links to them by id.
 - id: "swebench-2024"
-  group: benchmark
   title: "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
   authors: ["Carlos E. Jimenez", "John Yang", "Alexander Wettig", "Shunyu Yao", "Kexin Pei", "Ofir Press", "Karthik Narasimhan"]
   year: 2023
@@ -8,7 +7,6 @@
   url: "https://arxiv.org/abs/2310.06770"
   code: "https://github.com/SWE-bench/SWE-bench"
 - id: "terminal-bench-2026"
-  group: benchmark
   title: "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces"
   authors: ["Mike A. Merrill", "Alexander G. Shaw", "Nicholas Carlini", "Boxuan Li", "Harsh Raj", "Ivan Bercovich", "Lin Shi", "Jeong Yeon Shin", "Thomas Walshe", "E. Kelly Buchanan", "Junhong Shen", "Guanghao Ye", "others"]
   year: 2026
@@ -16,7 +14,6 @@
   url: "https://arxiv.org/abs/2601.11868"
   code: "https://github.com/harbor-framework/terminal-bench-1"
 - id: "locomo-2024"
-  group: benchmark
   title: "Evaluating Very Long-Term Conversational Memory of LLM Agents"
   aka: "LoCoMo"
   authors: ["Adyasha Maharana", "Dong-Ho Lee", "Sergey Tulyakov", "Mohit Bansal", "Francesco Barbieri", "Yuwei Fang"]
@@ -25,7 +22,6 @@
   url: "https://arxiv.org/abs/2402.17753"
   code: "https://github.com/snap-research/locomo"
 - id: "longmemeval-2025"
-  group: benchmark
   title: "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
   authors: ["Di Wu", "Hongwei Wang", "Wenhao Yu", "Yuwei Zhang", "Kai-Wei Chang", "Dong Yu"]
   year: 2024
@@ -33,7 +29,6 @@
   url: "https://arxiv.org/abs/2410.10813"
   code: "https://github.com/xiaowu0162/LongMemEval"
 - id: "hle-2025"
-  group: benchmark
   title: "Humanity's Last Exam"
   aka: "HLE"
   authors: ["Long Phan", "Alice Gatti", "Ziwen Han", "Nathaniel Li", "Josephina Hu", "Hugh Zhang", "Chen Bo Calvin Zhang", "Mohamed Shaaban", "John Ling", "Sean Shi", "Michael Choi", "Anish Agrawal", "others"]
@@ -42,14 +37,12 @@
   url: "https://arxiv.org/abs/2501.14249"
   code: "https://github.com/centerforaisafety/hle"
 - id: "artificial-analysis-evals-2026"
-  group: benchmark
   title: "Artificial Analysis Intelligence Index"
   authors: ["Artificial Analysis"]
   year: 2026
   venue: ""
   url: "https://artificialanalysis.ai/evaluations"
 - id: "react-2022"
-  group: method
   title: "ReAct: Synergizing Reasoning and Acting in Language Models"
   authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
   year: 2022
@@ -57,21 +50,18 @@
   url: "https://arxiv.org/abs/2210.03629"
   code: "https://github.com/ysymyth/ReAct"
 - id: "codex-cli-2026"
-  group: method
   title: "Codex CLI"
   authors: ["OpenAI"]
   year: 2025
   venue: "GitHub"
   url: "https://github.com/openai/codex"
 - id: "pi-coding-agent-2025"
-  group: method
   title: "pi"
   authors: ["Mario Zechner"]
   year: 2025
   venue: "GitHub"
   url: "https://github.com/earendil-works/pi"
 - id: "meta-harness"
-  group: method
   title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
   authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
   year: 2026
@@ -79,7 +69,6 @@
   url: "https://arxiv.org/abs/2603.28052"
   code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
 - id: "rlm-2026"
-  group: method
   title: "Recursive Language Models"
   authors: ["Alex L. Zhang", "Tim Kraska", "Omar Khattab"]
   year: 2025
@@ -87,7 +76,6 @@
   url: "https://arxiv.org/abs/2512.24601"
   code: "https://github.com/alexzhang13/rlm"
 - id: "context-lm-2026"
-  group: method
   title: "Context Language Models"
   authors: ["Rulin Shao", "Shannon Zejiang Shen", "Junjie Oscar Yin", "Yuetai Li", "Minheng Wang", "Hamish Ivison", "Radha Poovendran", "Nathan Lambert", "Teng Xiao", "Mike Lewis", "Wen-tau Yih", "Luke Zettlemoyer", "Pang Wei Koh"]
   year: 2026
@@ -95,7 +83,6 @@
   url: "https://arxiv.org/abs/2609.37725"
   code: "https://github.com/facebookresearch/context-language-models"
 - id: "gepa-2025"
-  group: method
   title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
   authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
   year: 2025
@@ -103,7 +90,6 @@
   url: "https://arxiv.org/abs/2507.19457"
   code: "https://github.com/gepa-ai/gepa"
 - id: "live-swe-agent-2025"
-  group: method
   page: agents/live-swe-agent
   title: "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?"
   authors: ["Chunqiu Steven Xia", "Zhe Wang", "Yan Yang", "Yuxiang Wei", "Lingming Zhang"]
@@ -126,7 +112,6 @@
       url = {https://arxiv.org/abs/2511.13646}
     }
 - id: "darwin-godel-machine-2025"
-  group: method
   title: "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents"
   authors: ["Jenny Zhang", "Shengran Hu", "Cong Lu", "Robert Lange", "Jeff Clune"]
   year: 2025
@@ -134,7 +119,6 @@
   url: "https://arxiv.org/abs/2505.22954"
   code: "https://github.com/jennyzzt/dgm"
 - id: "pluribus-2019"
-  group: method
   title: "Superhuman AI for multiplayer poker"
   aka: "Pluribus"
   authors: ["Noam Brown", "Tuomas Sandholm"]
@@ -142,7 +126,6 @@
   venue: "Science"
   url: "https://doi.org/10.1126/science.aay2400"
 - id: "zvec-grep-2026"
-  group: method
   title: "zvec-grep"
   aka: "zg"
   authors: ["Zvec Team"]
@@ -150,7 +133,6 @@
   venue: "GitHub"
   url: "https://github.com/zvec-ai/zvec-grep"
 - id: "hindsight-2025"
-  group: method
   title: "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects"
   authors: ["Chris Latimer", "Nicoló Boschi", "Andrew Neeser", "Chris Bartholomew", "Gaurav Srivastava", "Xuan Wang", "Naren Ramakrishnan"]
   year: 2025
@@ -158,7 +140,6 @@
   url: "https://arxiv.org/abs/2512.12818"
   code: "https://github.com/hindsightai/hindsight"
 - id: "mem0-2025"
-  group: method
   title: "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory"
   authors: ["Prateek Chhikara", "Dev Khant", "Saket Aryan", "Taranjeet Singh", "Deshraj Yadav"]
   year: 2025
@@ -166,7 +147,6 @@
   url: "https://arxiv.org/abs/2504.19413"
   code: "https://github.com/mem0ai/mem0"
 - id: "zep-2025"
-  group: method
   title: "Zep: A Temporal Knowledge Graph Architecture for Agent Memory"
   authors: ["Preston Rasmussen", "Pavlo Paliychuk", "Travis Beauvais", "Jack Ryan", "Daniel Chalef"]
   year: 2025
@@ -174,7 +154,6 @@
   url: "https://arxiv.org/abs/2501.13956"
   code: "https://github.com/getzep/graphiti"
 - id: "hipporag-2024"
-  group: method
   title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models"
   authors: ["Bernal Jiménez Gutiérrez", "Yiheng Shu", "Yu Gu", "Michihiro Yasunaga", "Yu Su"]
   year: 2024
@@ -182,7 +161,6 @@
   url: "https://arxiv.org/abs/2405.14831"
   code: "https://github.com/OSU-NLP-Group/HippoRAG"
 - id: "memorytax-2026"
-  group: discussion
   title: "MemoryTax: The Bitter Lesson of Agent Memory"
   authors: ["Zedong Peng"]
   year: 2026
@@ -190,7 +168,6 @@
   url: "https://arxiv.org/abs/2610.29823"
   code: "https://github.com/zedong-peng/memorytax"
 - id: "fidelity-before-structure-2026"
-  group: discussion
   title: "Fidelity Before Structure: Verbatim Chunks Beat Lossy Artifact Extraction in Long-Conversation LLM Memory"
   authors: ["Tao An"]
   year: 2025

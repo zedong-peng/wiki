@@ -26,4 +26,11 @@ for page in out.rglob("*.html"):
     text = re.sub(r'href="/wiki/([^"#]*)', lambda m: f'href="{up}{m[1]}' + ("index.html" if not m[1] or m[1].endswith("/") else ""), text)
     text = re.sub(r'href="((?:\.\./)?[\w-]+/)"', r'href="\1index.html"', text)
     page.write_text(text)
+# Every work should be mentioned in its area's article, in both languages.
+for data in sorted((here / "_data/topics").glob("*.yml")):
+    for lang in ("", "zh/"):
+        article = (out / lang / data.stem / "index.html").read_text().split("<details")[0]
+        for url in re.findall(r'^  url: "(.*)"$', data.read_text(), re.M):
+            if f'href="{url}"' not in article:
+                print(f"not mentioned in {lang}{data.stem}: {url}")
 print(out / "index.html")

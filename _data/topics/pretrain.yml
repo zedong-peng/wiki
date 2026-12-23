@@ -1,4 +1,4 @@
-# The works of Pretrain, read by the page in both languages.
+# The works of Pretrain. The page links to them by id.
 - id: "mamba-2023"
   title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces"
   authors: ["Albert Gu", "Tri Dao"]

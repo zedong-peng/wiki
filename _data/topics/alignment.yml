@@ -1,4 +1,4 @@
-# The works of Alignment, read by the page in both languages.
+# The works of Alignment. The page links to them by id.
 - id: "instructgpt-2022"
   title: "Training language models to follow instructions with human feedback"
   aka: "InstructGPT"

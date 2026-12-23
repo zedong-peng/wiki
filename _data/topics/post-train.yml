@@ -1,4 +1,4 @@
-# The works of Post-Train, read by the page in both languages.
+# The works of Post-Train. The page links to them by id.
 - id: "deepseek-r1-2025"
   title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
   authors: ["DeepSeek-AI"]

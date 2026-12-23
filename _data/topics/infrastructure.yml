@@ -1,4 +1,4 @@
-# The works of Infrastructure, read by the page in both languages.
+# The works of Infrastructure. The page links to them by id.
 - id: "vllm-2023"
   title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
   aka: "vLLM"

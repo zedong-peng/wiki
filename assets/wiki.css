@@ -1,26 +1,19 @@
-/* What the wiki adds to the homepage's site.css: the areas, the works of an area and the facts box on a work's page. */
+/* What the wiki adds to the homepage's site.css: the areas, the list of works under an article and the facts box on a work's page. */
 .w-areas { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--edge); font-family: var(--sans); }
 .w-areas li { border-top: 1px solid var(--edge); }
 .w-areas a { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 0; line-height: 1.4; font-weight: 600; text-decoration: none; }
 .w-areas span { font-weight: 400; font-size: var(--size-small); color: var(--muted); }
-.w-group { display: grid; grid-template-columns: 176px minmax(0, 1fr); border-top: 1px solid var(--edge); font-family: var(--sans); }
-.w-flat { grid-template-columns: minmax(0, 1fr); }
-.w-group h2 { margin: 0; padding: 14px 0; line-height: 1.4; }
-.w-group ul { list-style: none; margin: 0 0 32px; padding: 0; }
-.w-group li { display: grid; grid-template-columns: minmax(0, 1fr) 260px 96px; gap: 0 24px; align-items: baseline; padding: 14px 0; line-height: 1.4; }
-.w-group li + li { border-top: 1px solid var(--line); }
-.w-name { text-decoration: none; }
-.w-name:hover { text-decoration: underline; }
-.w-aka, .w-meta { font-size: var(--size-small); letter-spacing: 0.01em; color: var(--muted); }
+.prose .w-works { margin: 48px 0 16px; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); }
+.w-works summary { padding: 14px 0; line-height: 1.4; font-weight: 600; cursor: pointer; }
+.prose .w-works ul { list-style: none; margin: 0; padding: 0; }
+.prose .w-works li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; margin: 0; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.4; }
+.w-works li > :first-child { grid-column: 1 / -1; }
+.prose .w-name { text-decoration: none; }
+.prose .w-name:hover { text-decoration: underline; }
+.w-aka, .w-meta { font-family: var(--sans); font-size: var(--size-small); letter-spacing: 0.01em; color: var(--muted); }
 .w-aka { margin-left: 6px; }
-.w-links { text-align: right; white-space: nowrap; }
+.w-links { white-space: nowrap; }
 .w-links a { margin-left: 8px; }
-@media (max-width: 800px) {
-  .w-group { grid-template-columns: minmax(0, 1fr); }
-  .w-group h2 { padding-bottom: 0; }
-  .w-group li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; }
-  .w-group li > :first-child { grid-column: 1 / -1; }
-}
 .w-box { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 20px; margin: 0 0 32px; padding: 16px 0; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; }
 .w-box dt { color: var(--muted); }
 .w-box dd { margin: 0; }

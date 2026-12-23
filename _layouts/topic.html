@@ -3,26 +3,19 @@ layout: default
 ---
 {% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
 {% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
-<section class="full page-head">
+<header class="col page-head">
   <div class="post-meta">
     <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a></p>
     {% include lang.html %}
   </div>
   <h1>{{ page.title }}</h1>
-  {% assign all = site.data.topics[page.area] | sort: 'year' | reverse %}
-  {% if all[0].group %}
-  {% for g in site.data.groups %}
-  {% assign works = all | where: 'group', g.id %}
-  {% if works.size > 0 %}
-  <div class="w-group">
-    <h2>{% if zh %}{{ g.zh }}{% else %}{{ g.en }}{% endif %}</h2>
+</header>
+{% assign works = site.data.topics[page.area] | sort: 'year' | reverse %}
+<div class="col prose">
+  {{ content }}
+  <details class="w-works">
+    <summary>{% if zh %}全部 {{ works.size }} 篇{% else %}All {{ works.size }} works{% endif %}</summary>
     <ul>{% for w in works %}{% include row.html %}{% endfor %}</ul>
-  </div>
-  {% endif %}
-  {% endfor %}
-  {% else %}
-  <div class="w-group w-flat">
-    <ul>{% for w in all %}{% include row.html %}{% endfor %}</ul>
-  </div>
-  {% endif %}
-</section>
+  </details>
+  <p class="w-meta">{% if zh %}本页由 AI 根据摘要和原文写成。{% else %}Written by AI from the abstracts and the originals.{% endif %}</p>
+</div>
