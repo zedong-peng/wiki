@@ -1,6 +1,6 @@
 # Zedong's Wiki
 
-A public site at https://zedongpeng.com/wiki/: Research, then an area, then one page per work. English at the root, Chinese at the same path under `zh/`. Nothing private goes in: no chat messages, internal documents or unpublished ideas.
+A public site at https://zedongpeng.com/wiki/: Research, then an area, then its works, a few of which have a page. English at the root, Chinese at the same path under `zh/`. Nothing private goes in: no chat messages, internal documents or unpublished ideas.
 
 ## Where things are
 
