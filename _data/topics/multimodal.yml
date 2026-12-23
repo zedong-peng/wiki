@@ -1,8 +1,8 @@
-# Multimodal and world models: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+# Multimodal and robotics: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
 - en: "World models"
   zh: "世界模型"
-  note_en: "Predict what happens next, then plan or train inside the prediction."
-  note_zh: "先学会预测接下来会发生什么，再在预测里做规划或训练。"
+  note_en: "Predict what happens next, then plan or train inside the prediction. DreamZero, Fast-WAM and Cosmos Policy have a video model output robot actions; Fast-WAM asks whether the prediction is needed at run time."
+  note_zh: "先学会预测接下来会发生什么，再在预测里做规划或训练。DreamZero、Fast-WAM 和 Cosmos Policy 让视频模型直接输出机器人动作，其中 Fast-WAM 问的是，运行时到底需不需要真的去预测画面。"
   items:
     - id: "vjepa2-2025"
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
@@ -82,11 +82,38 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2610.06805"
-- en: "Long video"
-  zh: "长视频"
-  note_en: "Keep fewer visual tokens, so that hours of video fit."
-  note_zh: "减少视觉 token，让很长的视频放得下。"
+    - id: "dreamzero-2026"
+      title: "World Action Models are Zero-shot Policies"
+      aka: "DreamZero"
+      authors: ["Seonghyeon Ye", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.15922"
+      code: "https://github.com/dreamzero0/dreamzero"
+    - id: "fast-wam-2026"
+      title: "Fast-WAM: Do World Action Models Need Test-time Future Imagination?"
+      authors: ["Tianyuan Yuan", "Zibin Dong", "Yicheng Liu", "Hang Zhao"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.16666"
+    - id: "cosmos-policy-2026"
+      title: "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning"
+      authors: ["Moo Jin Kim", "Yihuai Gao", "Tsung-Yi Lin", "Yen-Chen Lin", "Yunhao Ge", "Grace Lam", "Percy Liang", "Shuran Song", "Ming-Yu Liu", "Chelsea Finn", "Jinwei Gu"]
+      year: 2026
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2601.16163"
+- en: "Understanding images and long video"
+  zh: "看懂图像和长视频"
+  note_en: "Mostly about keeping fewer visual tokens, so that hours of video fit."
+  note_zh: "主要是减少视觉 token，让很长的视频放得下。"
   items:
+    - id: "fastvlm-2025"
+      title: "FastVLM: Efficient Vision Encoding for Vision Language Models"
+      authors: ["Pavan Kumar Anasosalu Vasu", "Fartash Faghri", "Chun-Liang Li", "Cem Koc", "Nate True", "Albert Antony", "Gokul Santhanam", "James Gabriel", "Peter Grasch", "Oncel Tuzel", "Hadi Pouransari"]
+      year: 2024
+      venue: "CVPR 2025"
+      url: "https://arxiv.org/abs/2412.13303"
+      code: "https://github.com/apple-aiml-research/ml-fastvlm"
     - id: "moviechat-2023"
       title: "MovieChat: From Dense Token to Sparse Memory for Long Video Understanding"
       authors: ["Enxin Song", "Wenhao Chai", "Guanhong Wang", "Yucheng Zhang", "Haoyang Zhou", "Feiyang Wu", "Haozhe Chi", "Xun Guo", "Tian Ye", "Yanting Zhang", "Yan Lu", "Jenq-Neng Hwang", "Gaoang Wang"]
@@ -107,19 +134,6 @@
       venue: "ICLR"
       url: "https://arxiv.org/abs/2410.03051"
       code: "https://github.com/wenhaochai/aurora"
-- en: "Efficient image encoding"
-  zh: "高效图像编码"
-  items:
-    - id: "fastvlm-2025"
-      title: "FastVLM: Efficient Vision Encoding for Vision Language Models"
-      authors: ["Pavan Kumar Anasosalu Vasu", "Fartash Faghri", "Chun-Liang Li", "Cem Koc", "Nate True", "Albert Antony", "Gokul Santhanam", "James Gabriel", "Peter Grasch", "Oncel Tuzel", "Hadi Pouransari"]
-      year: 2024
-      venue: "CVPR 2025"
-      url: "https://arxiv.org/abs/2412.13303"
-      code: "https://github.com/apple-aiml-research/ml-fastvlm"
-- en: "Benchmarks"
-  zh: "评测"
-  items:
     - id: "video-index-2026"
       title: "Video-Index: A Curated Meta-Benchmark for Video Understanding"
       authors: ["Enxin Song", "Yinuo Xu", "Shusheng Yang", "Wenhao Chai", "Jiatao Gu"]
@@ -134,3 +148,294 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2602.20159"
       code: "https://github.com/Video-Reason/VBVR-EvalKit"
+- en: "Generating images and video"
+  zh: "生成图像和视频"
+  note_en: "Go from noise to an image or a video, in many steps or in one."
+  note_zh: "从噪声生成图像或视频，有的走很多步，有的一步完成。"
+  items:
+    - id: "flow-matching-2023"
+      title: "Flow Matching for Generative Modeling"
+      authors: ["Yaron Lipman", "Ricky T. Q. Chen", "Heli Ben-Hamu", "Maximilian Nickel", "Matt Le"]
+      year: 2022
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2210.02747"
+    - id: "drifting-2026"
+      title: "Generative Modeling via Drifting"
+      authors: ["Mingyang Deng", "He Li", "Tianhong Li", "Yilun Du", "Kaiming He"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2602.04770"
+    - id: "unified-latents-2026"
+      title: "Unified Latents (UL): How to train your latents"
+      authors: ["Jonathan Heek", "Emiel Hoogeboom", "Thomas Mensink", "Tim Salimans"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.17270"
+    - id: "helios-2026"
+      title: "Helios: Real Real-Time Long Video Generation Model"
+      authors: ["Shenghai Yuan", "Yuanyang Yin", "Zongjian Li", "Xinwei Huang", "Xiao Yang", "Li Yuan"]
+      year: 2026
+      venue: "IEEE TPAMI"
+      url: "https://arxiv.org/abs/2603.04379"
+      code: "https://github.com/PKU-YuanGroup/Helios"
+    - id: "pid-2026"
+      title: "PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion"
+      authors: ["Yifan Lu", "Qi Wu", "Jay Zhangjie Wu", "Zian Wang", "Huan Ling", "Sanja Fidler", "Xuanchi Ren"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.23902"
+- en: "Vision-language-action models"
+  zh: "视觉-语言-动作模型"
+  note_en: "A pretrained vision-language model that outputs robot actions."
+  note_zh: "在预训练的视觉语言模型上直接输出机器人动作。"
+  items:
+    - id: "openvla-2024"
+      title: "OpenVLA: An Open-Source Vision-Language-Action Model"
+      authors: ["Moo Jin Kim", "Karl Pertsch", "Siddharth Karamcheti", "Ted Xiao", "Ashwin Balakrishna", "Suraj Nair", "Rafael Rafailov", "Ethan Foster", "Grace Lam", "Pannag Sanketi", "Quan Vuong", "Thomas Kollar", "Benjamin Burchfiel", "Russ Tedrake", "Dorsa Sadigh", "Sergey Levine", "Percy Liang", "Chelsea Finn"]
+      year: 2024
+      venue: "CoRL 2024"
+      url: "https://arxiv.org/abs/2406.09246"
+      code: "https://github.com/openvla/openvla"
+    - id: "pi0-2024"
+      title: "π0: A Vision-Language-Action Flow Model for General Robot Control"
+      authors: ["Kevin Black", "others"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2410.24164"
+      code: "https://github.com/Physical-Intelligence/openpi"
+    - id: "pi05-2025"
+      title: "π0.5: a Vision-Language-Action Model with Open-World Generalization"
+      authors: ["Physical Intelligence", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2504.16054"
+      code: "https://github.com/Physical-Intelligence/openpi"
+    - id: "pistar06-2025"
+      title: "π*0.6: a VLA That Learns From Experience"
+      authors: ["Physical Intelligence", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2511.14759"
+    - id: "groot-n1-2025"
+      title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
+      authors: ["NVIDIA"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2503.14734"
+      code: "https://github.com/NVIDIA/Isaac-GR00T"
+    - id: "smolvla-2025"
+      title: "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics"
+      authors: ["Mustafa Shukor", "Dana Aubakirova", "Francesco Capuano", "Pepijn Kooijmans", "Steven Palma", "Adil Zouitine", "Michel Aractingi", "Caroline Pascal", "Martino Russi", "Andres Marafioti", "Simon Alibert", "Matthieu Cord", "Thomas Wolf", "Remi Cadene"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2506.01844"
+      code: "https://github.com/huggingface/lerobot"
+    - id: "openvla-oft-2025"
+      title: "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success"
+      aka: "OpenVLA-OFT"
+      authors: ["Moo Jin Kim", "Chelsea Finn", "Percy Liang"]
+      year: 2025
+      venue: "RSS 2025"
+      url: "https://arxiv.org/abs/2502.19645"
+      code: "https://github.com/moojink/openvla-oft"
+    - id: "fast-tokenizer-2025"
+      title: "FAST: Efficient Action Tokenization for Vision-Language-Action Models"
+      authors: ["Karl Pertsch", "Kyle Stachowicz", "Brian Ichter", "Danny Driess", "Suraj Nair", "Quan Vuong", "Oier Mees", "Chelsea Finn", "Sergey Levine"]
+      year: 2025
+      venue: "RSS 2025"
+      url: "https://arxiv.org/abs/2501.09747"
+    - id: "hi-robot-2025"
+      title: "Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models"
+      authors: ["Lucy Xiaoyang Shi", "Brian Ichter", "Michael Equi", "Liyiming Ke", "Karl Pertsch", "Quan Vuong", "James Tanner", "Anna Walling", "Haohuan Wang", "Niccolo Fusai", "Adrian Li-Bell", "Danny Driess", "Lachy Groom", "Sergey Levine", "Chelsea Finn"]
+      year: 2025
+      venue: "ICML 2025"
+      url: "https://arxiv.org/abs/2502.19417"
+    - id: "gemini-robotics-15-2025"
+      title: "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer"
+      authors: ["Gemini Robotics Team"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2510.03342"
+    - id: "pi07-2026"
+      title: "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities"
+      authors: ["Physical Intelligence"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2604.15483"
+    - id: "qwen-vla-2026"
+      title: "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+      authors: ["Qiuyue Wang", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.30280"
+    - id: "robottt-2026"
+      title: "RoboTTT: Context Scaling for Robot Policies"
+      authors: ["Yunfan Jiang", "Yevgen Chebotar", "Ruijie Zheng", "Fengyuan Hu", "Yunhao Ge", "Jimmy Wu", "Tianyuan Dai", "Scott Reed", "Li Fei-Fei", "Yuke Zhu", "Linxi \"Jim\" Fan"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.15275"
+- en: "One policy for many bodies"
+  zh: "一个策略用于多种身体"
+  items:
+    - id: "open-x-embodiment-2023"
+      title: "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
+      authors: ["Open X-Embodiment Collaboration"]
+      year: 2023
+      venue: "ICRA"
+      url: "https://arxiv.org/abs/2310.08864"
+      code: "https://github.com/google-deepmind/open_x_embodiment"
+    - id: "gato-2022"
+      title: "A Generalist Agent"
+      aka: "Gato"
+      authors: ["Scott Reed", "Konrad Zolna", "Emilio Parisotto", "Sergio Gomez Colmenarejo", "Alexander Novikov", "Gabriel Barth-Maron", "Mai Gimenez", "Yury Sulsky", "Jackie Kay", "Jost Tobias Springenberg", "Tom Eccles", "Jake Bruce", "Ali Razavi", "Ashley Edwards", "Nicolas Heess", "Yutian Chen", "Raia Hadsell", "Oriol Vinyals", "Mahyar Bordbar", "Nando de Freitas"]
+      year: 2022
+      venue: "TMLR"
+      url: "https://arxiv.org/abs/2205.06175"
+    - id: "univla-2025"
+      title: "UniVLA: Learning to Act Anywhere with Task-centric Latent Actions"
+      authors: ["Qingwen Bu", "Yanting Yang", "Jisong Cai", "Shenyuan Gao", "Guanghui Ren", "Maoqing Yao", "Ping Luo", "Hongyang Li"]
+      year: 2025
+      venue: "RSS 2025"
+      url: "https://arxiv.org/abs/2505.06111"
+      code: "https://github.com/OpenDriveLab/UniVLA"
+    - id: "lapa-2024"
+      title: "Latent Action Pretraining from Videos"
+      aka: "LAPA"
+      authors: ["Seonghyeon Ye", "Joel Jang", "Byeongguk Jeon", "Sejune Joo", "Jianwei Yang", "Baolin Peng", "Ajay Mandlekar", "Reuben Tan", "Yu-Wei Chao", "Bill Yuchen Lin", "Lars Liden", "Kimin Lee", "Jianfeng Gao", "Luke Zettlemoyer", "Dieter Fox", "Minjoon Seo"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2410.11758"
+      code: "https://github.com/LatentActionPretraining/LAPA"
+    - id: "humanego-2026"
+      title: "HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos"
+      authors: ["Zhi Wang", "Botao He", "Kelin Yu", "Seungjae Lee", "Ruohan Gao", "Furong Huang", "Yiannis Aloimonos"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.24934"
+      code: "https://github.com/TX-Leo/HumanEgo"
+- en: "Whole-body motion"
+  zh: "全身动作"
+  note_en: "One controller that can follow many human motions, in simulation or on a humanoid robot."
+  note_zh: "一个控制器跟随各种人体动作，有的在仿真里，有的在人形机器人上。"
+  items:
+    - id: "phc-2023"
+      title: "Perpetual Humanoid Control for Real-time Simulated Avatars"
+      aka: "PHC"
+      authors: ["Zhengyi Luo", "Jinkun Cao", "Alexander Winkler", "Kris Kitani", "Weipeng Xu"]
+      year: 2023
+      venue: "ICCV 2023"
+      url: "https://arxiv.org/abs/2305.06456"
+      code: "https://github.com/ZhengyiLuo/PHC"
+    - id: "maskedmimic-2024"
+      title: "MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting"
+      authors: ["Chen Tessler", "Yunrong Guo", "Ofir Nabati", "Gal Chechik", "Xue Bin Peng"]
+      year: 2024
+      venue: "ACM TOG"
+      url: "https://arxiv.org/abs/2409.14393"
+      code: "https://github.com/NVlabs/ProtoMotions"
+    - id: "beyondmimic-2025"
+      title: "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion"
+      authors: ["Qiayuan Liao", "Takara E. Truong", "Xiaoyu Huang", "Yuman Gao", "Guy Tevet", "Koushil Sreenath", "C. Karen Liu"]
+      year: 2025
+      venue: "Science Robotics"
+      url: "https://arxiv.org/abs/2508.08241"
+      code: "https://github.com/HybridRobotics/whole_body_tracking"
+    - id: "sonic-2025"
+      title: "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control"
+      authors: ["Zhengyi Luo", "others"]
+      year: 2025
+      venue: "Science Robotics"
+      url: "https://arxiv.org/abs/2511.07820"
+      code: "https://github.com/NVlabs/GR00T-WholeBodyControl"
+    - id: "twist-2025"
+      title: "TWIST: Teleoperated Whole-Body Imitation System"
+      authors: ["Yanjie Ze", "Zixuan Chen", "João Pedro Araújo", "Zi-ang Cao", "Xue Bin Peng", "Jiajun Wu", "C. Karen Liu"]
+      year: 2025
+      venue: "CoRL 2025"
+      url: "https://arxiv.org/abs/2505.02833"
+      code: "https://github.com/YanjieZe/TWIST"
+    - id: "gmt-2025"
+      title: "GMT: General Motion Tracking for Humanoid Whole-Body Control"
+      authors: ["Zixuan Chen", "Mazeyu Ji", "Xuxin Cheng", "Xuanbin Peng", "Xue Bin Peng", "Xiaolong Wang"]
+      year: 2025
+      venue: "IROS"
+      url: "https://arxiv.org/abs/2506.14770"
+      code: "https://github.com/zixuan417/humanoid-general-motion-tracking"
+    - id: "mdm-2022"
+      title: "Human Motion Diffusion Model"
+      aka: "MDM"
+      authors: ["Guy Tevet", "Sigal Raab", "Brian Gordon", "Yonatan Shafir", "Daniel Cohen-Or", "Amit H. Bermano"]
+      year: 2022
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2209.14916"
+      code: "https://github.com/GuyTevet/motion-diffusion-model"
+- en: "Real-time control"
+  zh: "实时控制"
+  note_en: "Acting while the scene keeps changing."
+  note_zh: "画面还在变的时候就要行动。"
+  items:
+    - id: "vlash-2025"
+      title: "VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference"
+      authors: ["Jiaming Tang", "Yufei Sun", "Yilong Zhao", "Shang Yang", "Yujun Lin", "Zhuoyang Zhang", "James Hou", "Yao Lu", "Zhijian Liu", "Song Han"]
+      year: 2025
+      venue: "IROS 2026"
+      url: "https://arxiv.org/abs/2512.01031"
+      code: "https://github.com/mit-han-lab/vlash"
+    - id: "sony-ace-2026"
+      title: "Outplaying elite table tennis players with an autonomous robot"
+      aka: "Ace"
+      authors: ["Peter Dürr", "Mireille El Gheche", "Guilherme Jorge Maeda", "Nobuhiko Mukai", "Naoya Takahashi", "others"]
+      year: 2026
+      venue: "Nature"
+      url: "https://doi.org/10.1038/s41586-026-10338-5"
+      code: "https://github.com/SonyResearch/ace_public"
+    - id: "rl-real-time-vla-2026"
+      title: "Reinforcement Learning for Real-Time Vision-Language-Action Policies"
+      authors: ["Perry Dong", "Kuo-Han Hung", "Dorsa Sadigh", "Chelsea Finn"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.18207"
+- en: "Robot benchmarks and simulators"
+  zh: "机器人评测与仿真"
+  items:
+    - id: "robodojo-2026"
+      title: "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies"
+      authors: ["Tianxing Chen", "Yue Chen", "Zixuan Li", "Junyuan Tang", "Kailun Su", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.04434"
+      code: "https://github.com/RoboDojo-Benchmark/RoboDojo"
+    - id: "embodiedbench-2025"
+      title: "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents"
+      authors: ["Rui Yang", "Hanyang Chen", "Junyu Zhang", "Mark Zhao", "Cheng Qian", "Kangrui Wang", "Qineng Wang", "Teja Venkat Koripella", "Marziyeh Movahedi", "Manling Li", "Heng Ji", "Huan Zhang", "Tong Zhang"]
+      year: 2025
+      venue: "ICML 2025"
+      url: "https://arxiv.org/abs/2502.09560"
+      code: "https://github.com/EmbodiedBench/EmbodiedBench"
+    - id: "vlabench-2024"
+      title: "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks"
+      authors: ["Shiduo Zhang", "Zhe Xu", "Peiju Liu", "Xiaopeng Yu", "Yuan Li", "Qinghui Gao", "Zhaoye Fei", "Zhangyue Yin", "Zuxuan Wu", "Yu-Gang Jiang", "Xipeng Qiu"]
+      year: 2024
+      venue: "ICCV"
+      url: "https://arxiv.org/abs/2412.18194"
+      code: "https://github.com/OpenMOSS/VLABench"
+    - id: "humanoidbench-2024"
+      title: "HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation"
+      authors: ["Carmelo Sferrazza", "Dun-Ming Huang", "Xingyu Lin", "Youngwoon Lee", "Pieter Abbeel"]
+      year: 2024
+      venue: "RSS"
+      url: "https://arxiv.org/abs/2403.10506"
+      code: "https://github.com/carlosferrazza/humanoid-bench"
+    - id: "mujoco-playground-2025"
+      title: "MuJoCo Playground"
+      authors: ["Kevin Zakka", "Baruch Tabanpour", "Qiayuan Liao", "Mustafa Haiderbhai", "Samuel Holt", "Jing Yuan Luo", "Arthur Allshire", "Erik Frey", "Koushil Sreenath", "Lueder A. Kahrs", "Carmelo Sferrazza", "Yuval Tassa", "Pieter Abbeel"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2502.08844"
+      code: "https://github.com/google-deepmind/mujoco_playground"
+    - id: "newton-2025"
+      title: "Newton"
+      authors: ["Disney Research", "Google DeepMind", "NVIDIA"]
+      year: 2025
+      venue: "GitHub"
+      url: "https://github.com/newton-physics/newton"

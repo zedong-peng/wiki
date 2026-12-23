@@ -13,7 +13,8 @@ A public site at https://zedongpeng.com/wiki/: Research, then an area, then its 
 ## Areas
 
 - One level. Do not put groups above the areas or split an area into pages; an area page has sections.
-- An area is named for a whole field, not for the works it holds today, so later works have a place. A new topic starts as a section of an existing area. Add an area only when a work fits none of them.
+- An area is about as broad as a research team at Anthropic or OpenAI: pretraining, post-training, alignment, robotics. There are seven. It is named for the whole field, not for the works it holds today, so later works have a place.
+- A new topic starts in an existing section, then as a section of its own. Add an area only when a work fits none of them.
 
 ## Adding a work
 

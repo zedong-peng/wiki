@@ -1,16 +1,8 @@
-# The research areas on the home page, in order: one level, each named for a whole field. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- { slug: pretraining, en: "Pretraining", zh: "预训练", note_en: "The first stage: learning from a very large amount of text.", note_zh: "最早的一步：从大量文本里学习。" }
-- { slug: post-training, en: "Post-training", zh: "后训练", note_en: "How rewards, stronger models and plain language change a model after pretraining.", note_zh: "预训练之后，奖励、更强的模型和人说的话怎么改变一个模型。" }
-- { slug: test-time-learning, en: "Test-time learning", zh: "测试时学习", note_en: "How a model can keep learning after it is deployed.", note_zh: "模型部署以后怎么继续学习。" }
-- { slug: architectures, en: "Architectures", zh: "模型结构", note_en: "What a model is built from: linear attention, state spaces, residual connections.", note_zh: "模型由什么搭成：线性注意力、状态空间、残差连接。" }
-- { slug: diffusion, en: "Diffusion and flow models", zh: "扩散与流模型", note_en: "Models that generate a whole sample in a few steps instead of writing left to right.", note_zh: "不从左往右写，分几步生成整段内容的模型。" }
-- { slug: multimodal, en: "Multimodal and world models", zh: "多模态与世界模型", note_en: "Models that take in images and video, and models that predict what happens next.", note_zh: "能看图和视频的模型，以及能预测接下来会发生什么的模型。" }
-- { slug: interpretability, en: "Interpretability and safety", zh: "可解释性与安全", note_en: "What goes on inside a model, and how it can go wrong.", note_zh: "模型内部在发生什么，又会怎么出问题。" }
+# The research areas on the home page, in order: one level, each about as broad as a research team at a frontier lab. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
+- { slug: pretraining, en: "Pretraining and architectures", zh: "预训练与模型结构", note_en: "What a model is built from, and the first stage of training it: learning from a very large amount of text.", note_zh: "模型由什么搭成，以及训练的第一步：从大量文本里学习。" }
+- { slug: post-training, en: "Post-training and continual learning", zh: "后训练与持续学习", note_en: "How a model changes after pretraining, and how it can keep learning once it is deployed.", note_zh: "预训练之后怎么接着训练，部署以后又怎么继续学习。" }
+- { slug: alignment, en: "Alignment and interpretability", zh: "对齐与可解释性", note_en: "How to get a model to behave as intended, how that goes wrong, and what goes on inside it.", note_zh: "怎么让模型按人的意图行事，会怎么出问题，以及模型内部在发生什么。" }
+- { slug: agents, en: "Agents", zh: "Agent", note_en: "Language models that act: writing code, using a screen, remembering, searching, doing research. Programs that play poker are here too.", note_zh: "让语言模型动手做事：写代码、操作屏幕、记忆、检索、做科研。打扑克的程序也在这里。" }
+- { slug: multimodal, en: "Multimodal and robotics", zh: "多模态与机器人", note_en: "Models that see, predict what happens next, and act in a physical or simulated world.", note_zh: "能看图和视频、能预测接下来会发生什么、能在物理世界或仿真里行动的模型。" }
+- { slug: systems, en: "Systems and hardware", zh: "系统与硬件", note_en: "Making a trained model run faster and cheaper, and designing the hardware it runs on.", note_zh: "让训练好的模型跑得更快、更便宜，以及设计它跑在上面的硬件。" }
 - { slug: evaluation, en: "Evaluation", zh: "评测", note_en: "The tests that models and agents are commonly measured by.", note_zh: "现在常用来衡量模型和 agent 的测试。" }
-- { slug: agents, en: "Agents", zh: "Agent", note_en: "Language models that act: methods, coding agents, screens and games, and memory.", note_zh: "让语言模型动手做事：方法、编码 agent、操作屏幕和玩游戏，以及记忆。" }
-- { slug: retrieval, en: "Retrieval", zh: "检索", note_en: "Finding the right text, and using it in an answer.", note_zh: "找到对的文本，并用它来回答。" }
-- { slug: inference, en: "Inference and systems", zh: "推理与系统", note_en: "Making a trained model answer faster and cheaper.", note_zh: "让训练好的模型跑得更快、更便宜。" }
-- { slug: hardware, en: "Hardware and chip design", zh: "硬件与芯片设计", note_en: "Running models on FPGAs, and using models and compilers to design hardware.", note_zh: "在 FPGA 上跑模型，以及用模型和编译器来设计硬件。" }
-- { slug: embodied-ai, en: "Embodied AI", zh: "具身智能", note_en: "Models that perceive and act in a physical or simulated world.", note_zh: "在物理世界或仿真世界里感知和行动的模型。" }
-- { slug: games, en: "Games", zh: "游戏 AI", note_en: "How computers learned to play games with hidden information, poker above all.", note_zh: "计算机怎么学会玩有隐藏信息的游戏，主要是扑克。" }
-- { slug: ai-for-research, en: "AI for research", zh: "AI 做科研", note_en: "Whether AI can do research, and tell a good idea from a poor one.", note_zh: "AI 能不能做科研，能不能分辨想法的好坏。" }

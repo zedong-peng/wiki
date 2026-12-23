@@ -9,13 +9,6 @@
       venue: "ICLR 2023"
       url: "https://arxiv.org/abs/2210.03629"
       code: "https://github.com/ysymyth/ReAct"
-    - id: "agentless-2024"
-      title: "Agentless: Demystifying LLM-based Software Engineering Agents"
-      authors: ["Chunqiu Steven Xia", "Yinlin Deng", "Soren Dunn", "Lingming Zhang"]
-      year: 2024
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2407.01489"
-      code: "https://github.com/OpenAutoCoder/Agentless"
     - id: "rlm-2026"
       title: "Recursive Language Models"
       authors: ["Alex L. Zhang", "Tim Kraska", "Omar Khattab"]
@@ -23,13 +16,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2512.24601"
       code: "https://github.com/alexzhang13/rlm"
-    - id: "meta-harness"
-      title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
-      authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
-      year: 2026
-      venue: "COLM 2026"
-      url: "https://arxiv.org/abs/2603.28052"
-      code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
     - id: "anthropic-context-engineering-2025"
       title: "Effective context engineering for AI agents"
       authors: ["Prithvi Rajasekaran", "Ethan Dixon", "Carly Ryan", "Jeremy Hadfield"]
@@ -65,9 +51,16 @@
       code: "https://github.com/RecursiveMAS/RecursiveMAS"
 - en: "Coding agents and harnesses"
   zh: "编码 agent 与脚手架"
-  note_en: "Two open-source agents worth reading, two studies of how much the harness around the model matters, and an open recipe for training a model to work in a terminal."
-  note_zh: "两个值得读源码的开源 agent，两篇研究模型外面这层脚手架有多大影响，还有一套训练模型用终端干活的公开方法。"
+  note_en: "Open-source agents worth reading, how much the harness around the model matters, and agents that improve their own prompts, tools and code."
+  note_zh: "值得读源码的开源 agent，模型外面这层脚手架有多大影响，以及会改进自己的提示、工具和代码的 agent。"
   items:
+    - id: "agentless-2024"
+      title: "Agentless: Demystifying LLM-based Software Engineering Agents"
+      authors: ["Chunqiu Steven Xia", "Yinlin Deng", "Soren Dunn", "Lingming Zhang"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2407.01489"
+      code: "https://github.com/OpenAutoCoder/Agentless"
     - id: "codex-cli-2026"
       title: "Codex CLI"
       authors: ["OpenAI"]
@@ -100,6 +93,69 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.23321"
       code: "https://github.com/hamishivi/tmax"
+    - id: "meta-harness"
+      title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
+      authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
+      year: 2026
+      venue: "COLM 2026"
+      url: "https://arxiv.org/abs/2603.28052"
+      code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
+    - id: "live-swe-agent-2025"
+      page: "live-swe-agent"
+      title: "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?"
+      authors: ["Chunqiu Steven Xia", "Zhe Wang", "Yan Yang", "Yuxiang Wei", "Lingming Zhang"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2511.13646"
+      code: "https://github.com/OpenAutoCoder/live-swe-agent"
+      kind: "repo"
+      org_en: "University of Illinois Urbana-Champaign"
+      org_zh: "伊利诺伊大学厄巴纳-香槟分校"
+      date: "2025-11-17"
+      project: "http://live-swe-agent.github.io"
+      bib: |
+        @misc{live-swe-agent-2025,
+          title = {Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?},
+          author = {Chunqiu Steven Xia and Zhe Wang and Yan Yang and Yuxiang Wei and Lingming Zhang},
+          year = {2025},
+          eprint = {2511.13646},
+          archivePrefix = {arXiv},
+          url = {https://arxiv.org/abs/2511.13646}
+        }
+    - id: "darwin-godel-machine-2025"
+      title: "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents"
+      authors: ["Jenny Zhang", "Shengran Hu", "Cong Lu", "Robert Lange", "Jeff Clune"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2505.22954"
+      code: "https://github.com/jennyzzt/dgm"
+    - id: "self-harness-2026"
+      title: "Self-Harness: Harnesses That Improve Themselves"
+      authors: ["Hangfan Zhang", "Shao Zhang", "Kangcong Li", "Chen Zhang", "Yang Chen", "Yiqun Zhang", "Lei Bai", "Shuyue Hu"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.09498"
+      code: "https://github.com/qzzqzzb/Self-Harness"
+    - id: "agentic-harness-engineering-2026"
+      title: "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses"
+      authors: ["Jiahang Lin", "Shichun Liu", "Chengjun Pan", "Lizhi Lin", "Shihan Dou", "Zhiheng Xi", "Xuanjing Huang", "Hang Yan", "Zhenhua Han", "Tao Gui", "Yu-Gang Jiang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2604.25850"
+    - id: "rrsi-2026"
+      title: "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses"
+      authors: ["Peng Xia", "Rujun Han", "Zifeng Wang", "Yanfei Chen", "Yufan Zhuang", "Yoonho Lee", "Chengsong Huang", "Han Yu", "Zhongying CuiZhu", "Yifei Ming", "Huaxiu Yao", "Burak Gokturk", "Tomas Pfister", "Chen-Yu Lee"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.24972"
+      code: "https://github.com/google-research/rrsi"
+    - id: "hyperagents-2026"
+      title: "Hyperagents"
+      authors: ["Jenny Zhang", "Bingchen Zhao", "Wannan Yang", "Jakob Foerster", "Jeff Clune", "Minqi Jiang", "Sam Devlin", "Tatiana Shavrina"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.19461"
+      code: "https://github.com/facebookresearch/Hyperagents"
 - en: "Agents on screens and in games"
   zh: "操作屏幕和玩游戏的 agent"
   items:
@@ -131,11 +187,25 @@
       venue: "ICLR 2025"
       url: "https://arxiv.org/abs/2411.13543"
       code: "https://github.com/balrog-ai/BALROG"
-- en: "Memory systems"
-  zh: "记忆系统"
+- en: "Memory"
+  zh: "记忆"
   note_en: "What to write down, how to organise it, and how to find it again."
   note_zh: "记什么，怎么组织，怎么找回来。"
   items:
+    - id: "generative-agents-2023"
+      title: "Generative Agents: Interactive Simulacra of Human Behavior"
+      authors: ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"]
+      year: 2023
+      venue: "UIST 2023"
+      url: "https://arxiv.org/abs/2304.03442"
+      code: "https://github.com/joonspk-research/generative_agents"
+    - id: "coala-2024"
+      title: "Cognitive Architectures for Language Agents"
+      aka: "CoALA"
+      authors: ["Theodore R. Sumers", "Shunyu Yao", "Karthik Narasimhan", "Thomas L. Griffiths"]
+      year: 2023
+      venue: "TMLR"
+      url: "https://arxiv.org/abs/2309.02427"
     - id: "memgpt-letta-2023"
       title: "MemGPT: Towards LLMs as Operating Systems"
       authors: ["Charles Packer", "Sarah Wooders", "Kevin Lin", "Vivian Fang", "Shishir G. Patil", "Ion Stoica", "Joseph E. Gonzalez"]
@@ -206,25 +276,10 @@
       year: 2025
       venue: "GitHub"
       url: "https://github.com/thedotmack/claude-mem"
-- en: "Agents built around memory"
-  zh: "以记忆为核心的 agent"
-  items:
-    - id: "generative-agents-2023"
-      title: "Generative Agents: Interactive Simulacra of Human Behavior"
-      authors: ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"]
-      year: 2023
-      venue: "UIST 2023"
-      url: "https://arxiv.org/abs/2304.03442"
-      code: "https://github.com/joonspk-research/generative_agents"
-    - id: "coala-2024"
-      title: "Cognitive Architectures for Language Agents"
-      aka: "CoALA"
-      authors: ["Theodore R. Sumers", "Shunyu Yao", "Karthik Narasimhan", "Thomas L. Griffiths"]
-      year: 2023
-      venue: "TMLR"
-      url: "https://arxiv.org/abs/2309.02427"
-- en: "Memory benchmarks"
-  zh: "记忆评测"
+- en: "Testing memory, and when plain retrieval is enough"
+  zh: "记忆评测，以及什么时候直接检索就够了"
+  note_en: "SeCom, EMem and Fidelity Before Structure are evidence that keeping the original text and searching it well can match or beat elaborate memory structures."
+  note_zh: "SeCom、EMem 和 Fidelity Before Structure 的结果说明，保留原文、把检索做好，效果可以不输甚至超过复杂的记忆结构。"
   items:
     - id: "locomo-2024"
       title: "Evaluating Very Long-Term Conversational Memory of LLM Agents"
@@ -248,11 +303,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2602.16313"
       code: "https://github.com/ZexueHe/MemoryArena"
-- en: "When plain retrieval is enough"
-  zh: "什么时候直接检索就够了"
-  note_en: "Evidence that keeping the original text and searching it well can match or beat elaborate memory structures."
-  note_zh: "有证据表明，保留原文、把检索做好，效果可以不输甚至超过复杂的记忆结构。"
-  items:
     - id: "segment-level-memory-2025"
       title: "On Memory Construction and Retrieval for Personalized Conversational Agents"
       aka: "SeCom"
@@ -275,3 +325,407 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2601.00821"
       code: "https://github.com/tao-hpu/cog-canvas"
+- en: "Retrieval: finding the right text"
+  zh: "检索：找到对的文本"
+  note_en: "Retrievers, rewriting the query with a language model, and graphs for questions whose evidence is spread over many documents."
+  note_zh: "检索模型，用语言模型改写查询，以及用图结构回答证据分散在很多文档里的问题。"
+  items:
+    - id: "dpr-2020"
+      title: "Dense Passage Retrieval for Open-Domain Question Answering"
+      aka: "DPR"
+      authors: ["Vladimir Karpukhin", "Barlas Oğuz", "Sewon Min", "Patrick Lewis", "Ledell Wu", "Sergey Edunov", "Danqi Chen", "Wen-tau Yih"]
+      year: 2020
+      venue: "EMNLP 2020"
+      url: "https://arxiv.org/abs/2004.04906"
+      code: "https://github.com/facebookresearch/DPR"
+    - id: "colbert-2020"
+      title: "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT"
+      authors: ["Omar Khattab", "Matei Zaharia"]
+      year: 2020
+      venue: "SIGIR 2020"
+      url: "https://arxiv.org/abs/2004.12832"
+      code: "https://github.com/stanford-futuredata/ColBERT"
+    - id: "splade-v2-2021"
+      title: "SPLADE v2: Sparse Lexical and Expansion Model for Information Retrieval"
+      authors: ["Thibault Formal", "Carlos Lassance", "Benjamin Piwowarski", "Stéphane Clinchant"]
+      year: 2021
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2109.10086"
+      code: "https://github.com/naver/splade"
+    - id: "tart-2023"
+      title: "Task-aware Retrieval with Instructions"
+      aka: "TART"
+      authors: ["Akari Asai", "Timo Schick", "Patrick Lewis", "Xilun Chen", "Gautier Izacard", "Sebastian Riedel", "Hannaneh Hajishirzi", "Wen-tau Yih"]
+      year: 2022
+      venue: "Findings of ACL 2023"
+      url: "https://arxiv.org/abs/2211.09260"
+      code: "https://github.com/facebookresearch/tart"
+    - id: "hyde-2023"
+      title: "Precise Zero-Shot Dense Retrieval without Relevance Labels"
+      aka: "HyDE"
+      authors: ["Luyu Gao", "Xueguang Ma", "Jimmy Lin", "Jamie Callan"]
+      year: 2022
+      venue: "ACL 2023"
+      url: "https://arxiv.org/abs/2212.10496"
+      code: "https://github.com/texttron/hyde"
+    - id: "query2doc-2023"
+      title: "Query2doc: Query Expansion with Large Language Models"
+      authors: ["Liang Wang", "Nan Yang", "Furu Wei"]
+      year: 2023
+      venue: "EMNLP"
+      url: "https://arxiv.org/abs/2303.07678"
+    - id: "hipporag-2024"
+      title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for LLMs"
+      authors: ["Bernal Jiménez Gutiérrez", "Yiheng Shu", "Yu Gu", "Michihiro Yasunaga", "Yu Su"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2405.14831"
+      code: "https://github.com/OSU-NLP-Group/HippoRAG"
+    - id: "think-on-graph-2-2025"
+      title: "Think-on-Graph 2.0: Deep and Faithful Large Language Model Reasoning with Knowledge-guided Retrieval Augmented Generation"
+      authors: ["Shengjie Ma", "Chengjin Xu", "Xuhui Jiang", "Muzhi Li", "Huaren Qu", "Cehao Yang", "Jiaxin Mao", "Jian Guo"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2407.10805"
+      code: "https://github.com/DataArcTech/ToG-2"
+    - id: "memorag-2025"
+      title: "MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation"
+      authors: ["Hongjin Qian", "Zheng Liu", "Peitian Zhang", "Kelong Mao", "Defu Lian", "Zhicheng Dou", "Tiejun Huang"]
+      year: 2024
+      venue: "WWW 2025"
+      url: "https://arxiv.org/abs/2409.05591"
+      code: "https://github.com/qhjqhj00/MemoRAG"
+- en: "Retrieval steered by the model"
+  zh: "检索：由模型来主导"
+  note_en: "The model decides when to search again, and for what. LOTUS and Palimpzest have it filter, join and rank tables of text."
+  note_zh: "由模型决定什么时候再搜、搜什么。LOTUS 和 Palimpzest 让它对文本表做过滤、连接和排序。"
+  items:
+    - id: "ircot-2023"
+      title: "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions"
+      aka: "IRCoT"
+      authors: ["Harsh Trivedi", "Niranjan Balasubramanian", "Tushar Khot", "Ashish Sabharwal"]
+      year: 2022
+      venue: "ACL"
+      url: "https://arxiv.org/abs/2212.10509"
+      code: "https://github.com/StonyBrookNLP/ircot"
+    - id: "flare-2023"
+      title: "Active Retrieval Augmented Generation"
+      aka: "FLARE"
+      authors: ["Zhengbao Jiang", "Frank F. Xu", "Luyu Gao", "Zhiqing Sun", "Qian Liu", "Jane Dwivedi-Yu", "Yiming Yang", "Jamie Callan", "Graham Neubig"]
+      year: 2023
+      venue: "EMNLP"
+      url: "https://arxiv.org/abs/2305.06983"
+      code: "https://github.com/jzbjyb/FLARE"
+    - id: "iter-retgen-2023"
+      title: "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy"
+      aka: "Iter-RetGen"
+      authors: ["Zhihong Shao", "Yeyun Gong", "Yelong Shen", "Minlie Huang", "Nan Duan", "Weizhu Chen"]
+      year: 2023
+      venue: "EMNLP 2023"
+      url: "https://arxiv.org/abs/2305.15294"
+    - id: "self-rag-2024"
+      title: "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+      authors: ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2310.11511"
+      code: "https://github.com/AkariAsai/self-rag"
+    - id: "dsp-2022"
+      title: "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP"
+      aka: "DSP"
+      authors: ["Omar Khattab", "Keshav Santhanam", "Xiang Lisa Li", "David Hall", "Percy Liang", "Christopher Potts", "Matei Zaharia"]
+      year: 2022
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2212.14024"
+      code: "https://github.com/stanfordnlp/dspy"
+    - id: "lotus-2025"
+      title: "Semantic Operators: A Declarative Model for Rich, AI-based Data Processing"
+      aka: "LOTUS"
+      authors: ["Liana Patel", "Siddharth Jha", "Melissa Pan", "Harshit Gupta", "Parth Asawa", "Carlos Guestrin", "Matei Zaharia"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2407.11418"
+      code: "https://github.com/lotus-data/lotus"
+    - id: "palimpzest-2024"
+      title: "Palimpzest: A Declarative System for Optimizing AI Workloads"
+      authors: ["Chunwei Liu", "Matthew Russo", "Michael Cafarella", "Lei Cao", "Peter Baille Chen", "Zui Chen", "Michael Franklin", "Tim Kraska", "Samuel Madden", "Gerardo Vitagliano"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2405.14696"
+      code: "https://github.com/mitdbg/palimpzest"
+- en: "Retrieval: benchmarks and diagnosis"
+  zh: "检索：评测与诊断"
+  items:
+    - id: "beir-2021"
+      title: "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models"
+      authors: ["Nandan Thakur", "Nils Reimers", "Andreas Rücklé", "Abhishek Srivastava", "Iryna Gurevych"]
+      year: 2021
+      venue: "NeurIPS 2021"
+      url: "https://arxiv.org/abs/2104.08663"
+      code: "https://github.com/beir-cellar/beir"
+    - id: "bright-2025"
+      title: "BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval"
+      authors: ["Hongjin Su", "Howard Yen", "Mengzhou Xia", "Weijia Shi", "Niklas Muennighoff", "Han-yu Wang", "Haisu Liu", "Quan Shi", "Zachary S. Siegel", "Michael Tang", "Ruoxi Sun", "Jinsung Yoon", "Sercan O. Arik", "Danqi Chen", "Tao Yu"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2407.12883"
+      code: "https://github.com/xlang-ai/BRIGHT"
+    - id: "followir-2025"
+      title: "FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions"
+      authors: ["Orion Weller", "Benjamin Chang", "Sean MacAvaney", "Kyle Lo", "Arman Cohan", "Benjamin Van Durme", "Dawn Lawrie", "Luca Soldaini"]
+      year: 2024
+      venue: "NAACL 2025"
+      url: "https://arxiv.org/abs/2403.15246"
+      code: "https://github.com/orionw/FollowIR"
+    - id: "ragchecker-2024"
+      title: "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation"
+      authors: ["Dongyu Ru", "Lin Qiu", "Xiangkun Hu", "Tianhang Zhang", "Peng Shi", "Shuaichen Chang", "Jiayang Cheng", "Cunxiang Wang", "Shichao Sun", "Huanyu Li", "Zizhao Zhang", "Binjie Wang", "Jiarong Jiang", "Tong He", "Zhiguo Wang", "Pengfei Liu", "Yue Zhang", "Zheng Zhang"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2408.08067"
+      code: "https://github.com/amazon-science/RAGChecker"
+    - id: "codesearchnet-2019"
+      title: "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search"
+      authors: ["Hamel Husain", "Ho-Hsiang Wu", "Tiferet Gazit", "Miltiadis Allamanis", "Marc Brockschmidt"]
+      year: 2019
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/1909.09436"
+      code: "https://github.com/github/CodeSearchNet"
+    - id: "coir-2024"
+      title: "CoIR: A Comprehensive Benchmark for Code Information Retrieval Models"
+      authors: ["Xiangyang Li", "Kuicai Dong", "Yi Quan Lee", "Wei Xia", "Yichun Yin", "Hao Zhang", "Yong Liu", "Defu Lian", "Yasheng Wang"]
+      year: 2024
+      venue: "ACL 2025"
+      url: "https://arxiv.org/abs/2407.02883"
+      code: "https://github.com/CoIR-team/coir"
+- en: "AI that does research"
+  zh: "做科研的 AI"
+  note_en: "Running experiments and writing them up, and what is harder to test: judging which ideas are good."
+  note_zh: "跑实验、写论文，以及更难测的一件事：判断想法的好坏。"
+  items:
+    - id: "lu-2024-ai-scientist"
+      title: "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery"
+      authors: ["Chris Lu", "Cong Lu", "Robert Tjarko Lange", "Jakob Foerster", "Jeff Clune", "David Ha"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2408.06292"
+      code: "https://github.com/SakanaAI/AI-Scientist"
+    - id: "starace-2025-paperbench"
+      title: "PaperBench: Evaluating AI's Ability to Replicate AI Research"
+      authors: ["Giulio Starace", "Oliver Jaffe", "Dane Sherburn", "James Aung", "Jun Shern Chan", "Leon Maksin", "Rachel Dias", "Evan Mays", "Benjamin Kinsella", "Wyatt Thompson", "Johannes Heidecke", "Amelia Glaese", "Tejal Patwardhan"]
+      year: 2025
+      venue: "ICML 2025"
+      url: "https://arxiv.org/abs/2504.01848"
+      code: "https://github.com/openai/frontier-evals"
+    - id: "liang-2025-mlr-bench"
+      title: "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research"
+      authors: ["Hui Chen", "Miao Xiong", "Yujie Lu", "Wei Han", "Ailin Deng", "Yufei He", "Jiaying Wu", "Yibo Li", "Yue Liu", "Bryan Hooi"]
+      year: 2025
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2505.19955"
+      code: "https://github.com/chchenhui/mlrbench"
+    - id: "why-llms-arent-scientists"
+      title: "Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts"
+      authors: ["Dhruv Trehan", "Paras Chopra"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.03315"
+      code: "https://github.com/Lossfunk/ai-scientist-artefacts-v1"
+    - id: "posttrainbench-2026"
+      title: "PostTrainBench: Can LLM Agents Automate LLM Post-Training?"
+      authors: ["Ben Rank", "Hardik Bhatnagar", "Ameya Prabhu", "Shira Eisenberg", "Karina Nguyen", "Matthias Bethge", "Maksym Andriushchenko"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.08640"
+      code: "https://github.com/aisa-group/PostTrainBench"
+    - id: "terminal-bench-science-2026"
+      title: "Terminal-Bench-Science 0.1"
+      authors: ["Steven Dillmann", "others"]
+      year: 2026
+      venue: "Terminal-Bench-Science (blog)"
+      url: "https://www.terminal-bench-science.ai/announcement"
+      code: "https://github.com/harbor-framework/terminal-bench-science"
+    - id: "gong-2025-economics-taste"
+      title: "LLMs learn scientific taste from institutional traces across the social sciences"
+      authors: ["Ziqing Gong", "Ning Li", "Huaikang Zhou"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.16659"
+      code: "https://github.com/FutureTech-OB/ai-taste"
+    - id: "ke-2015-sleeping-beauty"
+      title: "Defining and identifying Sleeping Beauties in science"
+      authors: ["Qing Ke", "Emilio Ferrara", "Filippo Radicchi", "Alessandro Flammini"]
+      year: 2015
+      venue: "PNAS"
+      url: "https://arxiv.org/abs/1505.06454"
+    - id: "li-2026-preference-leakage"
+      title: "Preference Leakage: A Contamination Problem in LLM-as-a-judge"
+      authors: ["Dawei Li", "Renliang Sun", "Yue Huang", "Ming Zhong", "Bohan Jiang", "Jiawei Han", "Xiangliang Zhang", "Wei Wang", "Huan Liu"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2502.01534"
+      code: "https://github.com/David-Li0406/Preference-Leakage"
+- en: "Poker: programs and solving"
+  zh: "扑克：强程序与求解"
+  note_en: "Most strong programs compute an approximate equilibrium by counterfactual regret minimisation, then search again during the hand. AIVAT and LBR help tell skill from luck."
+  note_zh: "强的程序大多先用反事实遗憾最小化算出一个近似均衡，对局中再实时搜索。AIVAT 和 LBR 用来把水平和运气分开。"
+  items:
+    - id: "deepstack-2017"
+      title: "DeepStack: Expert-Level Artificial Intelligence in Heads-Up No-Limit Poker"
+      authors: ["Matej Moravčík", "Martin Schmid", "Neil Burch", "Viliam Lisý", "Dustin Morrill", "Nolan Bard", "Trevor Davis", "Kevin Waugh", "Michael Johanson", "Michael Bowling"]
+      year: 2017
+      venue: "Science"
+      url: "https://arxiv.org/abs/1701.01724"
+      code: "https://github.com/lifrordi/DeepStack-Leduc"
+    - id: "libratus-2018"
+      title: "Superhuman AI for heads-up no-limit poker: Libratus beats top professionals"
+      authors: ["Noam Brown", "Tuomas Sandholm"]
+      year: 2018
+      venue: "Science"
+      url: "https://doi.org/10.1126/science.aao1733"
+    - id: "pluribus-2019"
+      title: "Superhuman AI for multiplayer poker"
+      aka: "Pluribus"
+      authors: ["Noam Brown", "Tuomas Sandholm"]
+      year: 2019
+      venue: "Science"
+      url: "https://doi.org/10.1126/science.aay2400"
+    - id: "rebel-2020"
+      title: "Combining Deep Reinforcement Learning and Search for Imperfect-Information Games"
+      aka: "ReBeL"
+      authors: ["Noam Brown", "Anton Bakhtin", "Adam Lerer", "Qucheng Gong"]
+      year: 2020
+      venue: "NeurIPS 2020"
+      url: "https://arxiv.org/abs/2007.13544"
+      code: "https://github.com/facebookresearch/rebel"
+    - id: "alphaholdem-2022"
+      title: "AlphaHoldem: High-Performance Artificial Intelligence for Heads-Up No-Limit Poker via End-to-End Reinforcement Learning"
+      authors: ["Enmin Zhao", "Renye Yan", "Jinqiu Li", "Kai Li", "Junliang Xing"]
+      year: 2022
+      venue: "AAAI 2022"
+      url: "https://ojs.aaai.org/index.php/AAAI/article/view/20394"
+    - id: "cfr-2007"
+      title: "Regret Minimization in Games with Incomplete Information"
+      aka: "CFR"
+      authors: ["Martin Zinkevich", "Michael Johanson", "Michael Bowling", "Carmelo Piccione"]
+      year: 2007
+      venue: "NeurIPS 2007"
+      url: "https://proceedings.neurips.cc/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html"
+    - id: "cfr-plus-2015"
+      title: "Solving Heads-Up Limit Texas Hold'em"
+      aka: "CFR+"
+      authors: ["Oskari Tammelin", "Neil Burch", "Michael Johanson", "Michael Bowling"]
+      year: 2015
+      venue: "IJCAI 2015"
+      url: "https://www.ijcai.org/Proceedings/15/Papers/097.pdf"
+    - id: "cfr-d-2013"
+      title: "Solving Imperfect Information Games Using Decomposition"
+      aka: "CFR-D"
+      authors: ["Neil Burch", "Michael Johanson", "Michael Bowling"]
+      year: 2013
+      venue: "AAAI 2014"
+      url: "https://arxiv.org/abs/1303.4441"
+    - id: "safe-nested-subgame-2017"
+      title: "Safe and Nested Subgame Solving for Imperfect-Information Games"
+      authors: ["Noam Brown", "Tuomas Sandholm"]
+      year: 2017
+      venue: "NeurIPS 2017"
+      url: "https://arxiv.org/abs/1705.02955"
+    - id: "depth-limited-solving-2018"
+      title: "Depth-Limited Solving for Imperfect-Information Games"
+      authors: ["Noam Brown", "Tuomas Sandholm", "Brandon Amos"]
+      year: 2018
+      venue: "NeurIPS 2018"
+      url: "https://arxiv.org/abs/1805.08195"
+    - id: "aivat-2016"
+      title: "AIVAT: A New Variance Reduction Technique for Agent Evaluation in Imperfect Information Games"
+      authors: ["Neil Burch", "Martin Schmid", "Matej Moravčík", "Michael Bowling"]
+      year: 2016
+      venue: "AAAI 2018"
+      url: "https://arxiv.org/abs/1612.06915"
+    - id: "lbr-2016"
+      title: "Equilibrium Approximation Quality of Current No-Limit Poker Bots"
+      aka: "LBR"
+      authors: ["Viliam Lisý", "Michael Bowling"]
+      year: 2016
+      venue: "AAAI 2017 workshop"
+      url: "https://arxiv.org/abs/1612.07547"
+    - id: "bayes-bluff-2005"
+      title: "Bayes' Bluff: Opponent Modelling in Poker"
+      authors: ["Finnegan Southey", "Michael P. Bowling", "Bryce Larson", "Carmelo Piccione", "Neil Burch", "Darse Billings", "Chris Rayner"]
+      year: 2005
+      venue: "UAI 2005"
+      url: "https://arxiv.org/abs/1207.1411"
+    - id: "texassolver-2020"
+      title: "TexasSolver"
+      authors: ["bupticybee"]
+      year: 2020
+      venue: "GitHub"
+      url: "https://github.com/bupticybee/TexasSolver"
+    - id: "gtowizard-benchmark-2026"
+      title: "GTO Wizard Benchmark"
+      authors: ["Marc-Antoine Provost", "Nejc Ilenic", "Christopher Solinas", "Philippe Beardsell"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.23660"
+      code: "https://github.com/gtowizard-ai/researcher-api-client"
+- en: "Self-play reinforcement learning"
+  zh: "自博弈强化学习"
+  items:
+    - id: "nfsp-2016"
+      title: "Deep Reinforcement Learning from Self-Play in Imperfect-Information Games"
+      aka: "NFSP"
+      authors: ["Johannes Heinrich", "David Silver"]
+      year: 2016
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/1603.01121"
+    - id: "exit-2017"
+      title: "Thinking Fast and Slow with Deep Learning and Tree Search"
+      aka: "Expert Iteration"
+      authors: ["Thomas Anthony", "Zheng Tian", "David Barber"]
+      year: 2017
+      venue: "NeurIPS 2017"
+      url: "https://arxiv.org/abs/1705.08439"
+    - id: "deepnash-2022"
+      title: "Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning"
+      aka: "DeepNash"
+      authors: ["Julien Perolat", "others"]
+      year: 2022
+      venue: "Science"
+      url: "https://arxiv.org/abs/2206.15378"
+    - id: "ataraxos-2025"
+      title: "Scalable Decision Making for Games of Imperfect Information"
+      aka: "Ataraxos"
+      authors: ["Samuel Sokota", "Eugene Vinitsky", "Hengyuan Hu", "Zhiyuan Fan", "J. Zico Kolter", "Gabriele Farina"]
+      year: 2025
+      venue: "Nature"
+      url: "https://arxiv.org/abs/2511.07312"
+    - id: "mmd-2022"
+      title: "A Unified Approach to Reinforcement Learning, Quantal Response Equilibria, and Two-Player Zero-Sum Games"
+      aka: "MMD"
+      authors: ["Samuel Sokota", "Ryan D'Orazio", "J. Zico Kolter", "Nicolas Loizou", "Marc Lanctot", "Ioannis Mitliagkas", "Noam Brown", "Christian Kroer"]
+      year: 2022
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2206.05825"
+      code: "https://github.com/ssokota/mmd"
+    - id: "reevaluating-pg-2025"
+      title: "Reevaluating Policy Gradient Methods for Imperfect-Information Games"
+      authors: ["Max Rudolph", "Nathan Lichtlé", "Sobhan Mohammadpour", "Alexandre Bayen", "J. Zico Kolter", "Amy Zhang", "Gabriele Farina", "Eugene Vinitsky", "Samuel Sokota"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2502.08938"
+      code: "https://github.com/nathanlct/IIG-RL-Benchmark"
+    - id: "openspiel-2019"
+      title: "OpenSpiel: A Framework for Reinforcement Learning in Games"
+      authors: ["Marc Lanctot", "others"]
+      year: 2019
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/1908.09453"
+      code: "https://github.com/google-deepmind/open_spiel"
+    - id: "spiral-2025"
+      title: "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning"
+      authors: ["Bo Liu", "Leon Guertler", "Simon Yu", "Zichen Liu", "Penghui Qi", "Daniel Balcells", "Mickel Liu", "Cheston Tan", "Weiyan Shi", "Min Lin", "Wee Sun Lee", "Natasha Jaques"]
+      year: 2025
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2506.24119"
+      code: "https://github.com/spiral-rl/spiral"
