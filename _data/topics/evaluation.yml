@@ -1,9 +1,5 @@
-# Understanding and evaluation: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
-- en: "Interpretability"
-  zh: "可解释性"
-  note_en: "Looking inside the model. Refusal, persona and other traits can often be found, and sometimes changed, as a direction in the activations."
-  note_zh: "看模型内部。拒答、人格这类特征，常常能在激活里找到一个对应的方向，有时还能沿着它去改。"
-  items:
+# Understanding and evaluation: its works, read by the area page in both languages, which sorts them by year. AGENTS.md describes the fields.
+- items:
     - id: "refusal-direction-2024"
       title: "Refusal in Language Models Is Mediated by a Single Direction"
       authors: ["Andy Arditi", "Oscar Obeso", "Aaquib Syed", "Daniel Paleka", "Nina Panickssery", "Wes Gurnee", "Neel Nanda"]
@@ -18,11 +14,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2507.21509"
       code: "https://github.com/safety-research/persona_vectors"
-- en: "Tests of agents"
-  zh: "Agent 评测"
-  note_en: "Fixing code, using a terminal or a computer, browsing, customer service, office work and replicating papers."
-  note_zh: "改代码、用终端、操作电脑、上网查资料、客服、办公，以及复现论文。"
-  items:
     - id: "swebench-2024"
       title: "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
       authors: ["Carlos E. Jimenez", "John Yang", "Alexander Wettig", "Shunyu Yao", "Kexin Pei", "Ofir Press", "Karthik Narasimhan"]
@@ -70,9 +61,6 @@
       venue: "ICML 2025"
       url: "https://arxiv.org/abs/2504.01848"
       code: "https://github.com/openai/frontier-evals"
-- en: "Tests of general ability and memory"
-  zh: "通用能力与记忆评测"
-  items:
     - id: "hle-2025"
       title: "Humanity's Last Exam"
       aka: "HLE"

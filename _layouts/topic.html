@@ -2,15 +2,12 @@
 layout: default
 ---
 {% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
-<div class="post-body">
-  {% include toc.html %}
-  <div class="col prose">
-    {{ content }}
+<div class="col prose">
     {% for s in site.data.topics[page.area] %}
-      <h2>{% if zh %}{{ s.zh }}{% else %}{{ s.en }}{% endif %}</h2>
-      {% if s.note_en %}<p>{% if zh %}{{ s.note_zh }}{% else %}{{ s.note_en }}{% endif %}</p>{% endif %}
+      {% if s.en %}<h2>{% if zh %}{{ s.zh }}{% else %}{{ s.en }}{% endif %}</h2>{% endif %}
+      {% assign works = s.items | sort: 'year' | reverse %}
       <ul class="w-list">
-        {% for w in s.items %}
+        {% for w in works %}
           <li>
             {% if w.page %}<a class="w-name" href="{{ page.url | append: w.page | append: '/' | relative_url }}">{{ w.title }}</a>{% else %}<a class="w-name w-out" href="{{ w.url }}">{{ w.title }}</a>{% endif %}
             {% assign year = w.year | append: "" %}<span class="w-meta">{% if w.aka %}{{ w.aka }} · {% endif %}{{ w.authors[0] }}{% if w.authors.size > 1 %}{% if zh %} 等{% else %} et al.{% endif %}{% endif %}{% unless w.venue contains year %} · {{ year }}{% endunless %}{% unless w.venue == 'arXiv' or w.venue == '' %} · {{ w.venue }}{% endunless %}{% if w.code %} · <a href="{{ w.code }}">{% if zh %}代码{% else %}code{% endif %}</a>{% endif %}</span>
@@ -18,6 +15,4 @@ layout: default
         {% endfor %}
       </ul>
     {% endfor %}
-  </div>
 </div>
-<script defer src="/assets/js/toc.js"></script>

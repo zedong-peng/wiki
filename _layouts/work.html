@@ -3,9 +3,7 @@ layout: default
 ---
 {% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
 {% for s in site.data.topics[page.topic] %}{% for i in s.items %}{% if i.id == page.ref %}{% assign w = i %}{% endif %}{% endfor %}{% endfor %}
-<div class="post-body">
-  {% include toc.html %}
-  <div class="col prose">
+<div class="col prose">
     <dl class="w-box">
       <dt>{% if zh %}作者{% else %}Authors{% endif %}</dt><dd>{{ w.authors | join: ', ' }}</dd>
       {% if w.org_en %}<dt>{% if zh %}机构{% else %}Affiliation{% endif %}</dt><dd>{% if zh %}{{ w.org_zh }}{% else %}{{ w.org_en }}{% endif %}</dd>{% endif %}
@@ -16,7 +14,5 @@ layout: default
     {{ content }}
     <h2>{% if zh %}引用{% else %}Cite{% endif %}</h2>
     <pre><code>{{ w.bib | strip | escape }}</code></pre>
-  </div>
 </div>
-<script defer src="/assets/js/toc.js"></script>
 <script defer src="/assets/js/copy.js"></script>

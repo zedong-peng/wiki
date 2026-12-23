@@ -1,7 +1,5 @@
-# Systems and hardware: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
-- en: "Inference"
-  zh: "推理"
-  items:
+# Systems and hardware: its works, read by the area page in both languages, which sorts them by year. AGENTS.md describes the fields.
+- items:
     - id: "vllm-2023"
       title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
       aka: "vLLM"
@@ -51,11 +49,6 @@
       venue: "Thinking Machines (blog)"
       url: "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
       code: "https://github.com/thinking-machines-lab/batch_invariant_ops"
-- en: "Hardware"
-  zh: "硬件"
-  note_en: "FlightLLM runs a language model on an FPGA. ScaleHLS is a compiler that turns high-level code into circuits."
-  note_zh: "FlightLLM 在 FPGA 上跑语言模型。ScaleHLS 是把高层代码变成电路的编译器。"
-  items:
     - id: "flightllm-2024"
       title: "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs"
       authors: ["Shulin Zeng", "Jun Liu", "Guohao Dai", "Xinhao Yang", "Tianyu Fu", "Hongyi Wang", "Wenheng Ma", "Hanbo Sun", "Shiyao Li", "Zixiao Huang", "Yadong Dai", "Jintao Li", "Zehao Wang", "Ruoyu Zhang", "Kairui Wen", "Xuefei Ning", "Yu Wang"]

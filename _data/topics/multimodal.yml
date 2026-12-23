@@ -1,9 +1,5 @@
-# Multimodal and robotics: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
-- en: "World models"
-  zh: "世界模型"
-  note_en: "Predict what happens next, then plan or train inside the prediction. DreamZero has the video model output robot actions."
-  note_zh: "先学会预测接下来会发生什么，再在预测里做规划或训练。DreamZero 让视频模型直接输出机器人动作。"
-  items:
+# Multimodal and robotics: its works, read by the area page in both languages, which sorts them by year. AGENTS.md describes the fields.
+- items:
     - id: "vjepa2-2025"
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
       authors: ["Mido Assran", "others"]
@@ -31,11 +27,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2602.15922"
       code: "https://github.com/dreamzero0/dreamzero"
-- en: "Robot policies"
-  zh: "机器人策略"
-  note_en: "Mostly vision-language-action models: a pretrained vision-language model that outputs robot actions. Open X-Embodiment pools data from many kinds of robot."
-  note_zh: "大多是视觉-语言-动作模型：在预训练的视觉语言模型上直接输出机器人动作。Open X-Embodiment 汇集了很多种机器人的数据。"
-  items:
     - id: "open-x-embodiment-2023"
       title: "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
       authors: ["Open X-Embodiment Collaboration"]
@@ -71,11 +62,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2503.14734"
       code: "https://github.com/NVIDIA/Isaac-GR00T"
-- en: "Whole-body motion"
-  zh: "全身动作"
-  note_en: "One controller that can follow many human motions, in simulation or on a humanoid robot."
-  note_zh: "一个控制器跟随各种人体动作，有的在仿真里，有的在人形机器人上。"
-  items:
     - id: "phc-2023"
       title: "Perpetual Humanoid Control for Real-time Simulated Avatars"
       aka: "PHC"

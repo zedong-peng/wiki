@@ -1,9 +1,5 @@
-# Agents: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
-- en: "Harnesses and coding agents"
-  zh: "Harness 与编码 agent"
-  note_en: "The harness is the code around the model: the loop, the tools and the prompts. Codex CLI and pi are open source and worth reading. Meta-Harness searches for a better one automatically."
-  note_zh: "Harness 是模型外面那层代码：循环、工具和提示。Codex CLI 和 pi 是开源的，值得读源码。Meta-Harness 自动搜索更好的 harness。"
-  items:
+# Agents: its works, read by the area page in both languages, which sorts them by year. AGENTS.md describes the fields.
+- items:
     - id: "react-2022"
       title: "ReAct: Synergizing Reasoning and Acting in Language Models"
       authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
@@ -30,11 +26,6 @@
       venue: "COLM 2026"
       url: "https://arxiv.org/abs/2603.28052"
       code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
-- en: "Context, memory and search"
-  zh: "上下文、记忆与检索"
-  note_en: "What to put in front of the model, what to write down for later, and how to find it again."
-  note_zh: "把什么放到模型面前，把什么记下来以后用，以及怎么再找回来。"
-  items:
     - id: "anthropic-context-engineering-2025"
       title: "Effective context engineering for AI agents"
       authors: ["Prithvi Rajasekaran", "Ethan Dixon", "Carly Ryan", "Jeremy Hadfield"]
@@ -84,11 +75,6 @@
       venue: "ICLR 2024"
       url: "https://arxiv.org/abs/2310.11511"
       code: "https://github.com/AkariAsai/self-rag"
-- en: "Self-improvement and doing research"
-  zh: "自我改进与做科研"
-  note_en: "The weights stay the same. What gets better is the prompt, the notes, the tools or the agent's own code. The AI Scientist runs research from the idea to the paper."
-  note_zh: "权重不变，变好的是提示、笔记、工具或 agent 自己的代码。The AI Scientist 从想法到论文把科研走一遍。"
-  items:
     - id: "gepa-2025"
       title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
       authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
@@ -138,11 +124,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2408.06292"
       code: "https://github.com/SakanaAI/AI-Scientist"
-- en: "Poker"
-  zh: "扑克"
-  note_en: "The other player's cards are hidden, so a program cannot simply search ahead as in chess. CFR computes an approximate equilibrium; Pluribus also searches during the hand."
-  note_zh: "对手的牌看不见，所以不能像下棋那样直接往后搜。CFR 用来算近似均衡，Pluribus 在对局中还会实时搜索。"
-  items:
     - id: "cfr-2007"
       title: "Regret Minimization in Games with Incomplete Information"
       aka: "CFR"

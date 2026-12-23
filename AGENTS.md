@@ -5,8 +5,8 @@ A public site at https://zedongpeng.com/wiki/: Research, then an area, then its 
 ## Where things are
 
 - `_data/areas.yml`: the areas on the home page, in order.
-- `_data/topics/<area>.yml`: the area's sections and works, with authors, links and BibTeX. Both languages read it, so a fact about a work is written once. `year` is when the work first appeared and `venue` where it was published, with its own year when known. `aka` is the name people use when the title does not say it. More than 20 authors are the first and `others`; a work with a page lists them all.
-- `<area>/index.md` and `zh/<area>/index.md`: an area's introduction.
+- `_data/topics/<area>.yml`: the area's works, with authors, links and BibTeX. Both languages read it, so a fact about a work is written once. `year` is when the work first appeared and `venue` where it was published, with its own year when known. `aka` is the name people use when the title does not say it. More than 20 authors are the first and `others`; a work with a page lists them all.
+- `<area>/index.md` and `zh/<area>/index.md`: only the area's title; the list comes from the data.
 - `<area>/<page>.md` and `zh/<area>/<page>.md`: a work's page in each language. `ref` is the work's `id` in the data file, whose `page` names the file.
 - The style, header and footer come from the homepage (`/assets/` on zedongpeng.com). `assets/wiki.css` holds only what the wiki adds.
 
@@ -20,13 +20,15 @@ One level: no groups above the areas, no pages below them except a work's own. T
 4. It makes a trained model run faster or cheaper, or is about hardware: Systems and hardware.
 5. It is about how a model is built or how its weights learn: Models and training.
 
-Alignment is a purpose, not a step, so it is not an area: training a model to behave well is in Models and training, as in Anthropic's own account of how Claude is trained. Sections follow the frontier labs where they have a division to follow: the training sections are modelled on Anthropic's stages.
+Alignment is a purpose, not a step, so it is not an area: training a model to behave well is in Models and training. The areas are settled (2026-12-23); do not regroup unless Zedong asks.
 
-The areas are settled (2026-12-23). A new topic goes into an existing section. Do not regroup unless Zedong asks.
+Every division costs upkeep, so an area is one list, sorted by year on the page. Only an area of more than about 25 works has sections, at most three.
+
+Pages show the works and little else: no introductions, notes on sections, descriptions of areas, contents lists or decoration.
 
 ## Adding a work
 
-1. The wiki stays small enough to read: under 100 works, and at most about eight in a section. Add a work only if Zedong brought it up or already knows it, and it is one its field cannot be understood without, or it changes the picture. Many citations or a place on somebody's list are not enough. When a section is full, a new work replaces the weakest one. Most works need only their entry in the data file; write a page for one Zedong has read or keeps coming back to.
+1. The wiki stays small enough to read: under 100 works. Add a work only if Zedong brought it up or already knows it, and it is one its field cannot be understood without, or it changes the picture. Many citations or a place on somebody's list are not enough. When it is full, a new work replaces the weakest one. Most works need only their entry in the data file; write a page for one Zedong has read or keeps coming back to.
 2. Check the title, first author and link against the original.
 3. For a page, read the original, not a summary of it. Every number comes from there.
 4. Write for someone who has not read it: what problem, how it works, what was found, where it falls short.

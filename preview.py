@@ -16,7 +16,7 @@ subprocess.run(["docker", "run", "--rm", "--user", f"{os.getuid()}:{os.getgid()}
                 "--entrypoint", "jekyll", image, "build", "--quiet", "--disable-disk-cache", "-d", "/w/_preview"], check=True)
 (out / "home").mkdir()
 shutil.copy(home / "assets/css/site.css", out / "home/site.css")
-for name in ("site-header", "site-footer", "toc", "copy"):
+for name in ("site-header", "site-footer", "copy"):
     text = (home / f"_site/assets/js/{name}.js").read_text()
     (out / f"home/{name}.js").write_text(re.sub(r'href=(\\?["\'])/', r"href=\1https://zedongpeng.com/", text))
 for page in out.rglob("*.html"):
