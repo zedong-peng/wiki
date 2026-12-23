@@ -1,4 +1,4 @@
-# The works of Systems, read by the page in both languages, which groups them by year. AGENTS.md describes the fields.
+# The works of Systems, read by the page in both languages, which groups them by year.
 - id: "vllm-2023"
   title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
   aka: "vLLM"

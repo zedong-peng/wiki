@@ -1,4 +1,4 @@
-# The works of Training, read by the page in both languages, which groups them by year. AGENTS.md describes the fields.
+# The works of Training, read by the page in both languages, which groups them by year.
 - id: "transformers-are-rnns-2020"
   title: "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention"
   authors: ["Angelos Katharopoulos", "Apoorv Vyas", "Nikolaos Pappas", "Francois Fleuret"]

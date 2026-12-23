@@ -1,4 +1,4 @@
-# The works of Agents, read by the page in both languages, which groups them by year. AGENTS.md describes the fields.
+# The works of Agents, read by the page in both languages, which groups them by year.
 - id: "react-2022"
   title: "ReAct: Synergizing Reasoning and Acting in Language Models"
   authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
