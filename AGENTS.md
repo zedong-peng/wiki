@@ -12,16 +12,17 @@ A public site at https://zedongpeng.com/wiki/: Research, then an area, then its 
 
 ## Areas
 
-One level: no groups above the areas, no pages below them except a work's own. The six areas follow how Anthropic and OpenAI divide their research, and each answers one question. A work goes to the first one that fits, so it has exactly one place:
+One level: no groups above the areas, no pages below them except a work's own. The five areas are the steps of making and using a model. A work goes to the first one that fits, so it has exactly one place:
 
-1. Its main result is a test: Evaluation.
-2. It explains why a model behaves as it does, or makes it behave as intended: Alignment and interpretability.
-3. It sees, predicts or acts in the physical world: Multimodal and robotics.
-4. It gets things done in software without changing the weights: Agents.
-5. It makes a trained model run faster or cheaper, or is about hardware: Systems and hardware.
-6. It is about how a model is built or how its weights learn: Models and training.
+1. Its main result is a test, or it looks inside a model to explain it: Understanding and evaluation.
+2. It sees, predicts or acts in the physical world: Multimodal and robotics. An agent whose actions end in a robot goes here.
+3. It gets things done in software without changing the weights: Agents.
+4. It makes a trained model run faster or cheaper, or is about hardware: Systems and hardware.
+5. It is about how a model is built or how its weights learn: Models and training.
 
-A new topic goes into an existing section. Add an area only when a work fits none of the six.
+Alignment is a purpose, not a step, so it is not an area: training a model to behave well is in Models and training, as in Anthropic's own account of how Claude is trained. Sections follow the frontier labs where they have a division to follow: the training sections are modelled on Anthropic's stages.
+
+The areas are settled (2026-12-23). A new topic goes into an existing section. Do not regroup unless Zedong asks.
 
 ## Adding a work
 

@@ -1,8 +1,8 @@
 # Models and training: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
 - en: "Architectures"
   zh: "模型结构"
-  note_en: "Ordinary attention looks back at every earlier token, so its cost grows with the text. Linear attention and Mamba compress the past into a state of fixed size. mHC changes the connections between layers."
-  note_zh: "普通注意力每一步都要回看前面所有 token，文本越长越贵。线性注意力和 Mamba 把过去压缩进一个固定大小的状态。mHC 改的是层与层之间的连接。"
+  note_en: "Ordinary attention looks back at every earlier token, so its cost grows with the text. Linear attention and Mamba compress the past into a state of fixed size. mHC changes the connections between layers. The others are diffusion models: the language models among them start from masks and fill them in over several passes, not from left to right."
+  note_zh: "普通注意力每一步都要回看前面所有 token，文本越长越贵。线性注意力和 Mamba 把过去压缩进一个固定大小的状态。mHC 改的是层与层之间的连接。其余是扩散模型：其中的语言模型不从左往右写，从一串掩码开始分几遍填完。"
   items:
     - id: "transformers-are-rnns-2020"
       title: "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention"
@@ -32,11 +32,6 @@
       year: 2025
       venue: "arXiv"
       url: "https://arxiv.org/abs/2512.24880"
-- en: "Diffusion models"
-  zh: "扩散模型"
-  note_en: "Diffusion language models start from masks and fill them in over several passes, not from left to right. Fewer passes are faster, but positions filled in the same pass cannot see each other's answers."
-  note_zh: "扩散语言模型不从左往右写，从一串掩码开始分几遍填完。遍数越少越快，但同一遍里填的位置看不到彼此的结果。"
-  items:
     - id: "flow-matching-2023"
       title: "Flow Matching for Generative Modeling"
       authors: ["Yaron Lipman", "Ricky T. Q. Chen", "Heli Ben-Hamu", "Maximilian Nickel", "Matt Le"]
@@ -119,18 +114,11 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2512.13961"
       code: "https://github.com/allenai/olmo-core"
-- en: "Post-training and reinforcement learning"
-  zh: "后训练与强化学习"
-  note_en: "How a pretrained model becomes an assistant and learns to reason, and whether reinforcement learning adds anything the base model did not have."
-  note_zh: "预训练好的模型怎么变成助手、学会推理，以及强化学习有没有带来基座模型本来没有的能力。"
+- en: "Post-training: capability"
+  zh: "后训练：练能力"
+  note_en: "Teaching a model to reason and solve problems, and whether reinforcement learning adds anything the base model did not have."
+  note_zh: "教模型推理和解题，以及强化学习有没有带来基座模型本来没有的能力。"
   items:
-    - id: "instructgpt-2022"
-      title: "Training language models to follow instructions with human feedback"
-      aka: "InstructGPT"
-      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
-      year: 2022
-      venue: "NeurIPS 2022"
-      url: "https://arxiv.org/abs/2203.02155"
     - id: "deepseek-r1-2025"
       title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
       authors: ["DeepSeek-AI"]
@@ -158,6 +146,37 @@
       venue: "Thinking Machines (blog)"
       url: "https://thinkingmachines.ai/blog/on-policy-distillation/"
       code: "https://github.com/thinking-machines-lab/tinker-cookbook"
+- en: "Post-training: behaviour and alignment"
+  zh: "后训练：行为与对齐"
+  note_en: "Making a model behave as people intend: from human preferences, or from principles that people wrote down. Anthropic's post outlines how this is done for Claude at every stage of training."
+  note_zh: "让模型按人的意图做事，依据可以是人的偏好，也可以是人写下来的原则。Anthropic 那篇概括了 Claude 在训练的每个阶段是怎么做的。"
+  items:
+    - id: "instructgpt-2022"
+      title: "Training language models to follow instructions with human feedback"
+      aka: "InstructGPT"
+      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.02155"
+    - id: "constitutional-ai-2022"
+      title: "Constitutional AI: Harmlessness from AI Feedback"
+      authors: ["Yuntao Bai", "others"]
+      year: 2022
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2212.08073"
+      code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
+    - id: "deliberative-alignment-2024"
+      title: "Deliberative Alignment: Reasoning Enables Safer Language Models"
+      authors: ["Melody Y. Guan", "Manas Joglekar", "Eric Wallace", "Saachi Jain", "Boaz Barak", "Alec Helyar", "Rachel Dias", "Andrea Vallone", "Hongyu Ren", "Jason Wei", "Hyung Won Chung", "Sam Toyer", "Johannes Heidecke", "Alex Beutel", "Amelia Glaese"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2412.16339"
+    - id: "claude-constitution-2026"
+      title: "Claude's Constitution"
+      authors: ["Anthropic"]
+      year: 2026
+      venue: ""
+      url: "https://www.anthropic.com/constitution"
     - id: "anthropic-training-interventions-2026"
       title: "Anthropic's alignment training interventions"
       authors: ["Anthropic"]
@@ -165,10 +184,10 @@
       venue: "Anthropic (blog)"
       url: "https://alignment.anthropic.com/training/interventions/"
       archive: "https://web.archive.org/web/20261222141436/https://alignment.anthropic.com/training/interventions/"
-- en: "Learning after release"
-  zh: "发布以后继续学"
-  note_en: "Some methods write new learning into weights that last. In-Place TTT resets them after each input. The last three are about forgetting and what makes this hard."
-  note_zh: "有的方法把新学到的东西写进长期保留的权重，In-Place TTT 则读完就重置。后三篇讲遗忘，以及这件事难在哪里。"
+- en: "Continual learning"
+  zh: "持续学习"
+  note_en: "A released model is normally frozen. Some methods write new learning into weights that last; In-Place TTT resets them after each input. The last three are about forgetting and what makes this hard."
+  note_zh: "模型发布以后，权重一般就不变了。有的方法把新学到的东西写进长期保留的权重，In-Place TTT 则读完就重置。后三篇讲遗忘，以及这件事难在哪里。"
   items:
     - id: "sdft-2026"
       page: "sdft"
