@@ -1,35 +1,16 @@
-# The research areas on the home page, in order and by group. Each area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- en: "Learning after pretraining"
-  zh: "预训练之后的学习"
-  areas:
-    - { slug: test-time-learning, en: "Test-time learning", zh: "测试时学习", note_en: "How a model can keep learning after it is deployed.", note_zh: "模型部署以后怎么继续学习。" }
-    - { slug: learning-from-feedback, en: "Learning from feedback", zh: "从反馈中学习", note_en: "How rewards, stronger models and plain language change a model after pretraining.", note_zh: "预训练之后，奖励、更强的模型和人说的话怎么改变一个模型。" }
-- en: "Understanding and evaluation"
-  zh: "理解与评测"
-  areas:
-    - { slug: interpretability, en: "Interpretability", zh: "可解释性", note_en: "What goes on inside a model, and what a prompt or training changes there.", note_zh: "模型内部在发生什么，提示和训练又改变了什么。" }
-    - { slug: benchmarks, en: "Benchmarks", zh: "评测基准", note_en: "The tests that models and agents are commonly measured by.", note_zh: "现在常用来衡量模型和 agent 的测试。" }
-    - { slug: research-taste, en: "Research taste", zh: "科研品味", note_en: "Whether AI can do research, and tell a good idea from a poor one.", note_zh: "AI 能不能做科研，能不能分辨想法的好坏。" }
-- en: "Agent systems"
-  zh: "Agent 系统"
-  areas:
-    - { slug: agents, en: "Agents", zh: "Agent", note_en: "Language models that act: methods, coding agents, and agents that use a screen or play games.", note_zh: "让语言模型动手做事：方法、编码 agent，以及操作屏幕和玩游戏的 agent。" }
-    - { slug: agent-memory, en: "Agent memory", zh: "Agent 记忆", note_en: "How an agent keeps what happened in earlier sessions, and finds it again.", note_zh: "agent 怎么记住以前的对话和经历，又怎么找回来。" }
-    - { slug: retrieval, en: "Retrieval", zh: "检索", note_en: "Finding the right text, and using it in an answer.", note_zh: "找到对的文本，并用它来回答。" }
-- en: "Model architectures"
-  zh: "模型结构"
-  areas:
-    - { slug: linear-attention, en: "Linear attention", zh: "线性注意力", note_en: "Sequence models whose cost per token does not grow with length.", note_zh: "每个 token 的开销不随长度增长的序列模型。" }
-    - { slug: diffusion-language-models, en: "Diffusion language models", zh: "扩散语言模型", note_en: "Language models that fill in many positions at once instead of writing left to right.", note_zh: "不从左往右写，一次填很多位置的语言模型。" }
-    - { slug: multimodal, en: "Multimodal", zh: "多模态", note_en: "Models that take in images and video.", note_zh: "能看图和视频的模型。" }
-- en: "Inference and hardware"
-  zh: "推理与硬件"
-  areas:
-    - { slug: llm-inference, en: "LLM inference", zh: "LLM 推理", note_en: "Making a trained model answer faster and cheaper.", note_zh: "让训练好的模型跑得更快、更便宜。" }
-    - { slug: fpga-llm-inference, en: "FPGA LLM inference", zh: "FPGA 上的 LLM 推理", note_en: "Running language models on reconfigurable hardware.", note_zh: "在可重构硬件上跑大语言模型。" }
-    - { slug: eda, en: "EDA and HLS", zh: "EDA 与 HLS", note_en: "Machine learning, compilers and language models for designing hardware.", note_zh: "用机器学习、编译器和语言模型来设计硬件。" }
-- en: "Robotics and games"
-  zh: "机器人与游戏"
-  areas:
-    - { slug: embodied-ai, en: "Embodied AI", zh: "具身智能", note_en: "Models that perceive and act in a physical or simulated world.", note_zh: "在物理世界或仿真世界里感知和行动的模型。" }
-    - { slug: poker-ai, en: "Poker AI", zh: "扑克 AI", note_en: "How computers learned to play no-limit Texas hold'em, and other games with hidden information.", note_zh: "计算机怎么学会打无限注德州，以及其他有隐藏信息的游戏。" }
+# The research areas on the home page, in order: one level, each named for a whole field. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
+- { slug: pretraining, en: "Pretraining", zh: "预训练", note_en: "The first stage: learning from a very large amount of text.", note_zh: "最早的一步：从大量文本里学习。" }
+- { slug: post-training, en: "Post-training", zh: "后训练", note_en: "How rewards, stronger models and plain language change a model after pretraining.", note_zh: "预训练之后，奖励、更强的模型和人说的话怎么改变一个模型。" }
+- { slug: test-time-learning, en: "Test-time learning", zh: "测试时学习", note_en: "How a model can keep learning after it is deployed.", note_zh: "模型部署以后怎么继续学习。" }
+- { slug: architectures, en: "Architectures", zh: "模型结构", note_en: "What a model is built from: linear attention, state spaces, residual connections.", note_zh: "模型由什么搭成：线性注意力、状态空间、残差连接。" }
+- { slug: diffusion, en: "Diffusion and flow models", zh: "扩散与流模型", note_en: "Models that generate a whole sample in a few steps instead of writing left to right.", note_zh: "不从左往右写，分几步生成整段内容的模型。" }
+- { slug: multimodal, en: "Multimodal and world models", zh: "多模态与世界模型", note_en: "Models that take in images and video, and models that predict what happens next.", note_zh: "能看图和视频的模型，以及能预测接下来会发生什么的模型。" }
+- { slug: interpretability, en: "Interpretability and safety", zh: "可解释性与安全", note_en: "What goes on inside a model, and how it can go wrong.", note_zh: "模型内部在发生什么，又会怎么出问题。" }
+- { slug: evaluation, en: "Evaluation", zh: "评测", note_en: "The tests that models and agents are commonly measured by.", note_zh: "现在常用来衡量模型和 agent 的测试。" }
+- { slug: agents, en: "Agents", zh: "Agent", note_en: "Language models that act: methods, coding agents, screens and games, and memory.", note_zh: "让语言模型动手做事：方法、编码 agent、操作屏幕和玩游戏，以及记忆。" }
+- { slug: retrieval, en: "Retrieval", zh: "检索", note_en: "Finding the right text, and using it in an answer.", note_zh: "找到对的文本，并用它来回答。" }
+- { slug: inference, en: "Inference and systems", zh: "推理与系统", note_en: "Making a trained model answer faster and cheaper.", note_zh: "让训练好的模型跑得更快、更便宜。" }
+- { slug: hardware, en: "Hardware and chip design", zh: "硬件与芯片设计", note_en: "Running models on FPGAs, and using models and compilers to design hardware.", note_zh: "在 FPGA 上跑模型，以及用模型和编译器来设计硬件。" }
+- { slug: embodied-ai, en: "Embodied AI", zh: "具身智能", note_en: "Models that perceive and act in a physical or simulated world.", note_zh: "在物理世界或仿真世界里感知和行动的模型。" }
+- { slug: games, en: "Games", zh: "游戏 AI", note_en: "How computers learned to play games with hidden information, poker above all.", note_zh: "计算机怎么学会玩有隐藏信息的游戏，主要是扑克。" }
+- { slug: ai-for-research, en: "AI for research", zh: "AI 做科研", note_en: "Whether AI can do research, and tell a good idea from a poor one.", note_zh: "AI 能不能做科研，能不能分辨想法的好坏。" }

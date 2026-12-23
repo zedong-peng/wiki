@@ -7,7 +7,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% if page.url == root %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
-    <meta name="description" content="{{ page.description | strip_html | escape }}">
+    {% if page.description %}<meta name="description" content="{{ page.description | strip_html | escape }}">{% endif %}
     <link rel="stylesheet" href="/assets/css/site.css">
     <link rel="stylesheet" href="{{ '/assets/wiki.css' | relative_url }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -22,7 +22,7 @@
           <div class="post-meta">
             <p class="eyebrow">
               {% if page.url != root %}<a href="{{ root | relative_url }}">Wiki</a>{% endif %}
-              {% if page.topic %}{% for g in site.data.areas %}{% for a in g.areas %}{% if a.slug == page.topic %} / <a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% endif %}{% endfor %}{% endfor %}{% endif %}
+              {% if page.topic %}{% for a in site.data.areas %}{% if a.slug == page.topic %} / <a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% endif %}{% endfor %}{% endif %}
             </p>
             <nav class="lang-switch" aria-label="Language">
               <a href="{{ en_url | relative_url }}" hreflang="en" lang="en"{% unless zh %} aria-current="page"{% endunless %}>EN</a>

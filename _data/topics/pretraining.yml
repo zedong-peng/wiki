@@ -1,0 +1,151 @@
+# Pretraining: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Scaling laws"
+  zh: "扩展律"
+  note_en: "How loss falls as the model, the data and the compute grow."
+  note_zh: "模型、数据和算力变大时，损失怎么下降。"
+  items:
+    - id: "scaling-laws-2020"
+      title: "Scaling Laws for Neural Language Models"
+      authors: ["Jared Kaplan", "Sam McCandlish", "Tom Henighan", "Tom B. Brown", "Benjamin Chess", "Rewon Child", "Scott Gray", "Alec Radford", "Jeffrey Wu", "Dario Amodei"]
+      year: 2020
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2001.08361"
+    - id: "chinchilla-2022"
+      title: "Training Compute-Optimal Large Language Models"
+      aka: "Chinchilla"
+      authors: ["Jordan Hoffmann", "others"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.15556"
+    - id: "scaling-laws-data-quality-2025"
+      title: "Scaling Laws Revisited: Modeling the Role of Data Quality in Language Model Pretraining"
+      authors: ["Anirudh Subramanyam", "Yuxin Chen", "Robert L. Grossman"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2510.03313"
+- en: "Data, optimisers and schedules"
+  zh: "数据、优化器与日程"
+  items:
+    - id: "fineweb-2024"
+      title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
+      authors: ["Guilherme Penedo", "Hynek Kydlíček", "Loubna Ben allal", "Anton Lozhkov", "Margaret Mitchell", "Colin Raffel", "Leandro Von Werra", "Thomas Wolf"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.17557"
+    - id: "dclm-2024"
+      title: "DataComp-LM: In search of the next generation of training sets for language models"
+      aka: "DCLM"
+      authors: ["Jeffrey Li", "others"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.11794"
+      code: "https://github.com/mlfoundations/dclm"
+    - id: "mup-2021"
+      title: "Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer"
+      aka: "μP"
+      authors: ["Greg Yang", "Edward J. Hu", "Igor Babuschkin", "Szymon Sidor", "Xiaodong Liu", "David Farhi", "Nick Ryder", "Jakub Pachocki", "Weizhu Chen", "Jianfeng Gao"]
+      year: 2021
+      venue: "NeurIPS 2021"
+      url: "https://arxiv.org/abs/2203.03466"
+      code: "https://github.com/microsoft/mup"
+    - id: "muon-scalable-2025"
+      title: "Muon is Scalable for LLM Training"
+      authors: ["Jingyuan Liu", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2502.16982"
+      code: "https://github.com/MoonshotAI/Moonlight"
+    - id: "data-lr-schedules-2026"
+      title: "Data Schedules and Learning Rate Schedules Should Be Designed Together"
+      authors: ["Haodong Wen", "Kairong Luo", "Tingkai Yan", "Wenguang Chen", "Kaifeng Lyu"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.29348"
+- en: "From pretraining to reinforcement learning"
+  zh: "从预训练到强化学习"
+  note_en: "Midtraining is a stage in between, on less but more valuable data. These ask what each stage contributes, and whether they need to be separate."
+  note_zh: "Midtraining 是中间的一步，用更少但价值更高的数据接着训练。这几篇研究每个阶段各起什么作用，以及有没有必要分开。"
+  items:
+    - id: "pt-mt-rl-interplay-2025"
+      title: "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models"
+      authors: ["Charlie Zhang", "Graham Neubig", "Xiang Yue"]
+      year: 2025
+      venue: "ICML 2026"
+      url: "https://arxiv.org/abs/2512.07783"
+      code: "https://github.com/Interplay-LM-Reasoning/Interplay-LM-Reasoning"
+    - id: "pre2post-2026"
+      title: "Understanding Reasoning from Pretraining to Post-Training"
+      authors: ["Jingyan Shen", "Ang Li", "Salman Rahman", "Yifan Sun", "Micah Goldblum", "Matus Telgarsky", "Pavel Izmailov"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.16097"
+      code: "https://github.com/pavelslab-nyu/pre2post-chess"
+    - id: "midtraining-bridges-2025"
+      title: "Midtraining Bridges Pretraining and Posttraining Distributions"
+      authors: ["Emmy Liu", "Graham Neubig", "Chenyan Xiong"]
+      year: 2025
+      venue: "ICML 2026"
+      url: "https://arxiv.org/abs/2510.14865"
+    - id: "prism-midtraining-2026"
+      title: "PRISM: Demystifying Retention and Interaction in Mid-Training"
+      authors: ["Bharat Runwal", "Ashish Agrawal", "Anurag Roy", "Rameswar Panda"]
+      year: 2026
+      venue: "ICML 2026"
+      url: "https://arxiv.org/abs/2603.17074"
+    - id: "replay-pretraining-2026"
+      title: "Replaying pre-training data improves fine-tuning"
+      authors: ["Suhas Kotha", "Percy Liang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.04964"
+    - id: "unified-training-2026"
+      title: "Training Foundation Models with a Single Algorithm"
+      authors: ["Yuda Song", "Alvin Zhang", "Fahim Tajwar", "Daman Arora", "Jeff Schneider", "Daniel Khashabi", "Ruslan Salakhutdinov", "J. Andrew Bagnell", "Aarti Singh", "Andrea Zanette"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.40564"
+      code: "https://github.com/yudasong/unified-training"
+- en: "Reports on open models"
+  zh: "开源模型的技术报告"
+  note_en: "How a full model was built, from pretraining to post-training."
+  note_zh: "一个完整的模型是怎么做出来的，从预训练一直到后训练。"
+  items:
+    - id: "deepseek-v3-2024"
+      title: "DeepSeek-V3 Technical Report"
+      authors: ["DeepSeek-AI"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2412.19437"
+      code: "https://github.com/deepseek-ai/DeepSeek-V3"
+    - id: "olmo-3-2025"
+      title: "Olmo 3"
+      authors: ["Olmo Team"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2512.13961"
+      code: "https://github.com/allenai/olmo-core"
+    - id: "deepseek-v4-2026"
+      title: "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence"
+      authors: ["DeepSeek-AI"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.19348"
+    - id: "gemma-4-2026"
+      title: "Gemma 4 Technical Report"
+      authors: ["Gemma Team"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.02770"
+    - id: "kimi-k3-2026"
+      title: "Kimi K3: Open Frontier Intelligence"
+      authors: ["Kimi Team"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.24653"
+      code: "https://github.com/MoonshotAI/Kimi-K3"
+    - id: "deepseek-v4-1-flash-2026"
+      title: "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression"
+      authors: ["DeepSeek-AI"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.19969"

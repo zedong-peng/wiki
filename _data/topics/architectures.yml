@@ -1,0 +1,156 @@
+# Architectures: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Linear attention and the delta rule"
+  zh: "线性注意力与 delta 规则"
+  note_en: "Replace the growing key-value cache with a state of fixed size, then improve how it is written."
+  note_zh: "用固定大小的状态代替不断变长的 KV 缓存，再改进往里写的方式。"
+  items:
+    - id: "transformers-are-rnns-2020"
+      title: "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention"
+      authors: ["Angelos Katharopoulos", "Apoorv Vyas", "Nikolaos Pappas", "Francois Fleuret"]
+      year: 2020
+      venue: "ICML"
+      url: "https://arxiv.org/abs/2006.16236"
+      code: "https://github.com/idiap/fast-transformers"
+    - id: "retnet-2023"
+      title: "Retentive Network: A Successor to Transformer for Large Language Models"
+      aka: "RetNet"
+      authors: ["Yutao Sun", "Li Dong", "Shaohan Huang", "Shuming Ma", "Yuqing Xia", "Jilong Xue", "Jianyong Wang", "Furu Wei"]
+      year: 2023
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2307.08621"
+      code: "https://github.com/microsoft/torchscale"
+    - id: "gla-2024"
+      title: "Gated Linear Attention Transformers with Hardware-Efficient Training"
+      aka: "GLA"
+      authors: ["Songlin Yang", "Bailin Wang", "Yikang Shen", "Rameswar Panda", "Yoon Kim"]
+      year: 2023
+      venue: "ICML"
+      url: "https://arxiv.org/abs/2312.06635"
+      code: "https://github.com/fla-org/flash-linear-attention"
+    - id: "deltanet-2024"
+      title: "Parallelizing Linear Transformers with the Delta Rule over Sequence Length"
+      aka: "DeltaNet"
+      authors: ["Songlin Yang", "Bailin Wang", "Yu Zhang", "Yikang Shen", "Yoon Kim"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.06484"
+      code: "https://github.com/fla-org/flash-linear-attention"
+    - id: "gated-deltanet-2025"
+      title: "Gated Delta Networks: Improving Mamba2 with Delta Rule"
+      aka: "Gated DeltaNet"
+      authors: ["Songlin Yang", "Jan Kautz", "Ali Hatamizadeh"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2412.06464"
+      code: "https://github.com/NVlabs/GatedDeltaNet"
+    - id: "gated-deltanet-2-2026"
+      title: "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention"
+      authors: ["Ali Hatamizadeh", "Yejin Choi", "Jan Kautz"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2605.22791"
+      code: "https://github.com/NVlabs/GatedDeltaNet-2"
+- en: "State space models"
+  zh: "状态空间模型"
+  items:
+    - id: "mamba-2023"
+      title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces"
+      authors: ["Albert Gu", "Tri Dao"]
+      year: 2023
+      venue: "COLM"
+      url: "https://arxiv.org/abs/2312.00752"
+      code: "https://github.com/state-spaces/mamba"
+    - id: "mamba-2-2024"
+      title: "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality"
+      aka: "Mamba-2"
+      authors: ["Tri Dao", "Albert Gu"]
+      year: 2024
+      venue: "ICML 2024"
+      url: "https://arxiv.org/abs/2405.21060"
+      code: "https://github.com/state-spaces/mamba"
+    - id: "mamba-survey-2024"
+      title: "A Survey of Mamba"
+      authors: ["Haohao Qu", "Liangbo Ning", "Rui An", "Wenqi Fan", "Tyler Derr", "Hui Liu", "Xin Xu", "Qing Li"]
+      year: 2024
+      venue: "ACM TIST"
+      url: "https://arxiv.org/abs/2408.01129"
+    - id: "mamba-3-2026"
+      title: "Mamba-3: Improved Sequence Modeling using State Space Principles"
+      authors: ["Aakash Lahoti", "Kevin Y. Li", "Berlin Chen", "Caitlin Wang", "Aviv Bick", "J. Zico Kolter", "Tri Dao", "Albert Gu"]
+      year: 2026
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2603.15569"
+      code: "https://github.com/state-spaces/mamba"
+- en: "Hybrids with ordinary attention"
+  zh: "和普通注意力混合"
+  note_en: "A few ordinary attention layers are kept, mainly for recalling exact details."
+  note_zh: "保留少量普通注意力层，主要用来准确找回细节。"
+  items:
+    - id: "griffin-2024"
+      title: "Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models"
+      authors: ["Soham De", "Samuel L. Smith", "Anushan Fernando", "Aleksandar Botev", "George Cristian-Muraru", "Albert Gu", "others"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2402.19427"
+      code: "https://github.com/google-deepmind/recurrentgemma"
+    - id: "jamba-2024"
+      title: "Jamba: A Hybrid Transformer-Mamba Language Model"
+      authors: ["Opher Lieber", "others"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2403.19887"
+    - id: "hybrid-linear-attention-2025"
+      title: "A Systematic Analysis of Hybrid Linear Attention"
+      authors: ["Dustin Wang", "Rui-Jie Zhu", "Steven Abreu", "Yong Shan", "Taylor Kergan", "Yuqi Pan", "Yuhong Chou", "Zheng Li", "Ge Zhang", "Wenhao Huang", "Jason Eshraghian"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2507.06457"
+- en: "Residual connections and lookup memory"
+  zh: "残差连接与查表记忆"
+  note_en: "Parts of the Transformer other than attention: how layers pass information on, and where facts are stored."
+  note_zh: "注意力以外的部分：层与层之间怎么传信息，知识存在哪里。"
+  items:
+    - id: "mhc-2025"
+      title: "mHC: Manifold-Constrained Hyper-Connections"
+      authors: ["Zhenda Xie", "Yixuan Wei", "Huanqi Cao", "Chenggang Zhao", "Chengqi Deng", "Jiashi Li", "Damai Dai", "Huazuo Gao", "Jiang Chang", "Kuai Yu", "Liang Zhao", "Shangyan Zhou", "Zhean Xu", "Zhengyan Zhang", "Wangding Zeng", "Shengding Hu", "Yuqing Wang", "Jingyang Yuan", "Lean Wang", "Wenfeng Liang"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2512.24880"
+    - id: "attention-residuals-2026"
+      title: "Attention Residuals"
+      authors: ["Kimi Team"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.15031"
+      code: "https://github.com/MoonshotAI/Attention-Residuals"
+    - id: "engram-2026"
+      title: "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models"
+      aka: "Engram"
+      authors: ["Xin Cheng", "others"]
+      year: 2026
+      venue: "ACL"
+      url: "https://arxiv.org/abs/2601.07372"
+      code: "https://github.com/deepseek-ai/Engram"
+- en: "Kernels and hardware for linear models"
+  zh: "线性模型的 kernel 与硬件"
+  items:
+    - id: "fla-2024"
+      title: "Flash Linear Attention"
+      authors: ["fla-org"]
+      year: 2023
+      venue: "GitHub"
+      url: "https://github.com/fla-org/flash-linear-attention"
+    - id: "lightmamba-2025"
+      title: "LightMamba: Efficient Mamba Acceleration on FPGA with Quantization and Hardware Co-Design"
+      authors: ["Renjie Wei", "Songqiang Xu", "Linfeng Zhong", "Zebin Yang", "Qingyu Guo", "Yuan Wang", "Runsheng Wang", "Meng Li"]
+      year: 2025
+      venue: "DATE 2025"
+      url: "https://arxiv.org/abs/2502.15260"
+      code: "https://github.com/PKU-SEC-Lab/LightMamba"
+    - id: "pimba-2025"
+      title: "Pimba: A Processing-in-Memory Acceleration for Post-Transformer Large Language Model Serving"
+      authors: ["Wonung Kim", "Yubin Lee", "Yoonsung Kim", "Jinwoo Hwang", "Seongryong Oh", "Jiyong Jung", "Aziz Huseynov", "Woong Gyu Park", "Chang Hyun Park", "Divya Mahajan", "Jongse Park"]
+      year: 2025
+      venue: "MICRO"
+      url: "https://arxiv.org/abs/2507.10178"
+      code: "https://github.com/casys-kaist/pimba"

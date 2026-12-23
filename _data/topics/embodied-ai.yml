@@ -71,6 +71,12 @@
       year: 2025
       venue: "arXiv"
       url: "https://arxiv.org/abs/2510.03342"
+    - id: "pi07-2026"
+      title: "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities"
+      authors: ["Physical Intelligence"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2604.15483"
 - en: "One policy for many bodies"
   zh: "一个策略用于多种身体"
   items:
@@ -103,37 +109,25 @@
       venue: "ICLR 2025"
       url: "https://arxiv.org/abs/2410.11758"
       code: "https://github.com/LatentActionPretraining/LAPA"
-- en: "World models"
-  zh: "世界模型"
-  note_en: "Predict what happens next, then plan or train inside the prediction."
-  note_zh: "先学会预测接下来会发生什么，再在预测里做规划或训练。"
+- en: "World action models"
+  zh: "世界动作模型"
+  note_en: "Start from a video model that predicts what happens next, and have it output actions. The second asks whether the prediction is needed at run time."
+  note_zh: "从会预测下一刻画面的视频模型出发，让它同时输出动作。第二篇问的是，运行时到底需不需要真的去预测画面。"
   items:
-    - id: "vjepa2-2025"
-      title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
-      authors: ["Mido Assran", "others"]
-      year: 2025
+    - id: "dreamzero-2026"
+      title: "World Action Models are Zero-shot Policies"
+      aka: "DreamZero"
+      authors: ["Seonghyeon Ye", "others"]
+      year: 2026
       venue: "arXiv"
-      url: "https://arxiv.org/abs/2506.09985"
-      code: "https://github.com/facebookresearch/vjepa2"
-    - id: "cosmos-wfm-2025"
-      title: "Cosmos World Foundation Model Platform for Physical AI"
-      authors: ["NVIDIA"]
-      year: 2025
+      url: "https://arxiv.org/abs/2602.15922"
+      code: "https://github.com/dreamzero0/dreamzero"
+    - id: "fast-wam-2026"
+      title: "Fast-WAM: Do World Action Models Need Test-time Future Imagination?"
+      authors: ["Tianyuan Yuan", "Zibin Dong", "Yicheng Liu", "Hang Zhao"]
+      year: 2026
       venue: "arXiv"
-      url: "https://arxiv.org/abs/2501.03575"
-    - id: "dreamer4-2025"
-      title: "Training Agents Inside of Scalable World Models"
-      aka: "Dreamer 4"
-      authors: ["Danijar Hafner", "Wilson Yan", "Timothy Lillicrap"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2509.24527"
-    - id: "genie3-2025"
-      title: "Genie 3: A new frontier for world models"
-      authors: ["Google DeepMind"]
-      year: 2025
-      venue: ""
-      url: "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+      url: "https://arxiv.org/abs/2603.16666"
 - en: "Whole-body motion"
   zh: "全身动作"
   note_en: "One controller that can follow many human motions, in simulation or on a humanoid robot."

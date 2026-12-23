@@ -5,14 +5,11 @@ layout: default
 <div class="col prose">
   {{ content }}
   <h2>Research</h2>
-  {% for g in site.data.areas %}
-  <h3 class="w-group">{% if zh %}{{ g.zh }}{% else %}{{ g.en }}{% endif %}</h3>
   <ul class="w-list">
-    {% for a in g.areas %}
+    {% for a in site.data.areas %}
       {% if zh %}{% assign name = a.zh %}{% assign note = a.note_zh %}{% assign base = '/zh/' %}{% else %}{% assign name = a.en %}{% assign note = a.note_en %}{% assign base = '/' %}{% endif %}
       {% assign works = 0 %}{% for s in site.data.topics[a.slug] %}{% assign works = works | plus: s.items.size %}{% endfor %}
       <li><a class="w-name" href="{{ base | append: a.slug | append: '/' | relative_url }}">{{ name }}</a><span class="w-meta">{{ note }} {% if zh %}{{ works }}&nbsp;篇{% else %}{{ works }}&nbsp;works{% endif %}</span></li>
     {% endfor %}
   </ul>
-  {% endfor %}
 </div>

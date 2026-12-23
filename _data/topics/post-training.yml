@@ -1,0 +1,205 @@
+# Post-training: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "RL and on-policy distillation"
+  zh: "强化学习与 on-policy 蒸馏"
+  note_en: "Two ways to train on the model's own outputs: score them with a reward, or with a stronger teacher."
+  note_zh: "都是在模型自己写出来的内容上训练，一种用奖励打分，一种让更强的老师打分。"
+  items:
+    - id: "deepseek-r1-2025"
+      title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+      authors: ["DeepSeek-AI"]
+      year: 2025
+      venue: "Nature"
+      url: "https://arxiv.org/abs/2501.12948"
+      code: "https://github.com/deepseek-ai/DeepSeek-R1"
+    - id: "qwen3-2025"
+      title: "Qwen3 Technical Report"
+      authors: ["Qwen Team"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2505.09388"
+      code: "https://github.com/QwenLM/Qwen3"
+    - id: "tulu3-2024"
+      title: "Tulu 3: Pushing Frontiers in Open Language Model Post-Training"
+      authors: ["Nathan Lambert", "others"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2411.15124"
+      code: "https://github.com/allenai/open-instruct"
+    - id: "gkd-2023"
+      title: "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes"
+      aka: "GKD"
+      authors: ["Rishabh Agarwal", "Nino Vieillard", "Yongchao Zhou", "Piotr Stanczyk", "Sabela Ramos", "Matthieu Geist", "Olivier Bachem"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2306.13649"
+    - id: "minillm-2023"
+      title: "MiniLLM: On-Policy Distillation of Large Language Models"
+      authors: ["Yuxian Gu", "Li Dong", "Furu Wei", "Minlie Huang"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2306.08543"
+      code: "https://github.com/microsoft/LMOps/tree/main/minillm"
+    - id: "on-policy-distillation-2025"
+      title: "On-Policy Distillation"
+      authors: ["Kevin Lu", "Thinking Machines Lab"]
+      year: 2025
+      venue: "Thinking Machines (blog)"
+      url: "https://thinkingmachines.ai/blog/on-policy-distillation/"
+      code: "https://github.com/thinking-machines-lab/tinker-cookbook"
+    - id: "rethinking-opd-2026"
+      title: "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe"
+      authors: ["Yaxuan Li", "Yuxin Zuo", "Bingxiang He", "Jinqian Zhang", "Chaojun Xiao", "Cheng Qian", "Tianyu Yu", "Huan-ang Gao", "Wenkai Yang", "Zhiyuan Liu", "Ning Ding"]
+      year: 2026
+      venue: "TMLR"
+      url: "https://arxiv.org/abs/2604.13016"
+      code: "https://github.com/Thinking-Space/Rethinking-OPD"
+    - id: "retaining-by-doing-2025"
+      title: "Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting"
+      authors: ["Howard Chen", "Noam Razin", "Karthik Narasimhan", "Danqi Chen"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2510.18874"
+      code: "https://github.com/princeton-pli/retaining-by-doing"
+    - id: "lora-without-regret-2025"
+      title: "LoRA Without Regret"
+      authors: ["John Schulman", "Thinking Machines Lab"]
+      year: 2025
+      venue: "Thinking Machines (blog)"
+      url: "https://thinkingmachines.ai/blog/lora/"
+    - id: "korbak-kl-bayes-2022"
+      title: "RL with KL penalties is better viewed as Bayesian inference"
+      authors: ["Tomasz Korbak", "Ethan Perez", "Christopher L. Buckley"]
+      year: 2022
+      venue: "Findings of EMNLP 2022"
+      url: "https://arxiv.org/abs/2205.11275"
+    - id: "instructgpt-2022"
+      title: "Training language models to follow instructions with human feedback"
+      aka: "InstructGPT"
+      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.02155"
+    - id: "maxrl-2026"
+      title: "Maximum Likelihood Reinforcement Learning"
+      aka: "MaxRL"
+      authors: ["Fahim Tajwar", "Guanning Zeng", "Yueer Zhou", "Yuda Song", "Daman Arora", "Yiding Jiang", "Jeff Schneider", "Ruslan Salakhutdinov", "Haiwen Feng", "Andrea Zanette"]
+      year: 2026
+      venue: "ICML 2026"
+      url: "https://arxiv.org/abs/2602.02710"
+    - id: "mopd-2026"
+      title: "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training"
+      authors: ["Wenhan Ma", "Jianyu Wei", "Liang Zhao", "Hailin Zhang", "Bangjun Xiao", "Lei Li", "Qibin Yang", "Bofei Gao", "Yudong Wang", "Rang Li", "Jinhao Dong", "Zhifang Sui", "Fuli Luo"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.30406"
+- en: "What post-training adds to the base model"
+  zh: "后训练给基座加了什么"
+  note_en: "Whether RL teaches new abilities or brings out what pretraining already put there. The papers disagree."
+  note_zh: "强化学习是教会了新能力，还是把预训练里已有的能力引出来。这几篇的结论并不一致。"
+  items:
+    - id: "yue-rlvr-2025"
+      title: "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?"
+      authors: ["Yang Yue", "Zhiqi Chen", "Rui Lu", "Andrew Zhao", "Zhaokai Wang", "Shiji Song", "Gao Huang"]
+      year: 2025
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2504.13837"
+      code: "https://github.com/LeapLabTHU/limit-of-RLVR"
+    - id: "prorl-2025"
+      title: "ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models"
+      authors: ["Mingjie Liu", "Shizhe Diao", "Ximing Lu", "Jian Hu", "Xin Dong", "Yejin Choi", "Jan Kautz", "Yi Dong"]
+      year: 2025
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2505.24864"
+    - id: "power-sampling-2025"
+      title: "Reasoning with Sampling: Your Base Model is Smarter Than You Think"
+      authors: ["Aayush Karan", "Yilun Du"]
+      year: 2025
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2510.14901"
+      code: "https://github.com/aakaran/reasoning-with-sampling"
+    - id: "echo-chamber-2025"
+      title: "Echo Chamber: RL Post-training Amplifies Behaviors Learned in Pretraining"
+      authors: ["Rosie Zhao", "Alexandru Meterez", "Sham Kakade", "Cengiz Pehlevan", "Samy Jelassi", "Eran Malach"]
+      year: 2025
+      venue: "COLM 2025"
+      url: "https://arxiv.org/abs/2504.07912"
+      code: "https://github.com/rosieyzh/openrlhf-pretrain"
+    - id: "urial-2023"
+      title: "The Unlocking Spell on Base LLMs: Rethinking Alignment via In-Context Learning"
+      aka: "URIAL"
+      authors: ["Bill Yuchen Lin", "Abhilasha Ravichander", "Ximing Lu", "Nouha Dziri", "Melanie Sclar", "Khyathi Chandu", "Chandra Bhagavatula", "Yejin Choi"]
+      year: 2023
+      venue: "ICLR 2024"
+      url: "https://arxiv.org/abs/2312.01552"
+      code: "https://github.com/Re-Align/URIAL"
+    - id: "finetuning-with-sampling-2026"
+      title: "Finetuning with Sampling: SFT Learns Better Than You Think"
+      authors: ["Aayush Karan", "Sitan Chen", "Yilun Du"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.02140"
+    - id: "reasoning-cues-2026"
+      title: "Base Models Can Reason By Taking a Cue From Training Data"
+      authors: ["Sophie L. Wang", "Amil Dravid", "Rulin Shao", "Kevin Farhat", "Sewon Min", "Alexei A. Efros"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.06851"
+      code: "https://github.com/sophicle/cues"
+- en: "Language as the training signal"
+  zh: "用语言当训练信号"
+  note_en: "Principles, critiques and written feedback in place of a number."
+  note_zh: "用原则、批评和文字反馈代替一个分数。"
+  items:
+    - id: "constitutional-ai-2022"
+      title: "Constitutional AI: Harmlessness from AI Feedback"
+      authors: ["Yuntao Bai", "others"]
+      year: 2022
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2212.08073"
+      code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
+    - id: "claude-constitution-2026"
+      title: "Claude's Constitution"
+      authors: ["Anthropic"]
+      year: 2026
+      venue: ""
+      url: "https://www.anthropic.com/constitution"
+    - id: "deliberative-alignment-2024"
+      title: "Deliberative Alignment: Reasoning Enables Safer Language Models"
+      authors: ["Melody Y. Guan", "Manas Joglekar", "Eric Wallace", "Saachi Jain", "Boaz Barak", "Alec Helyar", "Rachel Dias", "Andrea Vallone", "Hongyu Ren", "Jason Wei", "Hyung Won Chung", "Sam Toyer", "Johannes Heidecke", "Alex Beutel", "Amelia Glaese"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2412.16339"
+    - id: "askell-assistant-2021"
+      title: "A General Language Assistant as a Laboratory for Alignment"
+      authors: ["Amanda Askell", "others"]
+      year: 2021
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2112.00861"
+    - id: "distilling-context-2022"
+      title: "Learning by Distilling Context"
+      authors: ["Charlie Snell", "Dan Klein", "Ruiqi Zhong"]
+      year: 2022
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2209.15189"
+    - id: "ilf-2023"
+      title: "Training Language Models with Language Feedback at Scale"
+      aka: "ILF"
+      authors: ["Jérémy Scheurer", "Jon Ander Campos", "Tomasz Korbak", "Jun Shern Chan", "Angelica Chen", "Kyunghyun Cho", "Ethan Perez"]
+      year: 2023
+      venue: "TMLR"
+      url: "https://arxiv.org/abs/2303.16755"
+      code: "https://github.com/JeremyAlain/imitation_learning_from_language_feedback"
+    - id: "reflexion-2023"
+      title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
+      authors: ["Noah Shinn", "Federico Cassano", "Edward Berman", "Ashwin Gopinath", "Karthik Narasimhan", "Shunyu Yao"]
+      year: 2023
+      venue: "NeurIPS 2023"
+      url: "https://arxiv.org/abs/2303.11366"
+      code: "https://github.com/noahshinn/reflexion"
+    - id: "gepa-2025"
+      title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
+      authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2507.19457"
+      code: "https://github.com/gepa-ai/gepa"

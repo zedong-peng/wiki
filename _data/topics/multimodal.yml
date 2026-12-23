@@ -1,4 +1,49 @@
-# Multimodal: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+# Multimodal and world models: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "World models"
+  zh: "世界模型"
+  note_en: "Predict what happens next, then plan or train inside the prediction."
+  note_zh: "先学会预测接下来会发生什么，再在预测里做规划或训练。"
+  items:
+    - id: "vjepa2-2025"
+      title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+      authors: ["Mido Assran", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2506.09985"
+      code: "https://github.com/facebookresearch/vjepa2"
+    - id: "cosmos-wfm-2025"
+      title: "Cosmos World Foundation Model Platform for Physical AI"
+      authors: ["NVIDIA"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2501.03575"
+    - id: "dreamer4-2025"
+      title: "Training Agents Inside of Scalable World Models"
+      aka: "Dreamer 4"
+      authors: ["Danijar Hafner", "Wilson Yan", "Timothy Lillicrap"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2509.24527"
+    - id: "genie3-2025"
+      title: "Genie 3: A new frontier for world models"
+      authors: ["Google DeepMind"]
+      year: 2025
+      venue: ""
+      url: "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    - id: "leworldmodel-2026"
+      title: "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels"
+      authors: ["Lucas Maes", "Quentin Le Lidec", "Damien Scieur", "Yann LeCun", "Randall Balestriero"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.19312"
+      code: "https://github.com/lucas-maes/le-wm"
+    - id: "cosmos-3-2026"
+      title: "Cosmos 3: Omnimodal World Models for Physical AI"
+      authors: ["NVIDIA"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.02800"
+      code: "https://github.com/nvidia/cosmos"
 - en: "Long video"
   zh: "长视频"
   note_en: "Keep fewer visual tokens, so that hours of video fit."

@@ -1,5 +1,4 @@
-# Test-time learning: its sections and works. The topic page and every work's page, in both languages, take their
-# facts from here. `page` names the work's file; a work without one is listed with a link to the original.
+# Test-time learning: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
 - en: "Fast weights inside the architecture"
   zh: "架构里的快权重"
   note_en: "Part of the network is updated while it reads, and reset afterwards."
@@ -213,6 +212,13 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2609.24972"
       code: "https://github.com/google-research/rrsi"
+    - id: "hyperagents-2026"
+      title: "Hyperagents"
+      authors: ["Jenny Zhang", "Bingchen Zhao", "Wannan Yang", "Jakob Foerster", "Jeff Clune", "Minqi Jiang", "Sam Devlin", "Tatiana Shavrina"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.19461"
+      code: "https://github.com/facebookresearch/Hyperagents"
 - en: "Forgetting and evaluation"
   zh: "遗忘与评测"
   note_en: "What each kind of update breaks, and how to tell."
@@ -258,6 +264,19 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2605.12978"
+    - id: "denser-not-better-2026"
+      title: "Denser ≠ Better: Limits of On-Policy Self-Distillation for Continual Post-Training"
+      authors: ["Meng Wang", "Haohan Zhao", "Wenzhuo Liu", "Lu Yang", "Geng Liu", "Haiyang Guo", "Guo-Sen Xie", "Gaofeng Meng", "Hongbin Liu", "Fei Zhu"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.01763"
+      code: "https://github.com/Moenupa/SDPO-CL"
+    - id: "catastrophic-remembering-2026"
+      title: "Why Does CLAUDE.md Keep Growing? Catastrophic Remembering in Agentic Coding"
+      authors: ["Kushal Chakrabarti"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2608.11095"
 - en: "Background"
   zh: "背景"
   items:

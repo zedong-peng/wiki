@@ -1,4 +1,4 @@
-# Interpretability: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+# Interpretability and safety: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
 - en: "What training changes inside the model"
   zh: "训练在模型内部改了什么"
   note_en: "Refusal, persona and other traits can often be found, and sometimes changed, as a direction in the activations."
@@ -45,17 +45,16 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2507.14805"
       code: "https://github.com/MinhxLe/subliminal-learning"
-    - id: "shallow-safety-2024"
-      title: "Safety Alignment Should Be Made More Than Just a Few Tokens Deep"
-      authors: ["Xiangyu Qi", "Ashwinee Panda", "Kaifeng Lyu", "Xiao Ma", "Subhrajit Roy", "Ahmad Beirami", "Prateek Mittal", "Peter Henderson"]
-      year: 2024
-      venue: "ICLR 2025"
-      url: "https://arxiv.org/abs/2406.05946"
-      code: "https://github.com/Unispac/shallow-vs-deep-alignment"
-- en: "Steering from the inside"
-  zh: "从内部操控模型"
-  note_en: "Editing activations instead of the prompt or the weights, and how that compares with a plain prompt."
-  note_zh: "不改提示也不改权重，直接改激活，以及它和普通提示相比怎么样。"
+    - id: "subliminal-steering-2026"
+      title: "Subliminal Learning Is Steering Vector Distillation"
+      authors: ["Camila Blank", "Agam Bhatia", "Senthooran Rajamanoharan", "Arthur Conmy", "Neel Nanda"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.00995"
+- en: "Steering from the inside, and checking the methods"
+  zh: "从内部操控模型，以及方法可不可靠"
+  note_en: "ReFT edits activations instead of the prompt or the weights. The other two are reasons for care: a plain prompt often steers better, and some methods find convincing explanations even in a random network."
+  note_zh: "ReFT 不改提示也不改权重，直接改激活。另外两篇提醒要小心：普通提示往往操控得更好；有些方法在随机初始化的网络里也能找出像样的解释。"
   items:
     - id: "reft-2024"
       title: "ReFT: Representation Finetuning for Language Models"
@@ -71,6 +70,12 @@
       venue: "ICML 2025"
       url: "https://arxiv.org/abs/2501.17148"
       code: "https://github.com/stanfordnlp/axbench"
+    - id: "dead-salmons-2025"
+      title: "The Dead Salmons of AI Interpretability"
+      authors: ["Maxime Méloux", "Giada Dirupo", "François Portet", "Maxime Peyrard"]
+      year: 2025
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2512.18792"
 - en: "What in-context learning does"
   zh: "上下文学习在做什么"
   note_en: "How a prompt changes behaviour without changing weights."
@@ -103,3 +108,28 @@
       year: 2024
       venue: "NeurIPS"
       url: "https://arxiv.org/abs/2403.15371"
+- en: "Safety"
+  zh: "安全"
+  note_en: "How deep safety training goes, whether a model can hide what it is thinking, and what goes wrong when agents are let loose with real tools."
+  note_zh: "安全训练有多深，模型能不能藏住自己的想法，以及给 agent 真实的工具以后会出什么事。"
+  items:
+    - id: "shallow-safety-2024"
+      title: "Safety Alignment Should Be Made More Than Just a Few Tokens Deep"
+      authors: ["Xiangyu Qi", "Ashwinee Panda", "Kaifeng Lyu", "Xiao Ma", "Subhrajit Roy", "Ahmad Beirami", "Prateek Mittal", "Peter Henderson"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2406.05946"
+      code: "https://github.com/Unispac/shallow-vs-deep-alignment"
+    - id: "cot-control-2026"
+      title: "Reasoning Models Struggle to Control their Chains of Thought"
+      authors: ["Chen Yueh-Han", "Robert McCarthy", "Bruce W. Lee", "He He", "Ian Kivlichan", "Bowen Baker", "Micah Carroll", "Tomek Korbak"]
+      year: 2026
+      venue: "ICML 2026"
+      url: "https://arxiv.org/abs/2603.05706"
+      code: "https://github.com/YuehHanChen/CoTControl"
+    - id: "agents-of-chaos-2026"
+      title: "Agents of Chaos"
+      authors: ["Natalie Shapira", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.20021"

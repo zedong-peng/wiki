@@ -1,4 +1,4 @@
-/* What the wiki adds to the homepage's site.css: the facts box of a work and the lists of areas (by group) and works. */
+/* What the wiki adds to the homepage's site.css: the facts box of a work and the lists of areas and works. */
 .w-box { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 20px; margin: 0 0 32px; padding: 16px 0; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; }
 .w-box dt { color: var(--muted); }
 .w-box dd { margin: 0; }
@@ -9,4 +9,3 @@
 .w-out { font-weight: 400; }
 .w-out::after { content: " ↗"; color: var(--muted); }
 .w-meta { display: block; margin-top: 2px; font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; color: var(--muted); }
-.prose .w-group { margin: 40px 0 10px; font-size: var(--size-small); font-weight: 400; letter-spacing: 0.01em; color: var(--muted); }
