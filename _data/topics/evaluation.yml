@@ -101,6 +101,13 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.29537"
       code: "https://github.com/xlang-ai/OSWorld-V2"
+    - id: "agents-last-exam-2026"
+      title: "Agents' Last Exam"
+      authors: ["Yiyou Sun", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.05405"
+      code: "https://github.com/rdi-berkeley/agents-last-exam"
 - en: "General ability"
   zh: "通用能力"
   items:
@@ -133,3 +140,16 @@
       year: 2026
       venue: ""
       url: "https://artificialanalysis.ai/evaluations"
+    - id: "cl-bench-context-2026"
+      title: "CL-bench: A Benchmark for Context Learning"
+      authors: ["Shihan Dou", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.03587"
+      code: "https://github.com/Tencent-Hunyuan/CL-bench"
+    - id: "arc-agi-3-2026"
+      title: "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence"
+      authors: ["ARC Prize Foundation"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.24621"

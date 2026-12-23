@@ -40,8 +40,21 @@
       venue: "ISCA 2024"
       url: "https://arxiv.org/abs/2311.18677"
       code: "https://github.com/mutinifni/splitwise-sim"
-- en: "Attention kernels"
-  zh: "注意力 kernel"
+    - id: "prefill-as-a-service-2026"
+      title: "Prefill-as-a-Service: KVCache of Next-Generation Models Could Go Cross-Datacenter"
+      authors: ["Ruoyu Qin", "Weiran He", "Yaoyu Wang", "Zheming Li", "Xinran Xu", "Yongwei Wu", "Weimin Zheng", "Mingxing Zhang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2604.15039"
+    - id: "random-attention-2026"
+      title: "Random Attention: Rethinking KV Cache Eviction for Efficient Reasoning"
+      authors: ["Heng Wang", "Jielin Qiu", "Wenting Zhao", "Cheng Qian", "Liangwei Yang", "Weizhi Zhang", "Jiawei Han", "Heng Ji", "Silvio Savarese", "Shelby Heinecke", "Huan Wang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.03430"
+      code: "https://github.com/SalesforceAIResearch/Random-Attention"
+- en: "GPU kernels"
+  zh: "GPU kernel"
   items:
     - id: "flashattention-2022"
       title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
@@ -71,6 +84,12 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2603.05451"
       code: "https://github.com/Dao-AILab/flash-attention"
+    - id: "hawkeye-2026"
+      title: "Hawkeye: Hardware-Aware GPU Kernel Optimization with Minimal Supervision"
+      authors: ["Arya Tschand", "others"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://www.alphaxiv.org/abs/2608.hawkeye-hardware-aware-gpu-kernel-optimization"
 - en: "Speculative decoding"
   zh: "投机解码"
   note_en: "A cheap draft proposes several tokens; the model checks them in one pass."
@@ -102,6 +121,19 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2607.05147"
+    - id: "speculative-speculative-decoding-2026"
+      title: "Speculative Speculative Decoding"
+      authors: ["Tanishq Kumar", "Tri Dao", "Avner May"]
+      year: 2026
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2603.03251"
+    - id: "diffusion-augmented-llms-2026"
+      title: "Unlocking Lossless Speedups in LLMs via Discrete Diffusion"
+      authors: ["Subham Sekhar Sahoo", "Lingjie Chen", "Khiem Pham", "Jonathan Geuter", "Chaitanya Dwivedi", "Varad Pimpalkhute", "Yash Akhauri", "Alexander Moreno", "Mikhail Yurochkin", "Zhenting Wang", "Mostafa Elhoushi", "Nolan Dey", "Shane Bergsma", "Joel Hestness", "John Thickstun", "Eric Xing", "Zhengzhong Liu"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.04010"
+      code: "https://github.com/ifm-ai/uno"
 - en: "Quantization"
   zh: "量化"
   items:

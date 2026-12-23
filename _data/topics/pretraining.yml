@@ -23,8 +23,8 @@
       year: 2025
       venue: "ICLR 2026"
       url: "https://arxiv.org/abs/2510.03313"
-- en: "Data, optimisers and schedules"
-  zh: "数据、优化器与日程"
+- en: "Data, optimisers and training details"
+  zh: "数据、优化器与训练细节"
   items:
     - id: "fineweb-2024"
       title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
@@ -61,6 +61,12 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2610.29348"
+    - id: "softmax-fix-2026"
+      title: "A Fix for Softmax and Cross-Entropy"
+      authors: ["Jonathan T. Barron", "Dan Gnanapragasam", "Michael Tschannen"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.31642"
 - en: "From pretraining to reinforcement learning"
   zh: "从预训练到强化学习"
   note_en: "Midtraining is a stage in between, on less but more valuable data. These ask what each stage contributes, and whether they need to be separate."
@@ -149,3 +155,35 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2609.19969"
+    - id: "glm-5-2026"
+      title: "GLM-5: from Vibe Coding to Agentic Engineering"
+      authors: ["GLM-5 Team"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.15763"
+      code: "https://github.com/zai-org/GLM-5"
+    - id: "qwen3-coder-next-2026"
+      title: "Qwen3-Coder-Next Technical Report"
+      authors: ["Ruisheng Cao", "Mouxiang Chen", "Jiawei Chen", "Zeyu Cui", "Yunlong Feng", "Binyuan Hui", "Yuheng Jing", "Kaixin Li", "Mingze Li", "Junyang Lin", "Zeyao Ma", "Kashun Shum", "Xuwu Wang", "Jinxi Wei", "Jiaxi Yang", "Jiajun Zhang", "Lei Zhang", "Zongmeng Zhang", "Wenting Zhao", "Fan Zhou"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.00729"
+      code: "https://github.com/QwenLM/Qwen3-Coder"
+    - id: "nemotron-3-nano-omni-2026"
+      title: "Nemotron 3 Nano Omni: Efficient and Open Multimodal Intelligence"
+      authors: ["NVIDIA"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2604.24954"
+    - id: "minimax-m2-2026"
+      title: "The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence"
+      authors: ["Aili Chen", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.26494"
+    - id: "mimo-v2-6-2026"
+      title: "MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement"
+      authors: ["Xiaomi LLM-Core Team"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.11959"

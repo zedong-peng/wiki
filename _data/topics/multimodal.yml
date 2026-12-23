@@ -44,6 +44,44 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.02800"
       code: "https://github.com/nvidia/cosmos"
+    - id: "latent-action-world-models-2026"
+      title: "Learning Latent Action World Models In The Wild"
+      authors: ["Quentin Garrido", "Tushar Nagarajan", "Basile Terver", "Nicolas Ballas", "Yann LeCun", "Michael Rabbat"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.05230"
+    - id: "dreamdojo-2026"
+      title: "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos"
+      authors: ["Shenyuan Gao", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.06949"
+    - id: "v-jepa-2-1-2026"
+      title: "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning"
+      authors: ["Lorenzo Mur-Labadia", "Matthew Muckley", "Amir Bar", "Mido Assran", "Koustuv Sinha", "Mike Rabbat", "Yann LeCun", "Nicolas Ballas", "Adrien Bardes"]
+      year: 2026
+      venue: "ECCV"
+      url: "https://arxiv.org/abs/2603.14482"
+    - id: "lejepa-world-model-2026"
+      title: "When Does LeJEPA Learn a World Model?"
+      authors: ["David Klindt", "Yann LeCun", "Randall Balestriero"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2605.26379"
+      code: "https://github.com/klindtlab/lejepa-identifiability"
+    - id: "leflow-2026"
+      title: "LeFlow: Generative Latent Flow Planning for World Models"
+      authors: ["Hsiang-Wei Huang", "Jianxu Shangguan", "Junbin Lu", "Jenq-Neng Hwang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2608.24855"
+      code: "https://github.com/hsiangwei0903/LeFlow"
+    - id: "h-jepa-2026"
+      title: "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning"
+      authors: ["Wancong Zhang", "Basile Terver", "Michael Rabbat", "Yann LeCun", "Randall Balestriero"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2610.06805"
 - en: "Long video"
   zh: "长视频"
   note_en: "Keep fewer visual tokens, so that hours of video fit."
@@ -79,8 +117,8 @@
       venue: "CVPR 2025"
       url: "https://arxiv.org/abs/2412.13303"
       code: "https://github.com/apple-aiml-research/ml-fastvlm"
-- en: "Are the benchmarks sound"
-  zh: "评测可不可靠"
+- en: "Benchmarks"
+  zh: "评测"
   items:
     - id: "video-index-2026"
       title: "Video-Index: A Curated Meta-Benchmark for Video Understanding"
@@ -89,3 +127,10 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2610.00960"
       code: "https://github.com/Espere-1119-Song/Video-Index"
+    - id: "vbvr-2026"
+      title: "A Very Big Video Reasoning Suite"
+      authors: ["Maijunxian Wang", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.20159"
+      code: "https://github.com/Video-Reason/VBVR-EvalKit"

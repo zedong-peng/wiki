@@ -77,6 +77,18 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2604.15483"
+    - id: "qwen-vla-2026"
+      title: "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+      authors: ["Qiuyue Wang", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.30280"
+    - id: "robottt-2026"
+      title: "RoboTTT: Context Scaling for Robot Policies"
+      authors: ["Yunfan Jiang", "Yevgen Chebotar", "Ruijie Zheng", "Fengyuan Hu", "Yunhao Ge", "Jimmy Wu", "Tianyuan Dai", "Scott Reed", "Li Fei-Fei", "Yuke Zhu", "Linxi \"Jim\" Fan"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.15275"
 - en: "One policy for many bodies"
   zh: "一个策略用于多种身体"
   items:
@@ -109,6 +121,13 @@
       venue: "ICLR 2025"
       url: "https://arxiv.org/abs/2410.11758"
       code: "https://github.com/LatentActionPretraining/LAPA"
+    - id: "humanego-2026"
+      title: "HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos"
+      authors: ["Zhi Wang", "Botao He", "Kelin Yu", "Seungjae Lee", "Ruohan Gao", "Furong Huang", "Yiannis Aloimonos"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.24934"
+      code: "https://github.com/TX-Leo/HumanEgo"
 - en: "World action models"
   zh: "世界动作模型"
   note_en: "Start from a video model that predicts what happens next, and have it output actions. The second asks whether the prediction is needed at run time."
@@ -128,6 +147,12 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2603.16666"
+    - id: "cosmos-policy-2026"
+      title: "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning"
+      authors: ["Moo Jin Kim", "Yihuai Gao", "Tsung-Yi Lin", "Yen-Chen Lin", "Yunhao Ge", "Grace Lam", "Percy Liang", "Shuran Song", "Ming-Yu Liu", "Chelsea Finn", "Jinwei Gu"]
+      year: 2026
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2601.16163"
 - en: "Whole-body motion"
   zh: "全身动作"
   note_en: "One controller that can follow many human motions, in simulation or on a humanoid robot."
@@ -248,3 +273,9 @@
       venue: "Nature"
       url: "https://doi.org/10.1038/s41586-026-10338-5"
       code: "https://github.com/SonyResearch/ace_public"
+    - id: "rl-real-time-vla-2026"
+      title: "Reinforcement Learning for Real-Time Vision-Language-Action Policies"
+      authors: ["Perry Dong", "Kuo-Han Hung", "Dorsa Sadigh", "Chelsea Finn"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.18207"

@@ -123,6 +123,40 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.12232"
+- en: "Continuous diffusion and flow language models"
+  zh: "连续扩散与流语言模型"
+  note_en: "Turn noise into continuous token representations, which makes generation in very few steps easier to reach."
+  note_zh: "从噪声出发，生成连续的 token 表示，这样更容易做到只用很少几步。"
+  items:
+    - id: "flow-map-lm-2026"
+      title: "Flow Map Language Models: One-step Language Modeling via Continuous Denoising"
+      authors: ["Chanhyuk Lee", "Jaehoon Yoo", "Manan Agarwal", "Sheel Shah", "Jerry Huang", "Aditi Raghunathan", "Seunghoon Hong", "Nicholas M. Boffi", "Jinwoo Kim"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.16813"
+      code: "https://github.com/david3684/flm"
+    - id: "cola-dlm-2026"
+      title: "Continuous Latent Diffusion Language Model"
+      aka: "Cola DLM"
+      authors: ["Hongcan Guo", "Qinyu Zhao", "Yian Zhao", "Shen Nie", "Rui Zhu", "Qiushan Guo", "Feng Wang", "Tao Yang", "Hengshuang Zhao", "Guoqiang Wei", "Yan Zeng"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.06548"
+      code: "https://github.com/ByteDance-Seed/Cola-DLM"
+    - id: "elf-2026"
+      title: "ELF: Embedded Language Flows"
+      authors: ["Keya Hu", "Linlu Qiu", "Yiyang Lu", "Hanhong Zhao", "Tianhong Li", "Yoon Kim", "Jacob Andreas", "Kaiming He"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2605.10938"
+      code: "https://github.com/lillian039/ELF"
+    - id: "discrete-beckmann-2026"
+      title: "Discrete Beckmann Transport Models for One-Step Language Modeling and Reasoning"
+      aka: "DBTM"
+      authors: ["Sophia Tang", "Shiyi Wang"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.15903"
 - en: "Flow matching and one-step generation"
   zh: "流匹配与一步生成"
   items:
@@ -146,19 +180,34 @@
       venue: "ICML"
       url: "https://arxiv.org/abs/2402.05841"
       code: "https://github.com/HannesStark/dirichlet-flow-matching"
-    - id: "flow-map-lm-2026"
-      title: "Flow Map Language Models: One-step Language Modeling via Continuous Denoising"
-      authors: ["Chanhyuk Lee", "Jaehoon Yoo", "Manan Agarwal", "Sheel Shah", "Jerry Huang", "Aditi Raghunathan", "Seunghoon Hong", "Nicholas M. Boffi", "Jinwoo Kim"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2602.16813"
-      code: "https://github.com/david3684/flm"
     - id: "drifting-2026"
       title: "Generative Modeling via Drifting"
       authors: ["Mingyang Deng", "He Li", "Tianhong Li", "Yilun Du", "Kaiming He"]
       year: 2026
       venue: "NeurIPS 2026"
       url: "https://arxiv.org/abs/2602.04770"
+- en: "Images and video"
+  zh: "图像与视频"
+  items:
+    - id: "unified-latents-2026"
+      title: "Unified Latents (UL): How to train your latents"
+      authors: ["Jonathan Heek", "Emiel Hoogeboom", "Thomas Mensink", "Tim Salimans"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2602.17270"
+    - id: "helios-2026"
+      title: "Helios: Real Real-Time Long Video Generation Model"
+      authors: ["Shenghai Yuan", "Yuanyang Yin", "Zongjian Li", "Xinwei Huang", "Xiao Yang", "Li Yuan"]
+      year: 2026
+      venue: "IEEE TPAMI"
+      url: "https://arxiv.org/abs/2603.04379"
+      code: "https://github.com/PKU-YuanGroup/Helios"
+    - id: "pid-2026"
+      title: "PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion"
+      authors: ["Yifan Lu", "Qi Wu", "Jay Zhangjie Wu", "Zian Wang", "Huan Ling", "Sanja Fidler", "Xuanchi Ren"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.23902"
 - en: "Surveys"
   zh: "综述"
   items:
@@ -169,3 +218,10 @@
       venue: "TMLR"
       url: "https://arxiv.org/abs/2506.13759"
       code: "https://github.com/LiQiiiii/DLLM-Survey"
+    - id: "continuous-dlm-survey-2026"
+      title: "A Survey on Continuous Diffusion and Flow Language Models"
+      authors: ["Sophia Tang", "Chanhyuk Lee", "Floor Eijkelboom", "Jinwoo Kim"]
+      year: 2026
+      venue: "alphaXiv"
+      url: "https://www.alphaxiv.org/abs/2611.continuous-diffusion-flow-language-models"
+      code: "https://github.com/sophtang/Awesome-Continuous-Language-Models"

@@ -50,10 +50,23 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2609.37725"
       code: "https://github.com/facebookresearch/context-language-models"
+    - id: "skillos-2026"
+      title: "SkillOS: Learning Skill Curation for Self-Evolving Agents"
+      authors: ["Siru Ouyang", "Jun Yan", "Yanfei Chen", "Rujun Han", "Zifeng Wang", "Bhavana Dalvi Mishra", "Rui Meng", "Chun-Liang Li", "Yizhu Jiao", "Kaiwen Zha", "Maohao Shen", "Vishy Tirumalashetty", "George Lee", "Jiawei Han", "Tomas Pfister", "Chen-Yu Lee"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.06614"
+    - id: "recursive-mas-2026"
+      title: "Recursive Multi-Agent Systems"
+      authors: ["Jiaru Zou", "Rui Pan", "Ruizhong Qiu", "Pan Lu", "Shizhe Diao", "Jindong Jiang", "Hanghang Tong", "Tong Zhang", "Markus J. Buehler", "Jingrui He", "James Zou"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2604.25917"
+      code: "https://github.com/RecursiveMAS/RecursiveMAS"
 - en: "Coding agents and harnesses"
   zh: "编码 agent 与脚手架"
-  note_en: "Two open-source agents worth reading, and two studies of how much the harness around the model matters."
-  note_zh: "两个值得读源码的开源 agent，还有两篇研究模型外面这层脚手架有多大影响。"
+  note_en: "Two open-source agents worth reading, two studies of how much the harness around the model matters, and an open recipe for training a model to work in a terminal."
+  note_zh: "两个值得读源码的开源 agent，两篇研究模型外面这层脚手架有多大影响，还有一套训练模型用终端干活的公开方法。"
   items:
     - id: "codex-cli-2026"
       title: "Codex CLI"
@@ -80,6 +93,13 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2612.02442"
       code: "https://github.com/microsoft/FreeHand"
+    - id: "tmax-2026"
+      title: "Tmax: A simple recipe for terminal agents"
+      authors: ["Hamish Ivison", "Junjie Oscar Yin", "Rulin Shao", "Teng Xiao", "Nathan Lambert", "Hannaneh Hajishirzi"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.23321"
+      code: "https://github.com/hamishivi/tmax"
 - en: "Agents on screens and in games"
   zh: "操作屏幕和玩游戏的 agent"
   items:

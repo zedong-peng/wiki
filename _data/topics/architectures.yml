@@ -105,6 +105,31 @@
       year: 2025
       venue: "arXiv"
       url: "https://arxiv.org/abs/2507.06457"
+    - id: "olmo-hybrid-2026"
+      title: "Olmo Hybrid: From Theory to Practice and Back"
+      authors: ["William Merrill", "others"]
+      year: 2026
+      venue: "COLM 2026"
+      url: "https://arxiv.org/abs/2604.03444"
+- en: "Sparse attention"
+  zh: "稀疏注意力"
+  note_en: "Keep ordinary attention, but look only at the parts of the text that matter most."
+  note_zh: "保留普通注意力，但只看文本里最相关的部分。"
+  items:
+    - id: "indexcache-2026"
+      title: "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse"
+      authors: ["Yushi Bai", "Qian Dong", "Ting Jiang", "Xin Lv", "Zhengxiao Du", "Aohan Zeng", "Jie Tang", "Juanzi Li"]
+      year: 2026
+      venue: "COLM 2026"
+      url: "https://arxiv.org/abs/2603.12201"
+      code: "https://github.com/THUDM/IndexCache"
+    - id: "minimax-sparse-attention-2026"
+      title: "MiniMax Sparse Attention"
+      authors: ["Xunhao Lai", "Weiqi Xu", "Yufeng Yang", "Qiaorui Chen", "Yang Xu", "Lunbin Zeng", "Xiaolong Li", "Haohai Sun", "Haichao Zhu", "Vito Zhang", "Jinkai Hu", "Jiayao Li", "Rui Gao", "Zekun Li", "Songquan Zhu", "Jingkai Zhou", "Pengyu Zhao"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.13392"
+      code: "https://github.com/MiniMax-AI/MSA"
 - en: "Residual connections and lookup memory"
   zh: "残差连接与查表记忆"
   note_en: "Parts of the Transformer other than attention: how layers pass information on, and where facts are stored."
@@ -131,6 +156,25 @@
       venue: "ACL"
       url: "https://arxiv.org/abs/2601.07372"
       code: "https://github.com/deepseek-ai/Engram"
+- en: "Looped models"
+  zh: "循环模型"
+  note_en: "Run the same layers several times instead of adding more of them."
+  note_zh: "把同一批层重复跑几遍，代替堆更多的层。"
+  items:
+    - id: "looped-scaling-laws-2026"
+      title: "How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models"
+      authors: ["Kristian Schwethelm", "Daniel Rueckert", "Georgios Kaissis"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2604.21106"
+      code: "https://github.com/kschwethelm/looped-lm-scaling"
+    - id: "fixed-point-reasoners-2026"
+      title: "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers"
+      authors: ["Sajad Movahedi", "Vera Milovanović", "Shlomo Libo Feigin", "Alexander Theus", "Thomas Hofmann", "Valentina Boeva", "T. Konstantin Rusch", "Antonio Orvieto"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2606.18206"
+      code: "https://github.com/nilskiKonjIzDunava/fprm"
 - en: "Kernels and hardware for linear models"
   zh: "线性模型的 kernel 与硬件"
   items:

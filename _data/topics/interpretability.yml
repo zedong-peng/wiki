@@ -51,6 +51,12 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.00995"
+    - id: "societies-of-thought-2026"
+      title: "Reasoning Models Generate Societies of Thought"
+      authors: ["Junsol Kim", "Shiyang Lai", "Nino Scherrer", "Blaise Agüera y Arcas", "James Evans"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.10825"
 - en: "Steering from the inside, and checking the methods"
   zh: "从内部操控模型，以及方法可不可靠"
   note_en: "ReFT edits activations instead of the prompt or the weights. The other two are reasons for care: a plain prompt often steers better, and some methods find convincing explanations even in a random network."
@@ -108,10 +114,10 @@
       year: 2024
       venue: "NeurIPS"
       url: "https://arxiv.org/abs/2403.15371"
-- en: "Safety"
-  zh: "安全"
-  note_en: "How deep safety training goes, whether a model can hide what it is thinking, and what goes wrong when agents are let loose with real tools."
-  note_zh: "安全训练有多深，模型能不能藏住自己的想法，以及给 agent 真实的工具以后会出什么事。"
+- en: "Safety of models"
+  zh: "模型的安全"
+  note_en: "How deep safety training goes, how to make it generalise, whether a model can hide what it is thinking, and how models can be attacked or misused."
+  note_zh: "安全训练有多深，怎么让它推广到没见过的情况，模型能不能藏住自己的想法，以及模型会怎么被攻击、被滥用。"
   items:
     - id: "shallow-safety-2024"
       title: "Safety Alignment Should Be Made More Than Just a Few Tokens Deep"
@@ -127,9 +133,62 @@
       venue: "ICML 2026"
       url: "https://arxiv.org/abs/2603.05706"
       code: "https://github.com/YuehHanChen/CoTControl"
+    - id: "model-spec-midtraining-2026"
+      title: "Model Spec Midtraining: Improving How Alignment Training Generalizes"
+      authors: ["Chloe Li", "Nevan Wichers", "Sara Price", "Samuel Marks", "Jon Kutasov"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2605.02087"
+      code: "https://github.com/chloeli-15/model_spec_midtraining"
+    - id: "claudini-2026"
+      title: "Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs"
+      authors: ["Alexander Panfilov", "Peter Romov", "Igor Shilov", "Yves-Alexandre de Montjoye", "Jonas Geiping", "Maksym Andriushchenko"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2603.24511"
+      code: "https://github.com/romovpa/claudini"
+    - id: "stealing-reasoning-traces-2026"
+      title: "Stealing Reasoning Traces from Proprietary LLM APIs"
+      authors: ["Alexander Panfilov", "David Schmotz", "Ilia Shumailov", "Luca Beurer-Kellner", "Joachim Schaeffer", "Ameya Prabhu", "Jonas Geiping", "Maksym Andriushchenko"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2608.09867"
+    - id: "deanonymization-2026"
+      title: "Large-scale online deanonymization with LLMs"
+      authors: ["Simon Lermen", "Daniel Paleka", "Joshua Swanson", "Michael Aerni", "Nicholas Carlini", "Florian Tramèr"]
+      year: 2026
+      venue: "USENIX Security"
+      url: "https://arxiv.org/abs/2602.16800"
+- en: "Safety of agents"
+  zh: "agent 的安全"
+  note_en: "What goes wrong when agents have real tools, or work with each other."
+  note_zh: "给 agent 真实的工具，或者让它们互相配合，会出什么问题。"
+  items:
     - id: "agents-of-chaos-2026"
       title: "Agents of Chaos"
       authors: ["Natalie Shapira", "others"]
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2602.20021"
+    - id: "colosseum-2026"
+      title: "Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems"
+      authors: ["Mason Nakamura", "Abhinav Kumar", "Saswat Das", "Sahar Abdelnabi", "Saaduddin Mahmud", "Ferdinando Fioretto", "Shlomo Zilberstein", "Eugene Bagdasarian"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2602.15198"
+      code: "https://github.com/umass-ai-safety/colosseum"
+    - id: "mind-viruses-2026"
+      title: "Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems"
+      authors: ["Vassilis Papadopoulos", "McNair Shah", "Sam Zimmerman", "Jack Lindsey"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2608.10218"
+- en: "Surveys"
+  zh: "综述"
+  items:
+    - id: "mechinterp-safety-survey-2026"
+      title: "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety"
+      authors: ["Fazl Barez", "others"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2611.08438"

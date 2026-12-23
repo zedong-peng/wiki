@@ -37,6 +37,13 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2603.08640"
       code: "https://github.com/aisa-group/PostTrainBench"
+    - id: "terminal-bench-science-2026"
+      title: "Terminal-Bench-Science 0.1"
+      authors: ["Steven Dillmann", "others"]
+      year: 2026
+      venue: "Terminal-Bench-Science (blog)"
+      url: "https://www.terminal-bench-science.ai/announcement"
+      code: "https://github.com/harbor-framework/terminal-bench-science"
 - en: "Judging ideas"
   zh: "评价想法"
   items:

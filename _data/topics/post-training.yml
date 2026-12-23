@@ -1,4 +1,30 @@
 # Post-training: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "The whole process"
+  zh: "完整的流程"
+  note_en: "How a base model becomes an assistant, told by the teams that did it: OpenAI in 2022, an open recipe from Ai2, and an outline of how Claude is trained as of December 2026."
+  note_zh: "一个基座模型怎么变成助手，由做的人自己讲：OpenAI 2022 年的做法，Ai2 的公开配方，以及截至 2026 年 12 月 Claude 训练流程的概要。"
+  items:
+    - id: "instructgpt-2022"
+      title: "Training language models to follow instructions with human feedback"
+      aka: "InstructGPT"
+      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.02155"
+    - id: "tulu3-2024"
+      title: "Tulu 3: Pushing Frontiers in Open Language Model Post-Training"
+      authors: ["Nathan Lambert", "others"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2411.15124"
+      code: "https://github.com/allenai/open-instruct"
+    - id: "anthropic-training-interventions-2026"
+      title: "Anthropic's alignment training interventions"
+      authors: ["Anthropic"]
+      year: 2026
+      venue: "Anthropic (blog)"
+      url: "https://alignment.anthropic.com/training/interventions/"
+      archive: "https://web.archive.org/web/20261222141436/https://alignment.anthropic.com/training/interventions/"
 - en: "RL and on-policy distillation"
   zh: "强化学习与 on-policy 蒸馏"
   note_en: "Two ways to train on the model's own outputs: score them with a reward, or with a stronger teacher."
@@ -18,13 +44,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2505.09388"
       code: "https://github.com/QwenLM/Qwen3"
-    - id: "tulu3-2024"
-      title: "Tulu 3: Pushing Frontiers in Open Language Model Post-Training"
-      authors: ["Nathan Lambert", "others"]
-      year: 2024
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2411.15124"
-      code: "https://github.com/allenai/open-instruct"
     - id: "gkd-2023"
       title: "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes"
       aka: "GKD"
@@ -72,13 +91,6 @@
       year: 2022
       venue: "Findings of EMNLP 2022"
       url: "https://arxiv.org/abs/2205.11275"
-    - id: "instructgpt-2022"
-      title: "Training language models to follow instructions with human feedback"
-      aka: "InstructGPT"
-      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
-      year: 2022
-      venue: "NeurIPS 2022"
-      url: "https://arxiv.org/abs/2203.02155"
     - id: "maxrl-2026"
       title: "Maximum Likelihood Reinforcement Learning"
       aka: "MaxRL"
@@ -92,6 +104,18 @@
       year: 2026
       venue: "arXiv"
       url: "https://arxiv.org/abs/2606.30406"
+    - id: "vector-policy-optimization-2026"
+      title: "Vector Policy Optimization: Training for Diversity Improves Test-Time Search"
+      authors: ["Ryan Bahlous-Boldi", "Isha Puri", "Idan Shenfeld", "Akarsh Kumar", "Mehul Damani", "Sebastian Risi", "Omar Khattab", "Zhang-Wei Hong", "Pulkit Agrawal"]
+      year: 2026
+      venue: "NeurIPS 2026"
+      url: "https://arxiv.org/abs/2605.22817"
+    - id: "score-centering-2026"
+      title: "Score Centering Stabilizes Off-policy Reinforcement Learning"
+      authors: ["Martin Marek", "Max Ryabinin"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2609.20807"
 - en: "What post-training adds to the base model"
   zh: "后训练给基座加了什么"
   note_en: "Whether RL teaches new abilities or brings out what pretraining already put there. The papers disagree."
