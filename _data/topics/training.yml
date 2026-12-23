@@ -89,6 +89,13 @@
   venue: "NeurIPS"
   url: "https://arxiv.org/abs/2504.13837"
   code: "https://github.com/LeapLabTHU/limit-of-RLVR"
+- id: "lora-without-regret-2025"
+  group: training
+  title: "LoRA Without Regret"
+  authors: ["John Schulman", "Thinking Machines Lab"]
+  year: 2025
+  venue: "Thinking Machines (blog)"
+  url: "https://thinkingmachines.ai/blog/lora/"
 - id: "on-policy-distillation-2025"
   group: training
   title: "On-Policy Distillation"
