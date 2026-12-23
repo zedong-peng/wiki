@@ -1,12 +1,4 @@
 # The works of Models, read by the page in both languages. `group` is the section, from _data/groups.yml.
-- id: "transformers-are-rnns-2020"
-  group: architecture
-  title: "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention"
-  authors: ["Angelos Katharopoulos", "Apoorv Vyas", "Nikolaos Pappas", "Francois Fleuret"]
-  year: 2020
-  venue: "ICML"
-  url: "https://arxiv.org/abs/2006.16236"
-  code: "https://github.com/idiap/fast-transformers"
 - id: "mamba-2023"
   group: architecture
   title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces"
@@ -31,13 +23,6 @@
   year: 2025
   venue: "arXiv"
   url: "https://arxiv.org/abs/2512.24880"
-- id: "flow-matching-2023"
-  group: architecture
-  title: "Flow Matching for Generative Modeling"
-  authors: ["Yaron Lipman", "Ricky T. Q. Chen", "Heli Ben-Hamu", "Maximilian Nickel", "Matt Le"]
-  year: 2022
-  venue: "ICLR"
-  url: "https://arxiv.org/abs/2210.02747"
 - id: "mdlm-2024"
   group: architecture
   title: "Simple and Effective Masked Diffusion Language Models"
@@ -80,29 +65,6 @@
   year: 2020
   venue: "arXiv"
   url: "https://arxiv.org/abs/2001.08361"
-- id: "chinchilla-2022"
-  group: training
-  title: "Training Compute-Optimal Large Language Models"
-  aka: "Chinchilla"
-  authors: ["Jordan Hoffmann", "others"]
-  year: 2022
-  venue: "NeurIPS 2022"
-  url: "https://arxiv.org/abs/2203.15556"
-- id: "fineweb-2024"
-  group: training
-  title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
-  authors: ["Guilherme Penedo", "Hynek Kydlíček", "Loubna Ben allal", "Anton Lozhkov", "Margaret Mitchell", "Colin Raffel", "Leandro Von Werra", "Thomas Wolf"]
-  year: 2024
-  venue: "NeurIPS 2024"
-  url: "https://arxiv.org/abs/2406.17557"
-- id: "muon-scalable-2025"
-  group: training
-  title: "Muon is Scalable for LLM Training"
-  authors: ["Jingyuan Liu", "others"]
-  year: 2025
-  venue: "arXiv"
-  url: "https://arxiv.org/abs/2502.16982"
-  code: "https://github.com/MoonshotAI/Moonlight"
 - id: "deepseek-v3-2024"
   group: training
   title: "DeepSeek-V3 Technical Report"
@@ -111,14 +73,6 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2412.19437"
   code: "https://github.com/deepseek-ai/DeepSeek-V3"
-- id: "olmo-3-2025"
-  group: training
-  title: "Olmo 3"
-  authors: ["Olmo Team"]
-  year: 2025
-  venue: "arXiv"
-  url: "https://arxiv.org/abs/2512.13961"
-  code: "https://github.com/allenai/olmo-core"
 - id: "deepseek-r1-2025"
   group: training
   title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
@@ -135,13 +89,6 @@
   venue: "NeurIPS"
   url: "https://arxiv.org/abs/2504.13837"
   code: "https://github.com/LeapLabTHU/limit-of-RLVR"
-- id: "lora-without-regret-2025"
-  group: training
-  title: "LoRA Without Regret"
-  authors: ["John Schulman", "Thinking Machines Lab"]
-  year: 2025
-  venue: "Thinking Machines (blog)"
-  url: "https://thinkingmachines.ai/blog/lora/"
 - id: "on-policy-distillation-2025"
   group: training
   title: "On-Policy Distillation"
@@ -166,20 +113,6 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2212.08073"
   code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
-- id: "deliberative-alignment-2024"
-  group: training
-  title: "Deliberative Alignment: Reasoning Enables Safer Language Models"
-  authors: ["Melody Y. Guan", "Manas Joglekar", "Eric Wallace", "Saachi Jain", "Boaz Barak", "Alec Helyar", "Rachel Dias", "Andrea Vallone", "Hongyu Ren", "Jason Wei", "Hyung Won Chung", "Sam Toyer", "Johannes Heidecke", "Alex Beutel", "Amelia Glaese"]
-  year: 2024
-  venue: "arXiv"
-  url: "https://arxiv.org/abs/2412.16339"
-- id: "claude-constitution-2026"
-  group: training
-  title: "Claude's Constitution"
-  authors: ["Anthropic"]
-  year: 2026
-  venue: ""
-  url: "https://www.anthropic.com/constitution"
 - id: "anthropic-training-interventions-2026"
   group: training
   title: "Anthropic's alignment training interventions"
@@ -211,14 +144,6 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2601.19897}
     }
-- id: "sdpo-2026"
-  group: continual
-  title: "Reinforcement Learning via Self-Distillation"
-  authors: ["Jonas Hübotter", "Frederike Lübeck", "Lejs Behric", "Anton Baumann", "Marco Bagatella", "Daniel Marta", "Ido Hakimi", "Idan Shenfeld", "Thomas Kleine Buening", "Carlos Guestrin", "Andreas Krause"]
-  year: 2026
-  venue: "arXiv"
-  url: "https://arxiv.org/abs/2601.20802"
-  code: "https://github.com/lasgroup/SDPO"
 - id: "seal-2025"
   group: continual
   title: "Self-Adapting Language Models"
@@ -304,6 +229,22 @@
       month = may,
       url = {https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual}
     }
+- id: "refusal-direction-2024"
+  group: interpretability
+  title: "Refusal in Language Models Is Mediated by a Single Direction"
+  authors: ["Andy Arditi", "Oscar Obeso", "Aaquib Syed", "Daniel Paleka", "Nina Panickssery", "Wes Gurnee", "Neel Nanda"]
+  year: 2024
+  venue: "NeurIPS 2024"
+  url: "https://arxiv.org/abs/2406.11717"
+  code: "https://github.com/andyrdt/refusal_direction"
+- id: "persona-vectors-2025"
+  group: interpretability
+  title: "Persona Vectors: Monitoring and Controlling Character Traits in Language Models"
+  authors: ["Runjin Chen", "Andy Arditi", "Henry Sleight", "Owain Evans", "Jack Lindsey"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2507.21509"
+  code: "https://github.com/safety-research/persona_vectors"
 - id: "hle-2025"
   group: benchmark
   title: "Humanity's Last Exam"

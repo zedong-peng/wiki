@@ -2,10 +2,9 @@
 - { id: architecture, en: Architecture, zh: 模型结构 }
 - { id: training, en: Training, zh: 训练 }
 - { id: continual, en: Continual learning, zh: 持续学习 }
+- { id: interpretability, en: Interpretability, zh: 可解释性 }
 - { id: inference, en: Inference, zh: 推理 }
 - { id: hardware, en: Hardware, zh: 硬件 }
-- { id: world-models, en: World models, zh: 世界模型 }
-- { id: control, en: Control, zh: 控制 }
 - { id: benchmark, en: Benchmarks, zh: 评测 }
 - { id: method, en: Methods, zh: 方法 }
 - { id: discussion, en: Discussion, zh: 讨论 }

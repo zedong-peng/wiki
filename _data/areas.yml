@@ -2,6 +2,4 @@
 - { slug: training, en: Models, zh: 模型 }
 - { slug: systems, en: Systems, zh: 系统 }
 - { slug: agents, en: Agents, zh: Agent }
-- { slug: memory, en: Agent memory, zh: Agent 记忆 }
 - { slug: robotics, en: Robotics, zh: 机器人 }
-- { slug: interpretability, en: Interpretability, zh: 可解释性 }
