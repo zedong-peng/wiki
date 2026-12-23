@@ -1,0 +1,16 @@
+# Zedong's Wiki, served at https://zedongpeng.com/wiki/. Plain Jekyll without plugins.
+title: Zedong's Wiki
+url: https://zedongpeng.com
+baseurl: /wiki
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+exclude: [AGENTS.md, CLAUDE.md, README.md, preview.py, _preview]
+defaults:
+  - scope: { path: "" }
+    values: { layout: work, lang: en }
+  - scope: { path: "zh" }
+    values: { layout: work, lang: zh-CN }

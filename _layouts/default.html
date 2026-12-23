@@ -1,0 +1,40 @@
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign en_url = page.url | remove_first: '/zh' %}{% assign zh_url = page.url %}{% else %}{% assign en_url = page.url %}{% assign zh_url = '/zh' | append: page.url %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.url == root %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ page.description | strip_html | escape }}">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="{{ '/assets/wiki.css' | relative_url }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+    <link rel="alternate" hreflang="zh-CN" href="{{ zh_url | absolute_url }}">
+  </head>
+  <body>
+    <script src="/assets/js/site-header.js"></script>
+    <main>
+      <article>
+        <header class="col page-head">
+          <div class="post-meta">
+            <p class="eyebrow">
+              {% if page.url != root %}<a href="{{ root | relative_url }}">Wiki</a>{% endif %}
+              {% if page.topic %}{% for a in site.data.areas %}{% if a.slug == page.topic %} / <a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% endif %}{% endfor %}{% endif %}
+            </p>
+            <nav class="lang-switch" aria-label="Language">
+              <a href="{{ en_url | relative_url }}" hreflang="en" lang="en"{% unless zh %} aria-current="page"{% endunless %}>EN</a>
+              <a href="{{ zh_url | relative_url }}" hreflang="zh-CN" lang="zh-CN"{% if zh %} aria-current="page"{% endif %}>中文</a>
+            </nav>
+          </div>
+          <h1>{{ page.title }}</h1>
+          {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+        </header>
+        {{ content }}
+      </article>
+    </main>
+    <script src="/assets/js/site-footer.js"></script>
+  </body>
+</html>

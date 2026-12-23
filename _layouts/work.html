@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% for s in site.data.topics[page.topic] %}{% for i in s.items %}{% if i.id == page.ref %}{% assign w = i %}{% endif %}{% endfor %}{% endfor %}
+<div class="post-body">
+  {% include toc.html %}
+  <div class="col prose">
+    <dl class="w-box">
+      <dt>{% if zh %}作者{% else %}Authors{% endif %}</dt><dd>{{ w.authors | join: ', ' }}</dd>
+      {% if w.org_en %}<dt>{% if zh %}机构{% else %}Affiliation{% endif %}</dt><dd>{% if zh %}{{ w.org_zh }}{% else %}{{ w.org_en }}{% endif %}</dd>{% endif %}
+      <dt>{% if zh %}发表{% else %}Published{% endif %}</dt><dd>{{ w.date }}, {{ w.venue }}</dd>
+      <dt>{% if zh %}链接{% else %}Links{% endif %}</dt><dd><a href="{{ w.url }}">{% if w.kind == 'blog' %}{% if zh %}原文{% else %}Post{% endif %}{% else %}{% if zh %}论文{% else %}Paper{% endif %}{% endif %}</a>{% if w.code %} · <a href="{{ w.code }}">{% if zh %}代码{% else %}Code{% endif %}</a>{% endif %}{% if w.project %} · <a href="{{ w.project }}">{% if zh %}项目页{% else %}Project page{% endif %}</a>{% endif %}{% if w.archive %} · <a href="{{ w.archive }}">{% if zh %}网页存档{% else %}Archived copy{% endif %}</a>{% endif %}</dd>
+      <dt>{% if zh %}本页{% else %}This page{% endif %}</dt><dd>{% if page.reviewed %}{% if zh %}Zedong 读过原文并核对，{{ page.reviewed }}{% else %}Checked against the original by Zedong, {{ page.reviewed }}{% endif %}{% else %}{% if zh %}AI 根据原文写成，Zedong 还没核对{% else %}Written by AI from the original; not yet checked by Zedong{% endif %}{% endif %}</dd>
+    </dl>
+    {{ content }}
+    <h2>{% if zh %}引用{% else %}Cite{% endif %}</h2>
+    <pre><code>{{ w.bib | strip | escape }}</code></pre>
+  </div>
+</div>
+<script defer src="/assets/js/toc.js"></script>
+<script defer src="/assets/js/copy.js"></script>

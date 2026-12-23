@@ -1,0 +1,16 @@
+# The research areas on the home page. An area with a `slug` has its page and its data in _data/topics/<slug>.yml.
+- { slug: test-time-learning, en: "Test-time learning", zh: "测试时学习", note_en: "How a model can keep learning after it is deployed.", note_zh: "模型部署以后怎么继续学习。" }
+- { en: "Learning from feedback", zh: "从反馈中学习" }
+- { en: "Agents", zh: "Agent" }
+- { en: "Agent memory", zh: "Agent 记忆" }
+- { en: "Retrieval", zh: "检索" }
+- { en: "Benchmarks", zh: "评测基准" }
+- { en: "LLM inference", zh: "LLM 推理" }
+- { en: "FPGA LLM inference", zh: "FPGA 上的 LLM 推理" }
+- { en: "Linear attention", zh: "线性注意力" }
+- { en: "Diffusion language models", zh: "扩散语言模型" }
+- { en: "EDA and HLS", zh: "EDA 与 HLS" }
+- { en: "Embodied AI", zh: "具身智能" }
+- { en: "Multimodal", zh: "多模态" }
+- { en: "Poker AI", zh: "扑克 AI" }
+- { en: "Research taste", zh: "科研品味" }

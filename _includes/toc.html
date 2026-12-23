@@ -1,0 +1,2 @@
+{% if page.lang contains 'zh' %}{% assign toc_label = '目录' %}{% else %}{% assign toc_label = 'Contents' %}{% endif %}
+<nav class="toc col" aria-label="{{ toc_label }}"><details><summary><span class="toc-n"></span><span class="toc-now">{{ toc_label }}</span></summary><ol></ol></details></nav>
