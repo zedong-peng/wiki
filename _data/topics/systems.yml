@@ -1,5 +1,6 @@
-# The works of Systems, read by the page in both languages, which groups them by year.
+# The works of Systems, read by the page in both languages. `group` is the section, from _data/groups.yml.
 - id: "vllm-2023"
+  group: inference
   title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
   aka: "vLLM"
   authors: ["Woosuk Kwon", "Zhuohan Li", "Siyuan Zhuang", "Ying Sheng", "Lianmin Zheng", "Cody Hao Yu", "Joseph E. Gonzalez", "Hao Zhang", "Ion Stoica"]
@@ -8,6 +9,7 @@
   url: "https://arxiv.org/abs/2309.06180"
   code: "https://github.com/vllm-project/vllm"
 - id: "sglang-2024"
+  group: inference
   title: "SGLang: Efficient Execution of Structured Language Model Programs"
   authors: ["Lianmin Zheng", "Liangsheng Yin", "Zhiqiang Xie", "Chuyue Sun", "Jeff Huang", "Cody Hao Yu", "Shiyi Cao", "Christos Kozyrakis", "Ion Stoica", "Joseph E. Gonzalez", "Clark Barrett", "Ying Sheng"]
   year: 2023
@@ -15,6 +17,7 @@
   url: "https://arxiv.org/abs/2312.07104"
   code: "https://github.com/sgl-project/sglang"
 - id: "distserve-2024"
+  group: inference
   title: "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving"
   authors: ["Yinmin Zhong", "Shengyu Liu", "Junda Chen", "Jianbo Hu", "Yibo Zhu", "Xuanzhe Liu", "Xin Jin", "Hao Zhang"]
   year: 2024
@@ -22,6 +25,7 @@
   url: "https://arxiv.org/abs/2401.09670"
   code: "https://github.com/LLMServe/DistServe"
 - id: "flashattention-2022"
+  group: inference
   title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
   authors: ["Tri Dao", "Daniel Y. Fu", "Stefano Ermon", "Atri Rudra", "Christopher Ré"]
   year: 2022
@@ -29,12 +33,14 @@
   url: "https://arxiv.org/abs/2205.14135"
   code: "https://github.com/Dao-AILab/flash-attention"
 - id: "speculative-decoding-2023"
+  group: inference
   title: "Fast Inference from Transformers via Speculative Decoding"
   authors: ["Yaniv Leviathan", "Matan Kalman", "Yossi Matias"]
   year: 2022
   venue: "ICML"
   url: "https://arxiv.org/abs/2211.17192"
 - id: "awq-2024"
+  group: inference
   title: "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration"
   authors: ["Ji Lin", "Jiaming Tang", "Haotian Tang", "Shang Yang", "Wei-Ming Chen", "Wei-Chen Wang", "Guangxuan Xiao", "Xingyu Dang", "Chuang Gan", "Song Han"]
   year: 2023
@@ -42,6 +48,7 @@
   url: "https://arxiv.org/abs/2306.00978"
   code: "https://github.com/mit-han-lab/llm-awq"
 - id: "tml-nondeterminism-2025"
+  group: inference
   title: "Defeating Nondeterminism in LLM Inference"
   authors: ["Horace He", "Thinking Machines Lab"]
   year: 2025
@@ -49,12 +56,14 @@
   url: "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
   code: "https://github.com/thinking-machines-lab/batch_invariant_ops"
 - id: "flightllm-2024"
+  group: hardware
   title: "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs"
   authors: ["Shulin Zeng", "Jun Liu", "Guohao Dai", "Xinhao Yang", "Tianyu Fu", "Hongyi Wang", "Wenheng Ma", "Hanbo Sun", "Shiyao Li", "Zixiao Huang", "Yadong Dai", "Jintao Li", "Zehao Wang", "Ruoyu Zhang", "Kairui Wen", "Xuefei Ning", "Yu Wang"]
   year: 2024
   venue: "FPGA 2024"
   url: "https://arxiv.org/abs/2401.03868"
 - id: "scalehls-2022"
+  group: hardware
   title: "ScaleHLS: A New Scalable High-Level Synthesis Framework on Multi-Level Intermediate Representation"
   authors: ["Hanchen Ye", "Cong Hao", "Jianyi Cheng", "Hyunmin Jeong", "Jack Huang", "Stephen Neuendorffer", "Deming Chen"]
   year: 2021

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<section class="full page-head">
+  <div class="post-meta">
+    <p class="eyebrow"></p>
+    {% include lang.html %}
+  </div>
+  <h1>{{ site.title }}</h1>
+  <ul class="w-areas">
+    {% for a in site.data.areas %}
+    <li><a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %} <span>{{ site.data.topics[a.slug].size }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>

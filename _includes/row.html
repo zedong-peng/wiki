@@ -1,0 +1,5 @@
+<li>
+  <span><a class="w-name" href="{{ w.url }}">{{ w.title }}</a>{% if w.aka %} <span class="w-aka">{{ w.aka }}</span>{% endif %}</span>
+  <span class="w-meta">{{ w.authors[0] }}{% if w.authors.size > 1 %}{% if zh %} 等{% else %} et al.{% endif %}{% endif %}{% unless w.venue == 'arXiv' or w.venue == '' or w.venue contains w.authors[0] %}, {{ w.venue }}{% endunless %}{% unless w.venue contains '20' %}, {{ w.year }}{% endunless %}</span>
+  <span class="w-meta w-links">{% if w.code %}<a href="{{ w.code }}">{% if zh %}代码{% else %}Code{% endif %}</a>{% endif %}{% if w.page %} <a href="{{ root | append: w.page | append: '/' | relative_url }}">{% if zh %}笔记{% else %}Notes{% endif %}</a>{% endif %}</span>
+</li>

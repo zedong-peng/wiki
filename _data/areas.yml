@@ -1,6 +1,7 @@
-# The areas, in the order of the tabs. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- { slug: training, en: Training, zh: 训练 }
+# The areas on the home page, in order. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
+- { slug: training, en: Models, zh: 模型 }
 - { slug: systems, en: Systems, zh: 系统 }
 - { slug: agents, en: Agents, zh: Agent }
+- { slug: memory, en: Agent memory, zh: Agent 记忆 }
 - { slug: robotics, en: Robotics, zh: 机器人 }
-- { slug: evaluation, en: Evaluation, zh: 评测 }
+- { slug: interpretability, en: Interpretability, zh: 可解释性 }

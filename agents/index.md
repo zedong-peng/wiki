@@ -1,5 +1,5 @@
 ---
-layout: list
+layout: topic
 area: agents
 title: Agents
 ---

@@ -1,0 +1,121 @@
+# The works of Agent memory, read by the page in both languages. `group` is the section, from _data/groups.yml.
+- id: "locomo-2024"
+  group: benchmark
+  title: "Evaluating Very Long-Term Conversational Memory of LLM Agents"
+  aka: "LoCoMo"
+  authors: ["Adyasha Maharana", "Dong-Ho Lee", "Sergey Tulyakov", "Mohit Bansal", "Francesco Barbieri", "Yuwei Fang"]
+  year: 2024
+  venue: "ACL 2024"
+  url: "https://arxiv.org/abs/2402.17753"
+  code: "https://github.com/snap-research/locomo"
+- id: "longmemeval-2025"
+  group: benchmark
+  title: "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
+  authors: ["Di Wu", "Hongwei Wang", "Wenhao Yu", "Yuwei Zhang", "Kai-Wei Chang", "Dong Yu"]
+  year: 2024
+  venue: "ICLR 2025"
+  url: "https://arxiv.org/abs/2410.10813"
+  code: "https://github.com/xiaowu0162/LongMemEval"
+- id: "zvec-grep-2026"
+  group: method
+  title: "zvec-grep"
+  aka: "zg"
+  authors: ["Zvec Team"]
+  year: 2026
+  venue: "GitHub"
+  url: "https://github.com/zvec-ai/zvec-grep"
+- id: "hindsight-2025"
+  group: method
+  title: "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects"
+  authors: ["Chris Latimer", "Nicoló Boschi", "Andrew Neeser", "Chris Bartholomew", "Gaurav Srivastava", "Xuan Wang", "Naren Ramakrishnan"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2512.12818"
+  code: "https://github.com/hindsightai/hindsight"
+- id: "mem0-2025"
+  group: method
+  title: "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory"
+  authors: ["Prateek Chhikara", "Dev Khant", "Saket Aryan", "Taranjeet Singh", "Deshraj Yadav"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2504.19413"
+  code: "https://github.com/mem0ai/mem0"
+- id: "zep-2025"
+  group: method
+  title: "Zep: A Temporal Knowledge Graph Architecture for Agent Memory"
+  authors: ["Preston Rasmussen", "Pavlo Paliychuk", "Travis Beauvais", "Jack Ryan", "Daniel Chalef"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2501.13956"
+  code: "https://github.com/getzep/graphiti"
+- id: "hipporag-2024"
+  group: method
+  title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models"
+  authors: ["Bernal Jiménez Gutiérrez", "Yiheng Shu", "Yu Gu", "Michihiro Yasunaga", "Yu Su"]
+  year: 2024
+  venue: "NeurIPS 2024"
+  url: "https://arxiv.org/abs/2405.14831"
+  code: "https://github.com/OSU-NLP-Group/HippoRAG"
+- id: "memgpt-letta-2023"
+  group: method
+  title: "MemGPT: Towards LLMs as Operating Systems"
+  authors: ["Charles Packer", "Sarah Wooders", "Kevin Lin", "Vivian Fang", "Shishir G. Patil", "Ion Stoica", "Joseph E. Gonzalez"]
+  year: 2023
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2310.08560"
+  code: "https://github.com/letta-ai/letta"
+- id: "generative-agents-2023"
+  group: method
+  title: "Generative Agents: Interactive Simulacra of Human Behavior"
+  authors: ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"]
+  year: 2023
+  venue: "UIST 2023"
+  url: "https://arxiv.org/abs/2304.03442"
+  code: "https://github.com/joonspk-research/generative_agents"
+- id: "dpr-2020"
+  group: method
+  title: "Dense Passage Retrieval for Open-Domain Question Answering"
+  aka: "DPR"
+  authors: ["Vladimir Karpukhin", "Barlas Oğuz", "Sewon Min", "Patrick Lewis", "Ledell Wu", "Sergey Edunov", "Danqi Chen", "Wen-tau Yih"]
+  year: 2020
+  venue: "EMNLP 2020"
+  url: "https://arxiv.org/abs/2004.04906"
+  code: "https://github.com/facebookresearch/DPR"
+- id: "self-rag-2024"
+  group: method
+  title: "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+  authors: ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"]
+  year: 2023
+  venue: "ICLR 2024"
+  url: "https://arxiv.org/abs/2310.11511"
+  code: "https://github.com/AkariAsai/self-rag"
+- id: "memorytax-2026"
+  group: discussion
+  title: "MemoryTax: The Bitter Lesson of Agent Memory"
+  authors: ["Zedong Peng"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2610.29823"
+  code: "https://github.com/zedong-peng/memorytax"
+- id: "memdelta-2026"
+  group: discussion
+  title: "MemDelta: Controlled Baselines and Hidden Confounds in Agent Memory Evaluation"
+  authors: ["Kuan Wang"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2606.29914"
+- id: "back-to-basics-2026"
+  group: discussion
+  title: "Back to Basics: Let Conversational Agents Remember with Just Retrieval and Generation"
+  authors: ["Yuqian Wu", "Wei Chen", "Zhengjun Huang", "Junle Chen", "Qingxiang Liu", "Kai Wang", "Xiaofang Zhou", "Yuxuan Liang"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2604.11628"
+- id: "fidelity-before-structure-2026"
+  group: discussion
+  title: "Fidelity Before Structure: Verbatim Chunks Beat Lossy Artifact Extraction in Long-Conversation LLM Memory"
+  authors: ["Tao An"]
+  year: 2025
+  venue: "EACL 2027"
+  url: "https://arxiv.org/abs/2601.00821"
+  code: "https://github.com/tao-hpu/cog-canvas"

@@ -1,5 +1,6 @@
-# The works of Robotics, read by the page in both languages, which groups them by year.
+# The works of Robotics, read by the page in both languages. `group` is the section, from _data/groups.yml.
 - id: "vjepa2-2025"
+  group: world-models
   title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
   authors: ["Mido Assran", "others"]
   year: 2025
@@ -7,18 +8,21 @@
   url: "https://arxiv.org/abs/2506.09985"
   code: "https://github.com/facebookresearch/vjepa2"
 - id: "cosmos-wfm-2025"
+  group: world-models
   title: "Cosmos World Foundation Model Platform for Physical AI"
   authors: ["NVIDIA"]
   year: 2025
   venue: "arXiv"
   url: "https://arxiv.org/abs/2501.03575"
 - id: "genie3-2025"
+  group: world-models
   title: "Genie 3: A new frontier for world models"
   authors: ["Google DeepMind"]
   year: 2025
   venue: ""
   url: "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
 - id: "dreamzero-2026"
+  group: world-models
   title: "World Action Models are Zero-shot Policies"
   aka: "DreamZero"
   authors: ["Seonghyeon Ye", "others"]
@@ -27,6 +31,7 @@
   url: "https://arxiv.org/abs/2602.15922"
   code: "https://github.com/dreamzero0/dreamzero"
 - id: "open-x-embodiment-2023"
+  group: control
   title: "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
   authors: ["Open X-Embodiment Collaboration"]
   year: 2023
@@ -34,6 +39,7 @@
   url: "https://arxiv.org/abs/2310.08864"
   code: "https://github.com/google-deepmind/open_x_embodiment"
 - id: "openvla-2024"
+  group: control
   title: "OpenVLA: An Open-Source Vision-Language-Action Model"
   authors: ["Moo Jin Kim", "Karl Pertsch", "Siddharth Karamcheti", "Ted Xiao", "Ashwin Balakrishna", "Suraj Nair", "Rafael Rafailov", "Ethan Foster", "Grace Lam", "Pannag Sanketi", "Quan Vuong", "Thomas Kollar", "Benjamin Burchfiel", "Russ Tedrake", "Dorsa Sadigh", "Sergey Levine", "Percy Liang", "Chelsea Finn"]
   year: 2024
@@ -41,6 +47,7 @@
   url: "https://arxiv.org/abs/2406.09246"
   code: "https://github.com/openvla/openvla"
 - id: "pi0-2024"
+  group: control
   title: "π0: A Vision-Language-Action Flow Model for General Robot Control"
   authors: ["Kevin Black", "others"]
   year: 2024
@@ -48,6 +55,7 @@
   url: "https://arxiv.org/abs/2410.24164"
   code: "https://github.com/Physical-Intelligence/openpi"
 - id: "pi05-2025"
+  group: control
   title: "π0.5: a Vision-Language-Action Model with Open-World Generalization"
   authors: ["Physical Intelligence", "others"]
   year: 2025
@@ -55,6 +63,7 @@
   url: "https://arxiv.org/abs/2504.16054"
   code: "https://github.com/Physical-Intelligence/openpi"
 - id: "groot-n1-2025"
+  group: control
   title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
   authors: ["NVIDIA"]
   year: 2025
@@ -62,6 +71,7 @@
   url: "https://arxiv.org/abs/2503.14734"
   code: "https://github.com/NVIDIA/Isaac-GR00T"
 - id: "phc-2023"
+  group: control
   title: "Perpetual Humanoid Control for Real-time Simulated Avatars"
   aka: "PHC"
   authors: ["Zhengyi Luo", "Jinkun Cao", "Alexander Winkler", "Kris Kitani", "Weipeng Xu"]
@@ -70,6 +80,7 @@
   url: "https://arxiv.org/abs/2305.06456"
   code: "https://github.com/ZhengyiLuo/PHC"
 - id: "beyondmimic-2025"
+  group: control
   title: "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion"
   authors: ["Qiayuan Liao", "Takara E. Truong", "Xiaoyu Huang", "Yuman Gao", "Guy Tevet", "Koushil Sreenath", "C. Karen Liu"]
   year: 2025
@@ -77,6 +88,7 @@
   url: "https://arxiv.org/abs/2508.08241"
   code: "https://github.com/HybridRobotics/whole_body_tracking"
 - id: "sonic-2025"
+  group: control
   title: "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control"
   authors: ["Zhengyi Luo", "others"]
   year: 2025

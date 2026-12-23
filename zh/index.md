@@ -1,4 +1,4 @@
 ---
-layout: list
+layout: home
 title: Wiki
 ---
