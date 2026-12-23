@@ -12,7 +12,7 @@ image = os.environ.get("JEKYLL_IMAGE", "zp-jekyll:latest")
 
 shutil.rmtree(out, ignore_errors=True)
 out.mkdir()
-subprocess.run(["docker", "run", "--rm", "--user", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp", "-v", f"{here}:/w", "-w", "/w",
+subprocess.run(["docker", "run", "--rm", "--user", f"{os.getuid()}:{os.getgid()}", "-e", "HOME=/tmp", "-e", "JEKYLL_NO_BUNDLER_REQUIRE=true", "-v", f"{here}:/w", "-w", "/w",
                 "--entrypoint", "jekyll", image, "build", "--quiet", "--disable-disk-cache", "-d", "/w/_preview"], check=True)
 (out / "home").mkdir()
 shutil.copy(home / "assets/css/site.css", out / "home/site.css")
