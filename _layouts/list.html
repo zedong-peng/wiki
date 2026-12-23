@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+{% assign works = '' | split: '' %}
+{% for a in site.data.areas %}{% if page.area == nil or page.area == a.slug %}{% assign works = works | concat: site.data.topics[a.slug] %}{% endif %}{% endfor %}
+<section class="full page-head">
+  <h1>Wiki</h1>
+  <div class="w-bar">
+  <nav class="filters" aria-label="{% if zh %}领域{% else %}Areas{% endif %}">
+    <a href="{{ root | relative_url }}"{% unless page.area %} aria-current="page"{% endunless %}>{% if zh %}全部{% else %}All{% endif %}</a>
+    {% for a in site.data.areas %}<a href="{{ root | append: a.slug | append: '/' | relative_url }}"{% if page.area == a.slug %} aria-current="page"{% endif %}>{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>
+    {% endfor %}
+  </nav>
+  {% include lang.html %}
+  </div>
+  {% assign years = works | group_by: 'year' | sort: 'name' | reverse %}
+  {% for y in years %}
+  <div class="w-year">
+    <h2>{{ y.name }}</h2>
+    <ul>
+      {% for w in y.items %}
+      <li>
+        <span><a class="w-name" href="{{ w.url }}">{{ w.title }}</a>{% if w.aka %} <span class="w-aka">{{ w.aka }}</span>{% endif %}</span>
+        <span class="w-meta">{{ w.authors[0] }}{% if w.authors.size > 1 %}{% if zh %} 等{% else %} et al.{% endif %}{% endif %}{% unless w.venue == 'arXiv' or w.venue == '' or w.venue contains w.authors[0] %}, {{ w.venue }}{% endunless %}</span>
+        <span class="w-meta w-links">{% if w.code %}<a href="{{ w.code }}">{% if zh %}代码{% else %}Code{% endif %}</a>{% endif %}{% if w.page %} <a href="{{ root | append: w.page | append: '/' | relative_url }}">{% if zh %}笔记{% else %}Notes{% endif %}</a>{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

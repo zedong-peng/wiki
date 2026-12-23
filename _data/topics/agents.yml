@@ -1,140 +1,139 @@
-# Agents: its works, read by the area page in both languages, which sorts them by year. AGENTS.md describes the fields.
-- items:
-    - id: "react-2022"
-      title: "ReAct: Synergizing Reasoning and Acting in Language Models"
-      authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
-      year: 2022
-      venue: "ICLR 2023"
-      url: "https://arxiv.org/abs/2210.03629"
-      code: "https://github.com/ysymyth/ReAct"
-    - id: "codex-cli-2026"
-      title: "Codex CLI"
-      authors: ["OpenAI"]
-      year: 2025
-      venue: "GitHub"
-      url: "https://github.com/openai/codex"
-    - id: "pi-coding-agent-2025"
-      title: "pi"
-      authors: ["Mario Zechner"]
-      year: 2025
-      venue: "GitHub"
-      url: "https://github.com/earendil-works/pi"
-    - id: "meta-harness"
-      title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
-      authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
-      year: 2026
-      venue: "COLM 2026"
-      url: "https://arxiv.org/abs/2603.28052"
-      code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
-    - id: "anthropic-context-engineering-2025"
-      title: "Effective context engineering for AI agents"
-      authors: ["Prithvi Rajasekaran", "Ethan Dixon", "Carly Ryan", "Jeremy Hadfield"]
-      year: 2025
-      venue: "Anthropic (blog)"
-      url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
-    - id: "rlm-2026"
-      title: "Recursive Language Models"
-      authors: ["Alex L. Zhang", "Tim Kraska", "Omar Khattab"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2512.24601"
-      code: "https://github.com/alexzhang13/rlm"
-    - id: "context-lm-2026"
-      title: "Context Language Models"
-      authors: ["Rulin Shao", "Shannon Zejiang Shen", "Junjie Oscar Yin", "Yuetai Li", "Minheng Wang", "Hamish Ivison", "Radha Poovendran", "Nathan Lambert", "Teng Xiao", "Mike Lewis", "Wen-tau Yih", "Luke Zettlemoyer", "Pang Wei Koh"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2609.37725"
-      code: "https://github.com/facebookresearch/context-language-models"
-    - id: "generative-agents-2023"
-      title: "Generative Agents: Interactive Simulacra of Human Behavior"
-      authors: ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"]
-      year: 2023
-      venue: "UIST 2023"
-      url: "https://arxiv.org/abs/2304.03442"
-      code: "https://github.com/joonspk-research/generative_agents"
-    - id: "memgpt-letta-2023"
-      title: "MemGPT: Towards LLMs as Operating Systems"
-      authors: ["Charles Packer", "Sarah Wooders", "Kevin Lin", "Vivian Fang", "Shishir G. Patil", "Ion Stoica", "Joseph E. Gonzalez"]
-      year: 2023
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2310.08560"
-      code: "https://github.com/letta-ai/letta"
-    - id: "dpr-2020"
-      title: "Dense Passage Retrieval for Open-Domain Question Answering"
-      aka: "DPR"
-      authors: ["Vladimir Karpukhin", "Barlas Oğuz", "Sewon Min", "Patrick Lewis", "Ledell Wu", "Sergey Edunov", "Danqi Chen", "Wen-tau Yih"]
-      year: 2020
-      venue: "EMNLP 2020"
-      url: "https://arxiv.org/abs/2004.04906"
-      code: "https://github.com/facebookresearch/DPR"
-    - id: "self-rag-2024"
-      title: "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
-      authors: ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"]
-      year: 2023
-      venue: "ICLR 2024"
-      url: "https://arxiv.org/abs/2310.11511"
-      code: "https://github.com/AkariAsai/self-rag"
-    - id: "gepa-2025"
-      title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
-      authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
-      year: 2025
-      venue: "ICLR 2026"
-      url: "https://arxiv.org/abs/2507.19457"
-      code: "https://github.com/gepa-ai/gepa"
-    - id: "ace-2025"
-      title: "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models"
-      authors: ["Qizheng Zhang", "Changran Hu", "Shubhangi Upasani", "Boyuan Ma", "Fenglu Hong", "Vamsidhar Kamanuru", "Jay Rainton", "Chen Wu", "Mengmeng Ji", "Hanchen Li", "Urmish Thakker", "James Zou", "Kunle Olukotun"]
-      year: 2025
-      venue: "ICLR 2026"
-      url: "https://arxiv.org/abs/2510.04618"
-    - id: "live-swe-agent-2025"
-      page: "live-swe-agent"
-      title: "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?"
-      authors: ["Chunqiu Steven Xia", "Zhe Wang", "Yan Yang", "Yuxiang Wei", "Lingming Zhang"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2511.13646"
-      code: "https://github.com/OpenAutoCoder/live-swe-agent"
-      kind: "repo"
-      org_en: "University of Illinois Urbana-Champaign"
-      org_zh: "伊利诺伊大学厄巴纳-香槟分校"
-      date: "2025-11-17"
-      project: "http://live-swe-agent.github.io"
-      bib: |
-        @misc{live-swe-agent-2025,
-          title = {Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?},
-          author = {Chunqiu Steven Xia and Zhe Wang and Yan Yang and Yuxiang Wei and Lingming Zhang},
-          year = {2025},
-          eprint = {2511.13646},
-          archivePrefix = {arXiv},
-          url = {https://arxiv.org/abs/2511.13646}
-        }
-    - id: "darwin-godel-machine-2025"
-      title: "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents"
-      authors: ["Jenny Zhang", "Shengran Hu", "Cong Lu", "Robert Lange", "Jeff Clune"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2505.22954"
-      code: "https://github.com/jennyzzt/dgm"
-    - id: "lu-2024-ai-scientist"
-      title: "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery"
-      authors: ["Chris Lu", "Cong Lu", "Robert Tjarko Lange", "Jakob Foerster", "Jeff Clune", "David Ha"]
-      year: 2024
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2408.06292"
-      code: "https://github.com/SakanaAI/AI-Scientist"
-    - id: "cfr-2007"
-      title: "Regret Minimization in Games with Incomplete Information"
-      aka: "CFR"
-      authors: ["Martin Zinkevich", "Michael Johanson", "Michael Bowling", "Carmelo Piccione"]
-      year: 2007
-      venue: "NeurIPS 2007"
-      url: "https://proceedings.neurips.cc/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html"
-    - id: "pluribus-2019"
-      title: "Superhuman AI for multiplayer poker"
-      aka: "Pluribus"
-      authors: ["Noam Brown", "Tuomas Sandholm"]
-      year: 2019
-      venue: "Science"
-      url: "https://doi.org/10.1126/science.aay2400"
+# The works of Agents, read by the page in both languages, which groups them by year. AGENTS.md describes the fields.
+- id: "react-2022"
+  title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+  authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]
+  year: 2022
+  venue: "ICLR 2023"
+  url: "https://arxiv.org/abs/2210.03629"
+  code: "https://github.com/ysymyth/ReAct"
+- id: "codex-cli-2026"
+  title: "Codex CLI"
+  authors: ["OpenAI"]
+  year: 2025
+  venue: "GitHub"
+  url: "https://github.com/openai/codex"
+- id: "pi-coding-agent-2025"
+  title: "pi"
+  authors: ["Mario Zechner"]
+  year: 2025
+  venue: "GitHub"
+  url: "https://github.com/earendil-works/pi"
+- id: "meta-harness"
+  title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
+  authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
+  year: 2026
+  venue: "COLM 2026"
+  url: "https://arxiv.org/abs/2603.28052"
+  code: "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact"
+- id: "anthropic-context-engineering-2025"
+  title: "Effective context engineering for AI agents"
+  authors: ["Prithvi Rajasekaran", "Ethan Dixon", "Carly Ryan", "Jeremy Hadfield"]
+  year: 2025
+  venue: "Anthropic (blog)"
+  url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+- id: "rlm-2026"
+  title: "Recursive Language Models"
+  authors: ["Alex L. Zhang", "Tim Kraska", "Omar Khattab"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2512.24601"
+  code: "https://github.com/alexzhang13/rlm"
+- id: "context-lm-2026"
+  title: "Context Language Models"
+  authors: ["Rulin Shao", "Shannon Zejiang Shen", "Junjie Oscar Yin", "Yuetai Li", "Minheng Wang", "Hamish Ivison", "Radha Poovendran", "Nathan Lambert", "Teng Xiao", "Mike Lewis", "Wen-tau Yih", "Luke Zettlemoyer", "Pang Wei Koh"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.37725"
+  code: "https://github.com/facebookresearch/context-language-models"
+- id: "generative-agents-2023"
+  title: "Generative Agents: Interactive Simulacra of Human Behavior"
+  authors: ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"]
+  year: 2023
+  venue: "UIST 2023"
+  url: "https://arxiv.org/abs/2304.03442"
+  code: "https://github.com/joonspk-research/generative_agents"
+- id: "memgpt-letta-2023"
+  title: "MemGPT: Towards LLMs as Operating Systems"
+  authors: ["Charles Packer", "Sarah Wooders", "Kevin Lin", "Vivian Fang", "Shishir G. Patil", "Ion Stoica", "Joseph E. Gonzalez"]
+  year: 2023
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2310.08560"
+  code: "https://github.com/letta-ai/letta"
+- id: "dpr-2020"
+  title: "Dense Passage Retrieval for Open-Domain Question Answering"
+  aka: "DPR"
+  authors: ["Vladimir Karpukhin", "Barlas Oğuz", "Sewon Min", "Patrick Lewis", "Ledell Wu", "Sergey Edunov", "Danqi Chen", "Wen-tau Yih"]
+  year: 2020
+  venue: "EMNLP 2020"
+  url: "https://arxiv.org/abs/2004.04906"
+  code: "https://github.com/facebookresearch/DPR"
+- id: "self-rag-2024"
+  title: "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+  authors: ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"]
+  year: 2023
+  venue: "ICLR 2024"
+  url: "https://arxiv.org/abs/2310.11511"
+  code: "https://github.com/AkariAsai/self-rag"
+- id: "gepa-2025"
+  title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
+  authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
+  year: 2025
+  venue: "ICLR 2026"
+  url: "https://arxiv.org/abs/2507.19457"
+  code: "https://github.com/gepa-ai/gepa"
+- id: "ace-2025"
+  title: "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models"
+  authors: ["Qizheng Zhang", "Changran Hu", "Shubhangi Upasani", "Boyuan Ma", "Fenglu Hong", "Vamsidhar Kamanuru", "Jay Rainton", "Chen Wu", "Mengmeng Ji", "Hanchen Li", "Urmish Thakker", "James Zou", "Kunle Olukotun"]
+  year: 2025
+  venue: "ICLR 2026"
+  url: "https://arxiv.org/abs/2510.04618"
+- id: "live-swe-agent-2025"
+  page: agents/live-swe-agent
+  title: "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?"
+  authors: ["Chunqiu Steven Xia", "Zhe Wang", "Yan Yang", "Yuxiang Wei", "Lingming Zhang"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2511.13646"
+  code: "https://github.com/OpenAutoCoder/live-swe-agent"
+  kind: "repo"
+  org_en: "University of Illinois Urbana-Champaign"
+  org_zh: "伊利诺伊大学厄巴纳-香槟分校"
+  date: "2025-11-17"
+  project: "http://live-swe-agent.github.io"
+  bib: |
+    @misc{live-swe-agent-2025,
+      title = {Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?},
+      author = {Chunqiu Steven Xia and Zhe Wang and Yan Yang and Yuxiang Wei and Lingming Zhang},
+      year = {2025},
+      eprint = {2511.13646},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2511.13646}
+    }
+- id: "darwin-godel-machine-2025"
+  title: "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents"
+  authors: ["Jenny Zhang", "Shengran Hu", "Cong Lu", "Robert Lange", "Jeff Clune"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2505.22954"
+  code: "https://github.com/jennyzzt/dgm"
+- id: "lu-2024-ai-scientist"
+  title: "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery"
+  authors: ["Chris Lu", "Cong Lu", "Robert Tjarko Lange", "Jakob Foerster", "Jeff Clune", "David Ha"]
+  year: 2024
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2408.06292"
+  code: "https://github.com/SakanaAI/AI-Scientist"
+- id: "cfr-2007"
+  title: "Regret Minimization in Games with Incomplete Information"
+  aka: "CFR"
+  authors: ["Martin Zinkevich", "Michael Johanson", "Michael Bowling", "Carmelo Piccione"]
+  year: 2007
+  venue: "NeurIPS 2007"
+  url: "https://proceedings.neurips.cc/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html"
+- id: "pluribus-2019"
+  title: "Superhuman AI for multiplayer poker"
+  aka: "Pluribus"
+  authors: ["Noam Brown", "Tuomas Sandholm"]
+  year: 2019
+  venue: "Science"
+  url: "https://doi.org/10.1126/science.aay2400"

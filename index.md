@@ -1,4 +1,4 @@
 ---
-layout: home
-title: Zedong's Wiki
+layout: list
+title: Wiki
 ---

@@ -1,6 +1,6 @@
-# The research areas on the home page, in order: one level. AGENTS.md says which work goes where. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- { slug: training, en: "Models and training", zh: "模型与训练" }
-- { slug: systems, en: "Systems and hardware", zh: "系统与硬件" }
-- { slug: agents, en: "Agents", zh: "Agent" }
-- { slug: multimodal, en: "Multimodal and robotics", zh: "多模态与机器人" }
-- { slug: evaluation, en: "Understanding and evaluation", zh: "理解与评测" }
+# The areas, in the order of the tabs. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
+- { slug: training, en: Training, zh: 训练 }
+- { slug: systems, en: Systems, zh: 系统 }
+- { slug: agents, en: Agents, zh: Agent }
+- { slug: robotics, en: Robotics, zh: 机器人 }
+- { slug: evaluation, en: Evaluation, zh: 评测 }

@@ -1,0 +1,5 @@
+{% if page.lang contains 'zh' %}{% assign en_url = page.url | remove_first: '/zh' %}{% assign zh_url = page.url %}{% else %}{% assign en_url = page.url %}{% assign zh_url = '/zh' | append: page.url %}{% endif %}
+<nav class="lang-switch" aria-label="Language">
+  <a href="{{ en_url | relative_url }}" hreflang="en" lang="en"{% unless page.lang contains 'zh' %} aria-current="page"{% endunless %}>EN</a>
+  <a href="{{ zh_url | relative_url }}" hreflang="zh-CN" lang="zh-CN"{% if page.lang contains 'zh' %} aria-current="page"{% endif %}>中文</a>
+</nav>

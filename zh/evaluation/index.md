@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: evaluation
-title: "理解与评测"
+title: 评测
 ---

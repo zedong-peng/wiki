@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: systems
-title: "Systems and hardware"
+title: Systems
 ---

@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: training
-title: "Models and training"
+title: Training
 ---

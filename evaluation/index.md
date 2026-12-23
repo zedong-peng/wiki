@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: evaluation
-title: "Understanding and evaluation"
+title: Evaluation
 ---

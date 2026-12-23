@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: systems
-title: "系统与硬件"
+title: 系统
 ---

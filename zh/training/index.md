@@ -1,5 +1,5 @@
 ---
-layout: topic
+layout: list
 area: training
-title: "模型与训练"
+title: 训练
 ---
