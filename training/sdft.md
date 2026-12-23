@@ -1,5 +1,5 @@
 ---
-topic: post-training
+topic: training
 ref: sdft-2026
 title: Self-Distillation Enables Continual Learning (SDFT)
 description: Teaches a model from examples by letting the same model, shown the example, act as its own teacher. It learns new tasks better than ordinary fine-tuning and forgets less.

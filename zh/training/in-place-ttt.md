@@ -1,5 +1,5 @@
 ---
-topic: post-training
+topic: training
 ref: in-place-ttt-2026
 title: In-Place Test-Time Training
 description: 让现有的 Transformer 一边读一边更新 MLP 里的一个矩阵，长文档的内容除了放在上下文里，也有一部分存进权重。

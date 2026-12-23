@@ -1,0 +1,280 @@
+# Models and training: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
+- en: "Architectures"
+  zh: "模型结构"
+  note_en: "Ordinary attention looks back at every earlier token, so its cost grows with the text. Linear attention and Mamba compress the past into a state of fixed size. mHC changes the connections between layers."
+  note_zh: "普通注意力每一步都要回看前面所有 token，文本越长越贵。线性注意力和 Mamba 把过去压缩进一个固定大小的状态。mHC 改的是层与层之间的连接。"
+  items:
+    - id: "transformers-are-rnns-2020"
+      title: "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention"
+      authors: ["Angelos Katharopoulos", "Apoorv Vyas", "Nikolaos Pappas", "Francois Fleuret"]
+      year: 2020
+      venue: "ICML"
+      url: "https://arxiv.org/abs/2006.16236"
+      code: "https://github.com/idiap/fast-transformers"
+    - id: "mamba-2023"
+      title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces"
+      authors: ["Albert Gu", "Tri Dao"]
+      year: 2023
+      venue: "COLM"
+      url: "https://arxiv.org/abs/2312.00752"
+      code: "https://github.com/state-spaces/mamba"
+    - id: "gated-deltanet-2025"
+      title: "Gated Delta Networks: Improving Mamba2 with Delta Rule"
+      aka: "Gated DeltaNet"
+      authors: ["Songlin Yang", "Jan Kautz", "Ali Hatamizadeh"]
+      year: 2024
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2412.06464"
+      code: "https://github.com/NVlabs/GatedDeltaNet"
+    - id: "mhc-2025"
+      title: "mHC: Manifold-Constrained Hyper-Connections"
+      authors: ["Zhenda Xie", "Yixuan Wei", "Huanqi Cao", "Chenggang Zhao", "Chengqi Deng", "Jiashi Li", "Damai Dai", "Huazuo Gao", "Jiang Chang", "Kuai Yu", "Liang Zhao", "Shangyan Zhou", "Zhean Xu", "Zhengyan Zhang", "Wangding Zeng", "Shengding Hu", "Yuqing Wang", "Jingyang Yuan", "Lean Wang", "Wenfeng Liang"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2512.24880"
+- en: "Diffusion models"
+  zh: "扩散模型"
+  note_en: "Diffusion language models start from masks and fill them in over several passes, not from left to right. Fewer passes are faster, but positions filled in the same pass cannot see each other's answers."
+  note_zh: "扩散语言模型不从左往右写，从一串掩码开始分几遍填完。遍数越少越快，但同一遍里填的位置看不到彼此的结果。"
+  items:
+    - id: "flow-matching-2023"
+      title: "Flow Matching for Generative Modeling"
+      authors: ["Yaron Lipman", "Ricky T. Q. Chen", "Heli Ben-Hamu", "Maximilian Nickel", "Matt Le"]
+      year: 2022
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2210.02747"
+    - id: "mdlm-2024"
+      title: "Simple and Effective Masked Diffusion Language Models"
+      aka: "MDLM"
+      authors: ["Subham Sekhar Sahoo", "Marianne Arriola", "Yair Schiff", "Aaron Gokaslan", "Edgar Marroquin", "Justin T. Chiu", "Alexander M. Rush", "Volodymyr Kuleshov"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.07524"
+      code: "https://github.com/kuleshov-group/mdlm"
+    - id: "block-diffusion-2025"
+      title: "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models"
+      aka: "BD3-LM"
+      authors: ["Marianne Arriola", "Aaron Gokaslan", "Justin T. Chiu", "Zhihan Yang", "Zhixuan Qi", "Jiaqi Han", "Subham Sekhar Sahoo", "Volodymyr Kuleshov"]
+      year: 2025
+      venue: "ICLR 2025"
+      url: "https://arxiv.org/abs/2503.09573"
+      code: "https://github.com/kuleshov-group/bd3lms"
+    - id: "llada-2025"
+      title: "Large Language Diffusion Models"
+      aka: "LLaDA"
+      authors: ["Shen Nie", "Fengqi Zhu", "Zebin You", "Xiaolu Zhang", "Jingyang Ou", "Jun Hu", "Jun Zhou", "Yankai Lin", "Ji-Rong Wen", "Chongxuan Li"]
+      year: 2025
+      venue: "NeurIPS 2025"
+      url: "https://arxiv.org/abs/2502.09992"
+      code: "https://github.com/ML-GSAI/LLaDA"
+    - id: "fast-dllm-2025"
+      title: "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding"
+      authors: ["Chengyue Wu", "Hao Zhang", "Shuchen Xue", "Zhijian Liu", "Shizhe Diao", "Ligeng Zhu", "Ping Luo", "Song Han", "Enze Xie"]
+      year: 2025
+      venue: "ICLR 2026"
+      url: "https://arxiv.org/abs/2505.22618"
+      code: "https://github.com/NVlabs/Fast-dLLM"
+- en: "Pretraining"
+  zh: "预训练"
+  note_en: "How large the model and the data should be, what to train on and with which optimiser, and two reports on how a whole model was built."
+  note_zh: "模型和数据该多大，用什么数据、什么优化器，以及两份讲完整模型怎么做出来的报告。"
+  items:
+    - id: "scaling-laws-2020"
+      title: "Scaling Laws for Neural Language Models"
+      authors: ["Jared Kaplan", "Sam McCandlish", "Tom Henighan", "Tom B. Brown", "Benjamin Chess", "Rewon Child", "Scott Gray", "Alec Radford", "Jeffrey Wu", "Dario Amodei"]
+      year: 2020
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2001.08361"
+    - id: "chinchilla-2022"
+      title: "Training Compute-Optimal Large Language Models"
+      aka: "Chinchilla"
+      authors: ["Jordan Hoffmann", "others"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.15556"
+    - id: "fineweb-2024"
+      title: "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
+      authors: ["Guilherme Penedo", "Hynek Kydlíček", "Loubna Ben allal", "Anton Lozhkov", "Margaret Mitchell", "Colin Raffel", "Leandro Von Werra", "Thomas Wolf"]
+      year: 2024
+      venue: "NeurIPS 2024"
+      url: "https://arxiv.org/abs/2406.17557"
+    - id: "muon-scalable-2025"
+      title: "Muon is Scalable for LLM Training"
+      authors: ["Jingyuan Liu", "others"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2502.16982"
+      code: "https://github.com/MoonshotAI/Moonlight"
+    - id: "deepseek-v3-2024"
+      title: "DeepSeek-V3 Technical Report"
+      authors: ["DeepSeek-AI"]
+      year: 2024
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2412.19437"
+      code: "https://github.com/deepseek-ai/DeepSeek-V3"
+    - id: "olmo-3-2025"
+      title: "Olmo 3"
+      authors: ["Olmo Team"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2512.13961"
+      code: "https://github.com/allenai/olmo-core"
+- en: "Post-training and reinforcement learning"
+  zh: "后训练与强化学习"
+  note_en: "How a pretrained model becomes an assistant and learns to reason, and whether reinforcement learning adds anything the base model did not have."
+  note_zh: "预训练好的模型怎么变成助手、学会推理，以及强化学习有没有带来基座模型本来没有的能力。"
+  items:
+    - id: "instructgpt-2022"
+      title: "Training language models to follow instructions with human feedback"
+      aka: "InstructGPT"
+      authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
+      year: 2022
+      venue: "NeurIPS 2022"
+      url: "https://arxiv.org/abs/2203.02155"
+    - id: "deepseek-r1-2025"
+      title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+      authors: ["DeepSeek-AI"]
+      year: 2025
+      venue: "Nature"
+      url: "https://arxiv.org/abs/2501.12948"
+      code: "https://github.com/deepseek-ai/DeepSeek-R1"
+    - id: "yue-rlvr-2025"
+      title: "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?"
+      authors: ["Yang Yue", "Zhiqi Chen", "Rui Lu", "Andrew Zhao", "Zhaokai Wang", "Shiji Song", "Gao Huang"]
+      year: 2025
+      venue: "NeurIPS"
+      url: "https://arxiv.org/abs/2504.13837"
+      code: "https://github.com/LeapLabTHU/limit-of-RLVR"
+    - id: "lora-without-regret-2025"
+      title: "LoRA Without Regret"
+      authors: ["John Schulman", "Thinking Machines Lab"]
+      year: 2025
+      venue: "Thinking Machines (blog)"
+      url: "https://thinkingmachines.ai/blog/lora/"
+    - id: "on-policy-distillation-2025"
+      title: "On-Policy Distillation"
+      authors: ["Kevin Lu", "Thinking Machines Lab"]
+      year: 2025
+      venue: "Thinking Machines (blog)"
+      url: "https://thinkingmachines.ai/blog/on-policy-distillation/"
+      code: "https://github.com/thinking-machines-lab/tinker-cookbook"
+    - id: "anthropic-training-interventions-2026"
+      title: "Anthropic's alignment training interventions"
+      authors: ["Anthropic"]
+      year: 2026
+      venue: "Anthropic (blog)"
+      url: "https://alignment.anthropic.com/training/interventions/"
+      archive: "https://web.archive.org/web/20261222141436/https://alignment.anthropic.com/training/interventions/"
+- en: "Learning after release"
+  zh: "发布以后继续学"
+  note_en: "Some methods write new learning into weights that last. In-Place TTT resets them after each input. The last three are about forgetting and what makes this hard."
+  note_zh: "有的方法把新学到的东西写进长期保留的权重，In-Place TTT 则读完就重置。后三篇讲遗忘，以及这件事难在哪里。"
+  items:
+    - id: "sdft-2026"
+      page: "sdft"
+      title: "Self-Distillation Enables Continual Learning"
+      authors: ["Idan Shenfeld", "Mehul Damani", "Jonas Hübotter", "Pulkit Agrawal"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.19897"
+      code: "https://github.com/idanshen/Self-Distillation"
+      kind: "paper"
+      org_en: "MIT, Improbable AI Lab, ETH Zurich"
+      org_zh: "MIT、Improbable AI Lab、苏黎世联邦理工"
+      date: "2026-01-27"
+      project: "http://idanshenfeld.com/SDFT"
+      bib: |
+        @misc{sdft-2026,
+          title = {Self-Distillation Enables Continual Learning},
+          author = {Idan Shenfeld and Mehul Damani and Jonas Hübotter and Pulkit Agrawal},
+          year = {2026},
+          eprint = {2601.19897},
+          archivePrefix = {arXiv},
+          url = {https://arxiv.org/abs/2601.19897}
+        }
+    - id: "sdpo-2026"
+      title: "Reinforcement Learning via Self-Distillation"
+      authors: ["Jonas Hübotter", "Frederike Lübeck", "Lejs Behric", "Anton Baumann", "Marco Bagatella", "Daniel Marta", "Ido Hakimi", "Idan Shenfeld", "Thomas Kleine Buening", "Carlos Guestrin", "Andreas Krause"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2601.20802"
+      code: "https://github.com/lasgroup/SDPO"
+    - id: "seal-2025"
+      title: "Self-Adapting Language Models"
+      authors: ["Adam Zweiger", "Jyothish Pari", "Han Guo", "Ekin Akyürek", "Yoon Kim", "Pulkit Agrawal"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2506.10943"
+    - id: "ttrl-2025"
+      title: "TTRL: Test-Time Reinforcement Learning"
+      authors: ["Yuxin Zuo", "Kaiyan Zhang", "Li Sheng", "Shang Qu", "Ganqu Cui", "Xuekai Zhu", "Haozhan Li", "Yuchen Zhang", "Xinwei Long", "Ermo Hua", "Biqing Qi", "Youbang Sun", "Zhiyuan Ma", "Lifan Yuan", "Ning Ding", "Bowen Zhou"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2504.16084"
+    - id: "in-place-ttt-2026"
+      page: "in-place-ttt"
+      title: "In-Place Test-Time Training"
+      authors: ["Guhao Feng", "Shengjie Luo", "Kai Hua", "Ge Zhang", "Di He", "Wenhao Huang", "Tianle Cai"]
+      year: 2026
+      venue: "ICLR 2026 (oral)"
+      url: "https://arxiv.org/abs/2604.06169"
+      code: "https://github.com/ByteDance-Seed/In-Place-TTT"
+      kind: "paper"
+      org_en: "ByteDance Seed, Peking University"
+      org_zh: "字节跳动 Seed、北京大学"
+      date: "2026-04-07"
+      bib: |
+        @misc{in-place-ttt-2026,
+          title = {In-Place Test-Time Training},
+          author = {Guhao Feng and Shengjie Luo and Kai Hua and Ge Zhang and Di He and Wenhao Huang and Tianle Cai},
+          year = {2026},
+          eprint = {2604.06169},
+          archivePrefix = {arXiv},
+          url = {https://arxiv.org/abs/2604.06169}
+        }
+    - id: "rls-razor-2025"
+      title: "RL's Razor: Why Online Reinforcement Learning Forgets Less"
+      authors: ["Idan Shenfeld", "Jyothish Pari", "Pulkit Agrawal"]
+      year: 2025
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2509.04259"
+    - id: "when-cl-requires-learning-2026"
+      page: "when-cl-requires-learning"
+      title: "When Does Continual Learning Require Learning"
+      authors: ["Anne Harrington", "Nayan Saxena", "Michael Murphy", "Anastasia Borovykh", "Zeyu Yun", "Sridhar Kamath", "Ara Eindra Kyi", "Trevor Darrell", "Jitendra Malik", "Yutong Bai"]
+      year: 2026
+      venue: "arXiv"
+      url: "https://arxiv.org/abs/2607.07847"
+      code: "https://github.com/anneharrington/studying-cl"
+      kind: "paper"
+      org_en: "UC Berkeley, Capital Fund Management"
+      org_zh: "加州大学伯克利分校、Capital Fund Management"
+      date: "2026-07-08"
+      project: "https://anneharrington.github.io/studying-cl/"
+      bib: |
+        @misc{when-cl-requires-learning-2026,
+          title = {When Does Continual Learning Require Learning},
+          author = {Anne Harrington and Nayan Saxena and Michael Murphy and Anastasia Borovykh and Zeyu Yun and Sridhar Kamath and Ara Eindra Kyi and Trevor Darrell and Jitendra Malik and Yutong Bai},
+          year = {2026},
+          eprint = {2607.07847},
+          archivePrefix = {arXiv},
+          url = {https://arxiv.org/abs/2607.07847}
+        }
+    - id: "lampinen-real-problems-2026"
+      page: "real-problems-of-continual-learning"
+      title: "What are the real problems of continual learning?"
+      authors: ["Andrew Lampinen"]
+      year: 2026
+      venue: "Infinite Faculty (blog)"
+      url: "https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual"
+      archive: "https://web.archive.org/web/20261208200102/https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual"
+      kind: "blog"
+      date: "2026-05-29"
+      bib: |
+        @online{lampinen-real-problems-2026,
+          title = {What are the real problems of continual learning?},
+          author = {Lampinen, Andrew},
+          year = {2026},
+          month = may,
+          url = {https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual}
+        }

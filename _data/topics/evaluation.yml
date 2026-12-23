@@ -1,6 +1,8 @@
 # Evaluation: its sections and works, read by the area page in both languages. AGENTS.md describes the fields.
-- en: "Software engineering"
-  zh: "软件工程"
+- en: "Agents"
+  zh: "Agent"
+  note_en: "Fixing code, using a terminal or a computer, browsing, customer service, office work and replicating papers."
+  note_zh: "改代码、用终端、操作电脑、上网查资料、客服、办公，以及复现论文。"
   items:
     - id: "swebench-2024"
       title: "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
@@ -9,20 +11,6 @@
       venue: "ICLR 2024"
       url: "https://arxiv.org/abs/2310.06770"
       code: "https://github.com/SWE-bench/SWE-bench"
-    - id: "swe-bench-pro-2025"
-      title: "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?"
-      authors: ["Xiang Deng", "Jeff Da", "Edwin Pan", "Yannis Yiming He", "Charles Ide", "Kanak Garg", "Niklas Lauffer", "Andrew Park", "Nitin Pasari", "Chetan Rane", "Karmini Sampath", "Maya Krishnan", "others"]
-      year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2509.16941"
-      code: "https://github.com/scaleapi/SWE-bench_Pro-os"
-    - id: "swe-bench-live"
-      title: "SWE-bench Goes Live!"
-      authors: ["Linghao Zhang", "Shilin He", "Chaoyun Zhang", "Yu Kang", "Bowen Li", "Chengxing Xie", "Junhao Wang", "Maoquan Wang", "Yufan Huang", "Shengyu Fu", "Elsie Nallipogu", "Qingwei Lin", "Yingnong Dang", "Saravan Rajmohan", "Dongmei Zhang"]
-      year: 2025
-      venue: "NeurIPS 2025"
-      url: "https://arxiv.org/abs/2505.23419"
-      code: "https://github.com/microsoft/SWE-bench-Live"
     - id: "terminal-bench-2026"
       title: "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces"
       authors: ["Mike A. Merrill", "Alexander G. Shaw", "Nicholas Carlini", "Boxuan Li", "Harsh Raj", "Ivan Bercovich", "Lin Shi", "Jeong Yeon Shin", "Thomas Walshe", "E. Kelly Buchanan", "Junhong Shen", "Guanghao Ye", "others"]
@@ -30,31 +18,6 @@
       venue: "arXiv"
       url: "https://arxiv.org/abs/2601.11868"
       code: "https://github.com/harbor-framework/terminal-bench-1"
-    - id: "scicode-2024"
-      title: "SciCode: A Research Coding Benchmark Curated by Scientists"
-      authors: ["Minyang Tian", "Luyu Gao", "Shizhuo Dylan Zhang", "Xinan Chen", "Cunwei Fan", "Xuefei Guo", "Roland Haas", "Pan Ji", "Kittithat Krongchon", "Yao Li", "Shengyan Liu", "Di Luo", "others"]
-      year: 2024
-      venue: "NeurIPS 2024"
-      url: "https://arxiv.org/abs/2407.13168"
-      code: "https://github.com/scicode-bench/SciCode"
-    - id: "multikernelbench-2025"
-      title: "MultiKernelBench: A Multi-Platform Benchmark for Kernel Generation"
-      authors: ["Zhongzhen Wen", "Yinghui Zhang", "Zhong Li", "Zhongxin Liu", "Linna Xie", "Tian Zhang"]
-      year: 2025
-      venue: "ASE"
-      url: "https://arxiv.org/abs/2507.17773"
-      code: "https://github.com/wzzll123/MultiKernelBench"
-    - id: "programbench-2026"
-      title: "ProgramBench: Can Language Models Rebuild Programs From Scratch?"
-      authors: ["John Yang", "Kilian Lieret", "Jeffrey Ma", "Parth Thakkar", "Dmitrii Pedchenko", "Sten Sootla", "Emily McMilin", "Pengcheng Yin", "Rui Hou", "Gabriel Synnaeve", "Diyi Yang", "Ofir Press"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2605.03546"
-- en: "Agents at work"
-  zh: "agent 干活"
-  note_en: "Computers, browsers, customer service and office work, scored on whether the job got done."
-  note_zh: "操作电脑、上网查资料、客服和办公，看事情有没有办成。"
-  items:
     - id: "osworld-2024"
       title: "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments"
       authors: ["Tianbao Xie", "Danyang Zhang", "Jixuan Chen", "Xiaochuan Li", "Siheng Zhao", "Ruisheng Cao", "Toh Jing Hua", "Zhoujun Cheng", "Dongchan Shin", "Fangyu Lei", "Yitao Liu", "Yiheng Xu", "others"]
@@ -81,35 +44,15 @@
       year: 2025
       venue: "ICLR"
       url: "https://arxiv.org/abs/2510.04374"
-    - id: "vending-bench-2025"
-      title: "Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents"
-      authors: ["Axel Backlund", "Lukas Petersson"]
+    - id: "starace-2025-paperbench"
+      title: "PaperBench: Evaluating AI's Ability to Replicate AI Research"
+      authors: ["Giulio Starace", "Oliver Jaffe", "Dane Sherburn", "James Aung", "Jun Shern Chan", "Leon Maksin", "Rachel Dias", "Evan Mays", "Benjamin Kinsella", "Wyatt Thompson", "Johannes Heidecke", "Amelia Glaese", "Tejal Patwardhan"]
       year: 2025
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2502.15840"
-    - id: "itbench-2025"
-      title: "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks"
-      authors: ["Saurabh Jha", "Rohan Arora", "Yuji Watanabe", "Takumi Yanagawa", "Yinfang Chen", "Jackson Clark", "Bhavya Bhavya", "Mudit Verma", "Harshit Kumar", "Hirokuni Kitahara", "Noah Zheutlin", "Saki Takano", "others"]
-      year: 2025
-      venue: "ICML"
-      url: "https://arxiv.org/abs/2502.05352"
-      code: "https://github.com/itbench-hub/ITBench"
-    - id: "osworld-2-2026"
-      title: "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks"
-      authors: ["Mengqi Yuan", "others"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2606.29537"
-      code: "https://github.com/xlang-ai/OSWorld-V2"
-    - id: "agents-last-exam-2026"
-      title: "Agents' Last Exam"
-      authors: ["Yiyou Sun", "others"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2606.05405"
-      code: "https://github.com/rdi-berkeley/agents-last-exam"
-- en: "General ability"
-  zh: "通用能力"
+      venue: "ICML 2025"
+      url: "https://arxiv.org/abs/2504.01848"
+      code: "https://github.com/openai/frontier-evals"
+- en: "General ability and memory"
+  zh: "通用能力与记忆"
   items:
     - id: "hle-2025"
       title: "Humanity's Last Exam"
@@ -119,37 +62,16 @@
       venue: "Nature"
       url: "https://arxiv.org/abs/2501.14249"
       code: "https://github.com/centerforaisafety/hle"
-    - id: "ifbench-2025"
-      title: "Generalizing Verifiable Instruction Following"
-      aka: "IFBench"
-      authors: ["Valentina Pyatkin", "Saumya Malik", "Victoria Graf", "Hamish Ivison", "Shengyi Huang", "Pradeep Dasigi", "Nathan Lambert", "Hannaneh Hajishirzi"]
-      year: 2025
-      venue: "NeurIPS"
-      url: "https://arxiv.org/abs/2507.02833"
-      code: "https://github.com/allenai/IFBench"
-    - id: "ruler-2024"
-      title: "RULER: What's the Real Context Size of Your Long-Context Language Models?"
-      authors: ["Cheng-Ping Hsieh", "Simeng Sun", "Samuel Kriman", "Shantanu Acharya", "Dima Rekesh", "Fei Jia", "Yang Zhang", "Boris Ginsburg"]
+    - id: "longmemeval-2025"
+      title: "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
+      authors: ["Di Wu", "Hongwei Wang", "Wenhao Yu", "Yuwei Zhang", "Kai-Wei Chang", "Dong Yu"]
       year: 2024
-      venue: "COLM"
-      url: "https://arxiv.org/abs/2404.06654"
-      code: "https://github.com/NVIDIA/RULER"
+      venue: "ICLR"
+      url: "https://arxiv.org/abs/2410.10813"
+      code: "https://github.com/xiaowu0162/LongMemEval"
     - id: "artificial-analysis-evals-2026"
       title: "Artificial Analysis Intelligence Index"
       authors: ["Artificial Analysis"]
       year: 2026
       venue: ""
       url: "https://artificialanalysis.ai/evaluations"
-    - id: "cl-bench-context-2026"
-      title: "CL-bench: A Benchmark for Context Learning"
-      authors: ["Shihan Dou", "others"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2602.03587"
-      code: "https://github.com/Tencent-Hunyuan/CL-bench"
-    - id: "arc-agi-3-2026"
-      title: "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence"
-      authors: ["ARC Prize Foundation"]
-      year: 2026
-      venue: "arXiv"
-      url: "https://arxiv.org/abs/2603.24621"

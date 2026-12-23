@@ -2,7 +2,7 @@
 layout: topic
 area: evaluation
 title: "Evaluation"
-description: "The tests that models and agents are commonly measured by."
+description: "How well models and agents do."
 ---
 
-Scores change quickly, so none are copied here. Benchmarks for a single area, such as memory, retrieval or robots, are listed with that area.
+Every work whose main result is a test is here, whatever its field. Scores change quickly, so none are copied.
