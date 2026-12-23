@@ -1,5 +1,5 @@
 ---
-topic: training
+topic: post-train
 ref: lampinen-real-problems-2026
 title: What are the real problems of continual learning?
 description: Andrew Lampinen argues that forgetting is no longer the main obstacle. What models lack is learning that builds on itself.

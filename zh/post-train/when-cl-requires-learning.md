@@ -1,5 +1,5 @@
 ---
-topic: training
+topic: post-train
 ref: when-cl-requires-learning-2026
 title: When Does Continual Learning Require Learning
 description: 让八种更新模型的方法经历同样的一连串变化。哪种管用，取决于变的是什么。

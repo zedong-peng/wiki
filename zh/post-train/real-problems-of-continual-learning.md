@@ -1,5 +1,5 @@
 ---
-topic: training
+topic: post-train
 ref: lampinen-real-problems-2026
 title: What are the real problems of continual learning?
 description: Andrew Lampinen 认为，遗忘已经不是主要障碍，模型缺的是越学越会学。

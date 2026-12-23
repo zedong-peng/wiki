@@ -1,5 +1,7 @@
 # The areas on the home page, in order. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- { slug: training, en: Models, zh: 模型 }
-- { slug: systems, en: Systems, zh: 系统 }
+- { slug: pretrain, en: Pretrain, zh: 预训练 }
+- { slug: post-train, en: Post-Train, zh: 后训练 }
+- { slug: alignment, en: Alignment, zh: 对齐 }
 - { slug: agents, en: Agents, zh: Agent }
 - { slug: robotics, en: Robotics, zh: 机器人 }
+- { slug: infrastructure, en: Infrastructure, zh: 基础设施 }

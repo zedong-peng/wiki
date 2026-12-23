@@ -32,6 +32,22 @@
   venue: "ICLR 2025"
   url: "https://arxiv.org/abs/2410.10813"
   code: "https://github.com/xiaowu0162/LongMemEval"
+- id: "hle-2025"
+  group: benchmark
+  title: "Humanity's Last Exam"
+  aka: "HLE"
+  authors: ["Long Phan", "Alice Gatti", "Ziwen Han", "Nathaniel Li", "Josephina Hu", "Hugh Zhang", "Chen Bo Calvin Zhang", "Mohamed Shaaban", "John Ling", "Sean Shi", "Michael Choi", "Anish Agrawal", "others"]
+  year: 2025
+  venue: "Nature"
+  url: "https://arxiv.org/abs/2501.14249"
+  code: "https://github.com/centerforaisafety/hle"
+- id: "artificial-analysis-evals-2026"
+  group: benchmark
+  title: "Artificial Analysis Intelligence Index"
+  authors: ["Artificial Analysis"]
+  year: 2026
+  venue: ""
+  url: "https://artificialanalysis.ai/evaluations"
 - id: "react-2022"
   group: method
   title: "ReAct: Synergizing Reasoning and Acting in Language Models"

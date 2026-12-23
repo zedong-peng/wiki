@@ -1,0 +1,129 @@
+# The works of Post-Train, read by the page in both languages.
+- id: "deepseek-r1-2025"
+  title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+  authors: ["DeepSeek-AI"]
+  year: 2025
+  venue: "Nature"
+  url: "https://arxiv.org/abs/2501.12948"
+  code: "https://github.com/deepseek-ai/DeepSeek-R1"
+- id: "yue-rlvr-2025"
+  title: "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?"
+  authors: ["Yang Yue", "Zhiqi Chen", "Rui Lu", "Andrew Zhao", "Zhaokai Wang", "Shiji Song", "Gao Huang"]
+  year: 2025
+  venue: "NeurIPS"
+  url: "https://arxiv.org/abs/2504.13837"
+  code: "https://github.com/LeapLabTHU/limit-of-RLVR"
+- id: "lora-without-regret-2025"
+  title: "LoRA Without Regret"
+  authors: ["John Schulman", "Thinking Machines Lab"]
+  year: 2025
+  venue: "Thinking Machines (blog)"
+  url: "https://thinkingmachines.ai/blog/lora/"
+- id: "on-policy-distillation-2025"
+  title: "On-Policy Distillation"
+  authors: ["Kevin Lu", "Thinking Machines Lab"]
+  year: 2025
+  venue: "Thinking Machines (blog)"
+  url: "https://thinkingmachines.ai/blog/on-policy-distillation/"
+  code: "https://github.com/thinking-machines-lab/tinker-cookbook"
+- id: "sdft-2026"
+  page: post-train/sdft
+  title: "Self-Distillation Enables Continual Learning"
+  authors: ["Idan Shenfeld", "Mehul Damani", "Jonas Hübotter", "Pulkit Agrawal"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2601.19897"
+  code: "https://github.com/idanshen/Self-Distillation"
+  kind: "paper"
+  org_en: "MIT, Improbable AI Lab, ETH Zurich"
+  org_zh: "MIT、Improbable AI Lab、苏黎世联邦理工"
+  date: "2026-01-27"
+  project: "http://idanshenfeld.com/SDFT"
+  bib: |
+    @misc{sdft-2026,
+      title = {Self-Distillation Enables Continual Learning},
+      author = {Idan Shenfeld and Mehul Damani and Jonas Hübotter and Pulkit Agrawal},
+      year = {2026},
+      eprint = {2601.19897},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2601.19897}
+    }
+- id: "seal-2025"
+  title: "Self-Adapting Language Models"
+  authors: ["Adam Zweiger", "Jyothish Pari", "Han Guo", "Ekin Akyürek", "Yoon Kim", "Pulkit Agrawal"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2506.10943"
+- id: "ttrl-2025"
+  title: "TTRL: Test-Time Reinforcement Learning"
+  authors: ["Yuxin Zuo", "Kaiyan Zhang", "Li Sheng", "Shang Qu", "Ganqu Cui", "Xuekai Zhu", "Haozhan Li", "Yuchen Zhang", "Xinwei Long", "Ermo Hua", "Biqing Qi", "Youbang Sun", "Zhiyuan Ma", "Lifan Yuan", "Ning Ding", "Bowen Zhou"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2504.16084"
+- id: "in-place-ttt-2026"
+  page: post-train/in-place-ttt
+  title: "In-Place Test-Time Training"
+  authors: ["Guhao Feng", "Shengjie Luo", "Kai Hua", "Ge Zhang", "Di He", "Wenhao Huang", "Tianle Cai"]
+  year: 2026
+  venue: "ICLR 2026 (oral)"
+  url: "https://arxiv.org/abs/2604.06169"
+  code: "https://github.com/ByteDance-Seed/In-Place-TTT"
+  kind: "paper"
+  org_en: "ByteDance Seed, Peking University"
+  org_zh: "字节跳动 Seed、北京大学"
+  date: "2026-04-07"
+  bib: |
+    @misc{in-place-ttt-2026,
+      title = {In-Place Test-Time Training},
+      author = {Guhao Feng and Shengjie Luo and Kai Hua and Ge Zhang and Di He and Wenhao Huang and Tianle Cai},
+      year = {2026},
+      eprint = {2604.06169},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2604.06169}
+    }
+- id: "rls-razor-2025"
+  title: "RL's Razor: Why Online Reinforcement Learning Forgets Less"
+  authors: ["Idan Shenfeld", "Jyothish Pari", "Pulkit Agrawal"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2509.04259"
+- id: "when-cl-requires-learning-2026"
+  page: post-train/when-cl-requires-learning
+  title: "When Does Continual Learning Require Learning"
+  authors: ["Anne Harrington", "Nayan Saxena", "Michael Murphy", "Anastasia Borovykh", "Zeyu Yun", "Sridhar Kamath", "Ara Eindra Kyi", "Trevor Darrell", "Jitendra Malik", "Yutong Bai"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2607.07847"
+  code: "https://github.com/anneharrington/studying-cl"
+  kind: "paper"
+  org_en: "UC Berkeley, Capital Fund Management"
+  org_zh: "加州大学伯克利分校、Capital Fund Management"
+  date: "2026-07-08"
+  project: "https://anneharrington.github.io/studying-cl/"
+  bib: |
+    @misc{when-cl-requires-learning-2026,
+      title = {When Does Continual Learning Require Learning},
+      author = {Anne Harrington and Nayan Saxena and Michael Murphy and Anastasia Borovykh and Zeyu Yun and Sridhar Kamath and Ara Eindra Kyi and Trevor Darrell and Jitendra Malik and Yutong Bai},
+      year = {2026},
+      eprint = {2607.07847},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2607.07847}
+    }
+- id: "lampinen-real-problems-2026"
+  page: post-train/real-problems-of-continual-learning
+  title: "What are the real problems of continual learning?"
+  authors: ["Andrew Lampinen"]
+  year: 2026
+  venue: "Infinite Faculty (blog)"
+  url: "https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual"
+  archive: "https://web.archive.org/web/20261208200102/https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual"
+  kind: "blog"
+  date: "2026-05-29"
+  bib: |
+    @online{lampinen-real-problems-2026,
+      title = {What are the real problems of continual learning?},
+      author = {Lampinen, Andrew},
+      year = {2026},
+      month = may,
+      url = {https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual}
+    }

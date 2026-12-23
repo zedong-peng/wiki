@@ -1,5 +1,5 @@
 ---
-topic: training
+topic: post-train
 ref: in-place-ttt-2026
 title: In-Place Test-Time Training
 description: Lets an existing Transformer update one matrix in its MLP blocks while it reads, so part of a long document is held in weights as well as in the context.

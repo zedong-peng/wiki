@@ -1,0 +1,36 @@
+# The works of Alignment, read by the page in both languages.
+- id: "instructgpt-2022"
+  title: "Training language models to follow instructions with human feedback"
+  aka: "InstructGPT"
+  authors: ["Long Ouyang", "Jeff Wu", "Xu Jiang", "Diogo Almeida", "Carroll L. Wainwright", "Pamela Mishkin", "Chong Zhang", "Sandhini Agarwal", "Katarina Slama", "Alex Ray", "John Schulman", "Jacob Hilton", "Fraser Kelton", "Luke Miller", "Maddie Simens", "Amanda Askell", "Peter Welinder", "Paul Christiano", "Jan Leike", "Ryan Lowe"]
+  year: 2022
+  venue: "NeurIPS 2022"
+  url: "https://arxiv.org/abs/2203.02155"
+- id: "constitutional-ai-2022"
+  title: "Constitutional AI: Harmlessness from AI Feedback"
+  authors: ["Yuntao Bai", "others"]
+  year: 2022
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2212.08073"
+  code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
+- id: "anthropic-training-interventions-2026"
+  title: "Anthropic's alignment training interventions"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic (blog)"
+  url: "https://alignment.anthropic.com/training/interventions/"
+  archive: "https://web.archive.org/web/20261222141436/https://alignment.anthropic.com/training/interventions/"
+- id: "refusal-direction-2024"
+  title: "Refusal in Language Models Is Mediated by a Single Direction"
+  authors: ["Andy Arditi", "Oscar Obeso", "Aaquib Syed", "Daniel Paleka", "Nina Panickssery", "Wes Gurnee", "Neel Nanda"]
+  year: 2024
+  venue: "NeurIPS 2024"
+  url: "https://arxiv.org/abs/2406.11717"
+  code: "https://github.com/andyrdt/refusal_direction"
+- id: "persona-vectors-2025"
+  title: "Persona Vectors: Monitoring and Controlling Character Traits in Language Models"
+  authors: ["Runjin Chen", "Andy Arditi", "Henry Sleight", "Owain Evans", "Jack Lindsey"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2507.21509"
+  code: "https://github.com/safety-research/persona_vectors"

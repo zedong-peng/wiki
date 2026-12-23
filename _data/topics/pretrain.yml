@@ -1,0 +1,66 @@
+# The works of Pretrain, read by the page in both languages.
+- id: "mamba-2023"
+  title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces"
+  authors: ["Albert Gu", "Tri Dao"]
+  year: 2023
+  venue: "COLM"
+  url: "https://arxiv.org/abs/2312.00752"
+  code: "https://github.com/state-spaces/mamba"
+- id: "gated-deltanet-2025"
+  title: "Gated Delta Networks: Improving Mamba2 with Delta Rule"
+  aka: "Gated DeltaNet"
+  authors: ["Songlin Yang", "Jan Kautz", "Ali Hatamizadeh"]
+  year: 2024
+  venue: "ICLR 2025"
+  url: "https://arxiv.org/abs/2412.06464"
+  code: "https://github.com/NVlabs/GatedDeltaNet"
+- id: "mhc-2025"
+  title: "mHC: Manifold-Constrained Hyper-Connections"
+  authors: ["Zhenda Xie", "Yixuan Wei", "Huanqi Cao", "Chenggang Zhao", "Chengqi Deng", "Jiashi Li", "Damai Dai", "Huazuo Gao", "Jiang Chang", "Kuai Yu", "Liang Zhao", "Shangyan Zhou", "Zhean Xu", "Zhengyan Zhang", "Wangding Zeng", "Shengding Hu", "Yuqing Wang", "Jingyang Yuan", "Lean Wang", "Wenfeng Liang"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2512.24880"
+- id: "mdlm-2024"
+  title: "Simple and Effective Masked Diffusion Language Models"
+  aka: "MDLM"
+  authors: ["Subham Sekhar Sahoo", "Marianne Arriola", "Yair Schiff", "Aaron Gokaslan", "Edgar Marroquin", "Justin T. Chiu", "Alexander M. Rush", "Volodymyr Kuleshov"]
+  year: 2024
+  venue: "NeurIPS 2024"
+  url: "https://arxiv.org/abs/2406.07524"
+  code: "https://github.com/kuleshov-group/mdlm"
+- id: "block-diffusion-2025"
+  title: "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models"
+  aka: "BD3-LM"
+  authors: ["Marianne Arriola", "Aaron Gokaslan", "Justin T. Chiu", "Zhihan Yang", "Zhixuan Qi", "Jiaqi Han", "Subham Sekhar Sahoo", "Volodymyr Kuleshov"]
+  year: 2025
+  venue: "ICLR 2025"
+  url: "https://arxiv.org/abs/2503.09573"
+  code: "https://github.com/kuleshov-group/bd3lms"
+- id: "llada-2025"
+  title: "Large Language Diffusion Models"
+  aka: "LLaDA"
+  authors: ["Shen Nie", "Fengqi Zhu", "Zebin You", "Xiaolu Zhang", "Jingyang Ou", "Jun Hu", "Jun Zhou", "Yankai Lin", "Ji-Rong Wen", "Chongxuan Li"]
+  year: 2025
+  venue: "NeurIPS 2025"
+  url: "https://arxiv.org/abs/2502.09992"
+  code: "https://github.com/ML-GSAI/LLaDA"
+- id: "fast-dllm-2025"
+  title: "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding"
+  authors: ["Chengyue Wu", "Hao Zhang", "Shuchen Xue", "Zhijian Liu", "Shizhe Diao", "Ligeng Zhu", "Ping Luo", "Song Han", "Enze Xie"]
+  year: 2025
+  venue: "ICLR 2026"
+  url: "https://arxiv.org/abs/2505.22618"
+  code: "https://github.com/NVlabs/Fast-dLLM"
+- id: "scaling-laws-2020"
+  title: "Scaling Laws for Neural Language Models"
+  authors: ["Jared Kaplan", "Sam McCandlish", "Tom Henighan", "Tom B. Brown", "Benjamin Chess", "Rewon Child", "Scott Gray", "Alec Radford", "Jeffrey Wu", "Dario Amodei"]
+  year: 2020
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2001.08361"
+- id: "deepseek-v3-2024"
+  title: "DeepSeek-V3 Technical Report"
+  authors: ["DeepSeek-AI"]
+  year: 2024
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2412.19437"
+  code: "https://github.com/deepseek-ai/DeepSeek-V3"
