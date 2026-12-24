@@ -47,5 +47,6 @@
       links:
         - { en: Blog, zh: 博客, url: "https://zedongpeng.com/blog/" }
         - { en: Experiments, zh: 实验, url: "https://zedongpeng.com/experiments/" }
+        - { en: ZLab Guide, zh: ZLab 新人指南, url: "https://zedongpeng.com/zlab-onboard-page/" }
       en: The author of this wiki.
       zh: 这个 wiki 的作者。
