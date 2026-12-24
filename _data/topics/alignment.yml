@@ -14,12 +14,25 @@
   url: "https://arxiv.org/abs/2212.08073"
   code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
 - id: "anthropic-training-interventions-2026"
+  page: alignment/training-interventions
   title: "Anthropic's alignment training interventions"
   authors: ["Anthropic"]
   year: 2026
   venue: "Anthropic (blog)"
   url: "https://alignment.anthropic.com/training/interventions/"
   archive: "https://web.archive.org/web/20261222141436/https://alignment.anthropic.com/training/interventions/"
+  kind: "blog"
+  date: "2026-12-21"
+  bib: |
+    @misc{anthropic2026interventions,
+      author = {{Anthropic}},
+      title = {{Anthropic's alignment training interventions}},
+      year = {2026},
+      month = {December},
+      day = {21},
+      howpublished = {Anthropic Alignment Blog},
+      url = {https://alignment.anthropic.com/training/interventions/}
+    }
 - id: "refusal-direction-2024"
   title: "Refusal in Language Models Is Mediated by a Single Direction"
   authors: ["Andy Arditi", "Oscar Obeso", "Aaquib Syed", "Daniel Paleka", "Nina Panickssery", "Wes Gurnee", "Neel Nanda"]

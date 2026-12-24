@@ -12,7 +12,7 @@ title: 对齐
 
 [Constitutional AI][constitutional-ai-2022] 不再靠人去标哪些回答有害。人只写一份原则，模型照着批评、修改自己的回答，再由 AI 判断哪个更好。
 
-[Anthropic 2026 年 12 月公开的做法][anthropic-training-interventions-2026]，是每个训练阶段都做一点：
+[Anthropic 2026 年 12 月公开的做法][anthropic-training-interventions-2026]，是每个训练阶段都做一点（[笔记](training-interventions/)）：
 
 - **预训练**：过滤掉 AI 做坏事的例子。
 - **监督微调**：学习讲 Claude 宪法的文章，还有表现好的对话记录。

@@ -49,3 +49,113 @@
   venue: "Science Robotics"
   url: "https://arxiv.org/abs/2511.07820"
   code: "https://github.com/NVlabs/GR00T-WholeBodyControl"
+- id: "supermimic-2026"
+  title: "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
+  authors: ["Qiayuan Liao", "Yiyang Shao", "Junfeng Long", "Kevin Zakka", "Roberto Horowitz", "Pieter Abbeel", "Koushil Sreenath"]
+  year: 2026
+  venue: "CoRL 2026 (oral)"
+  url: "https://arxiv.org/abs/2610.28480"
+  code: "https://github.com/HybridRobotics/supermimic"
+- id: "mimicnow-2026"
+  title: "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
+  authors: ["Yen-Jen Wang", "Shuying Deng", "Haozhe Jiang", "S. Shankar Sastry", "Haozhi Qi", "Pieter Abbeel"]
+  year: 2026
+  venue: "preprint"
+  url: "https://mimicnow.github.io/"
+  code: "https://github.com/wangyenjen/MimicNow"
+- id: "nablapo-2026"
+  title: "∇PO: Ultra-Efficient Policy Optimization Through Environment Gradients"
+  aka: "NablaPO"
+  authors: ["Weyl Lu", "Gao Zhu", "Weijie Lai", "Zaishuo Xia", "Yubei Chen"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2611.39503"
+  code: "https://github.com/sailab-ai/NablaPO"
+- id: "canonmimic-2026"
+  title: "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids"
+  authors: ["Gaoxiang Zhao", "Geng Chen", "Lingjie Liu"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.17317"
+  code: "https://github.com/seerier/CanonMimic"
+- id: "lafan1-2020"
+  title: "Robust Motion In-betweening"
+  aka: "LAFAN1"
+  authors: ["Félix G. Harvey", "Mike Yurick", "Derek Nowrouzezahrai", "Christopher Pal"]
+  year: 2020
+  venue: "SIGGRAPH 2020"
+  url: "https://arxiv.org/abs/2102.04942"
+  code: "https://github.com/ubisoft/ubisoft-laforge-animation-dataset"
+- id: "amass-2019"
+  title: "AMASS: Archive of Motion Capture as Surface Shapes"
+  authors: ["Naureen Mahmood", "Nima Ghorbani", "Nikolaus F. Troje", "Gerard Pons-Moll", "Michael J. Black"]
+  year: 2019
+  venue: "ICCV 2019"
+  url: "https://arxiv.org/abs/1904.03278"
+  code: "https://github.com/nghorbani/amass"
+- id: "bones-seed-2026"
+  title: "BONES-SEED: Skeletal Everyday Embodiment Dataset"
+  authors: ["Bones Studio"]
+  year: 2026
+  venue: "Hugging Face (dataset)"
+  url: "https://huggingface.co/datasets/bones-studio/seed"
+- id: "smplx-2019"
+  title: "Expressive Body Capture: 3D Hands, Face, and Body from a Single Image"
+  aka: "SMPL-X"
+  authors: ["Georgios Pavlakos", "Vasileios Choutas", "Nima Ghorbani", "Timo Bolkart", "Ahmed A. A. Osman", "Dimitrios Tzionas", "Michael J. Black"]
+  year: 2019
+  venue: "CVPR 2019"
+  url: "https://arxiv.org/abs/1904.05866"
+  code: "https://github.com/vchoutas/smplx"
+- id: "gvhmr-2024"
+  title: "World-Grounded Human Motion Recovery via Gravity-View Coordinates"
+  aka: "GVHMR"
+  authors: ["Zehong Shen", "Huaijin Pi", "Yan Xia", "Zhi Cen", "Sida Peng", "Zechen Hu", "Hujun Bao", "Ruizhen Hu", "Xiaowei Zhou"]
+  year: 2024
+  venue: "SIGGRAPH Asia 2024"
+  url: "https://arxiv.org/abs/2409.06662"
+  code: "https://github.com/zju3dv/GVHMR"
+- id: "gmr-2025"
+  title: "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking"
+  aka: "GMR"
+  authors: ["Joao Pedro Araujo", "Yanjie Ze", "Pei Xu", "Jiajun Wu", "C. Karen Liu"]
+  year: 2025
+  venue: "ICRA 2026"
+  url: "https://arxiv.org/abs/2510.02252"
+  code: "https://github.com/YanjieZe/GMR"
+- id: "umr-2026"
+  title: "Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence"
+  aka: "UMR"
+  authors: ["Hanyang Cao", "Yuetong Fang", "Taesoo Kwon", "Runyi Yu", "Ji Ma", "Jing Tan", "Yangchen Zhou", "Baoze Du", "Yi Gu", "Yukang Gao", "Ruoli Dai", "Lei Han", "Renjing Xu"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.02134"
+  code: "https://github.com/hanyang9/UMR"
+- id: "mujoco-2012"
+  title: "MuJoCo: A physics engine for model-based control"
+  authors: ["Emanuel Todorov", "Tom Erez", "Yuval Tassa"]
+  year: 2012
+  venue: "IROS 2012"
+  url: "https://doi.org/10.1109/IROS.2012.6386109"
+  code: "https://github.com/google-deepmind/mujoco"
+- id: "mjlab-2026"
+  title: "mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning"
+  authors: ["Kevin Zakka", "Qiayuan Liao", "Brent Yi", "Louis Le Lay", "Koushil Sreenath", "Pieter Abbeel"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2601.22074"
+  code: "https://github.com/mujocolab/mjlab"
+- id: "isaac-lab-2025"
+  title: "Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning"
+  authors: ["NVIDIA", "others"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2511.04831"
+  code: "https://github.com/isaac-sim/IsaacLab"
+- id: "nablaengine-2026"
+  title: "NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics"
+  authors: ["Weyl Lu", "Shaoxiong Yao", "Gao Zhu", "Weijie Lai", "Yubei Chen"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.14423"
+  code: "https://github.com/sailab-ai/NablaEngine"

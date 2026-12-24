@@ -12,7 +12,7 @@ Alignment means getting a model to do what people intend, and to do no harm.
 
 [Constitutional AI][constitutional-ai-2022] no longer needs people to label harmful answers. They write only a list of principles; the model criticises and revises its own answers by them, and an AI judges which answer is better.
 
-[What Anthropic described in December 2026][anthropic-training-interventions-2026] does something at every stage of training:
+[What Anthropic described in December 2026][anthropic-training-interventions-2026] does something at every stage of training ([notes](training-interventions/)):
 
 - **Pretraining**: remove examples of AI behaving badly.
 - **Supervised fine-tuning**: learn from documents about Claude's constitution and from transcripts of good behaviour.
