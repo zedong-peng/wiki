@@ -211,3 +211,22 @@
   year: 2026
   venue: "Elad Gil (blog)"
   url: "https://blog.eladgil.com/p/ai-10x-in-2027"
+- id: "anthropic-scaling-agents-2026"
+  title: "Evidence from scaling agents at Anthropic"
+  authors: ["Zhengdong Wang", "Marina Favaro", "Jack Clark"]
+  year: 2026
+  venue: "The Anthropic Institute"
+  url: "https://www.anthropic.com/institute/scaling-agents"
+- id: "metr-alignment-assessment-2026"
+  title: "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models"
+  authors: ["Ryan Greenblatt", "Ajeya Cotra", "Lev McKinney", "Josh Engels", "Hjalmar Wijk"]
+  year: 2026
+  venue: "METR (blog)"
+  url: "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+- id: "cherny-projects-tag-2026"
+  title: "How I use Claude Code today"
+  aka: "95% in Projects, 5% in Tag"
+  authors: ["Boris Cherny"]
+  year: 2026
+  venue: "X"
+  url: "https://x.com/bcherny/status/2135821783450460597"

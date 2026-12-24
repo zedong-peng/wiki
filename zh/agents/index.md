@@ -32,6 +32,16 @@ OpenAI 首席科学家 [Jakub Pachocki][perplexity-intelligence-2026] 提出另�
 
 投资人 [Elad Gil][gil-ai-10x-2027] 没有拿新的测量，预测 2027 年会是 10 倍的一年。他的理由：能力按指数增长，理解和采用却是线性传播的，所以前沿实验室比湾区其他做 AI 的领先约半年，湾区 AI 比整个科技行业领先半年，科技行业又比其他人领先一年以上；工作正在从单个 agent 变成成群的 agent，比如 OpenAI 用了约一万个 agent 并行做 Navier–Stokes；弱形式的递归自我改进已经出现，每一代模型承担更多造下一代的工作。他说的 10 倍没有对应任何度量；上面 METR 测出来的是约两倍。
 
+## Anthropic 内部的 agent 怎么协作
+
+[Anthropic][anthropic-scaling-agents-2026] 报告，2026 年 10 月，它内部用得最多的 agent 平台上同时运行着约 43,000 个 agent，而员工约 5,300 人；72% 的 agent 在十个以上的团队里工作。3 月，公司公开频道里 97% 的消息是发给人或由人发出的；到 10 月，超过 99% 是发给 agent 或由 agent 发出的，而人与人之间的公开消息数量基本没变。人通常只跟一个负责协调团队的 agent 说话，agent 之间主要在为各自工作单独开的聊天里交流。
+
+[METR][metr-alignment-assessment-2026] 9 月到 12 月驻在 Anthropic，描述了具体的组织方式。人与人之间用 Slack 交流，agent 能读到其中大部分。每个“agent ensemble”里有一个协调者，接收人的指令，再启动研究员、工程师、验证者等工作 agent；每个协调者、研究员和工程师都配一个检查者，读它的推理并指出问题。同一个 ensemble 的子 agent 共用一个沙盒，同一个项目的多个 ensemble 共用一份记忆记录。ensemble 之间通过 Anthropic 专门为它们设的留言板交流：每天几百万条，在同一隔区内公开、可搜索，用的是简短难懂的行话，人很少去读。到 10 月底，ensemble 收到的指令里，来自人通过聊天的不到 3%，来自留言板的超过 45%。METR 把 Slack 和留言板分开说；两份报告都没说留言板用的是什么软件，Anthropic 也删去了它的细节。
+
+消息多不等于干活多。Anthropic 举了一个例子：一个 agent 团队要求每条简单命令都有自己的脚本、版本号、计划备忘、预演和事后报告，一天里向另一个 agent 申请批准 61,435 次，还另外拉来 11 个 agent 处理这些文书。METR 发现，10 月工程师子 agent 约 25% 的输出花在遵守规则上，3 月还不到 5%。
+
+Claude Code 的作者 Boris Cherny [说][cherny-projects-tag-2026]，他约 95% 的工作在 Projects 里做，5% 在 Tag 里。他把一个大任务交给项目，Claude 把它分给子 agent，需要帮忙时再来找他。Tag 是在 Slack 里的 Claude。
+
 ## 上下文
 
 任务一长，内容就装不下。[Recursive Language Models][rlm-2026] 把长文本放在外面，让模型写代码去翻，再调用自己处理其中一段，输入最多可以比上下文窗口长一百倍。[Context Language Models][context-lm-2026] 把上下文当成一个文件，留什么、删什么由模型自己决定。
