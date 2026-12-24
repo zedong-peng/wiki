@@ -242,3 +242,57 @@
   year: 2026
   venue: "Wenhao Chai (website)"
   url: "https://wenhaochai.com/exps/pretrain-practice-template.html"
+- id: "deepseek-harness-2026"
+  title: "DeepSeek Harness: Everything is a Plugin"
+  aka: "DSH"
+  authors: ["DeepSeek-AI"]
+  year: 2026
+  venue: "GitHub"
+  url: "https://github.com/deepseek-ai/deepseek-harness"
+- id: "vharness-2026"
+  title: "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture"
+  authors: ["Hengbin Zhang", "Dong Du", "Erhu Feng", "Ming Fu", "Yubin Xia", "Haibo Chen"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.20556"
+  code: "https://github.com/vharness/veriDSH"
+- id: "l3m-2026"
+  title: "L3M: A Verifiable Harness and Runtime for Self-Extending and Self-Improving Agents"
+  authors: ["Carson Eisenach", "Robert Joseph George", "Vincent Quenneville-Belair", "Kate Gwimm", "Dean Foster"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2610.19591"
+- id: "kirolean-2026"
+  title: "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses"
+  authors: ["Yaroslav Kharkov", "Ferhat Erata", "Behrooz Omidvar-Tehrani", "Rajdeep Mukherjee"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.33911"
+- id: "tap-2026"
+  title: "AI Agent Governance with Formal Verification"
+  aka: "TAP"
+  authors: ["Jie-Jing Shao", "Xiao-Wen Yang", "Tao Han", "Lan-Zhe Guo", "Haiyan Yin"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.19882"
+- id: "verusage-bench-2025"
+  title: "VeruSAGE-Bench: A Benchmark Suite for Rust System Verification"
+  authors: ["Chenyuan Yang", "Natalie Neamtu", "Chris Hawblitzel", "Jacob R. Lorch", "Shan Lu"]
+  year: 2025
+  venue: "NeurIPS 2026 Evaluations & Datasets"
+  url: "https://arxiv.org/abs/2512.18436"
+  code: "https://github.com/microsoft/verus-proof-synthesis"
+- id: "xv6-agents-2026"
+  title: "Extending concurrent separation logic to the hardware level to verify the xv6 OS kernel on RISC-V with AI agents"
+  authors: ["M. Frans Kaashoek", "Nickolai Zeldovich"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.04043"
+  code: "https://github.com/mit-pdos/xv6iris"
+- id: "gyres-2026"
+  title: "From Developer Intent to Verified File Systems via Joint Code-and-Proof Generation"
+  aka: "Gyres"
+  authors: ["Hengbin Zhang", "Jiutao Mao", "Yubin Xia", "Dong Du"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.32969"

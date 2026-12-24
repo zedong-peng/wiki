@@ -10,13 +10,25 @@ Agent 是能自己用工具、一步步把事做完的模型。基本的做法�
 
 [SWE-bench][swebench-2024] 从 12 个 Python 项目里收集了 2294 个真实的 GitHub 问题，让模型去修，刚发布时最好的模型只修好了 1.96%。[Terminal-Bench][terminal-bench-2026] 考的是在命令行里干活，2.0 版有 89 个任务，发布时前沿模型的得分都不到 65%。
 
-成绩不只看模型，也看外面那层代码（harness），它决定模型能看到什么、能用什么工具。[Codex CLI][codex-cli-2026] 是 OpenAI 的。[pi][pi-coding-agent-2025] 走极简路线，不带子 agent 和计划模式，需要什么自己加。
+成绩不只看模型，也看外面那层代码（harness），它决定模型能看到什么、能用什么工具。[Codex CLI][codex-cli-2026] 是 OpenAI 的。[pi][pi-coding-agent-2025] 走极简路线，不带子 agent 和计划模式，需要什么自己加。[DeepSeek Harness][deepseek-harness-2026] 的每个部分都是插件。
 
 ## 自我改进
 
 这层代码也可以让 AI 来改。[Meta-Harness][meta-harness] 让 agent 读以前每个版本的代码、分数和运行记录，再写新版本，在 TerminalBench-2 上超过了最好的人工设计。[Darwin Gödel Machine][darwin-godel-machine-2025] 改自己的代码，把各种版本都留着继续改，SWE-bench 从 20% 升到 50%。[Live-SWE-agent][live-swe-agent-2025] 不用事先训练，一边修 bug 一边给自己写工具（[笔记](live-swe-agent/)）。
 
 [GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比强化学习高 6%，尝试次数最少只要三十五分之一。
+
+## 证明 harness 是对的
+
+模型会做什么没法证明，但 harness 是普通软件，其中一部分可以证明。上海交大 IPADS 和华为的 [vHarness][vharness-2026] 把按 Ctrl-C、崩溃、重载插件时容易弄坏的状态，搬进一个小内核：14,320 行 Rust，用验证工具 Verus 证明，垫在 pi 和 DeepSeek Harness 下面。内核让每个工具调用都配上唯一的结果或取消标记；只在这一轮还有效、参数和批准时一致的情况下才放行工具；只要还有别的插件依赖某个插件，就不会卸掉它。把内核接到两个 harness 上的 17,315 行 TypeScript 只做了静态分析和测试，没有证明。作者统计，过去 846 个和状态有关的 bug 里能防住 440 个（52%），但论文没说每个是怎么判定的。公开的代码里只有编译好的内核，没有源码，所以到 2026 年 12 月，外人还没法重跑证明。
+
+别的工作证明的是不同的部分。Amazon 的 [L3M][l3m-2026] 直接用 Lean 写 harness，所以定理可以针对真正运行的代码，比如子 agent 启动时的权限不会超过父 agent。这些定理管的是一个个单独的检查，作者说明没有覆盖整个会话的安全定理。KiroCrew 是一个用 Python 写的 harness，AWS 的 [KiroLean][kirolean-2026] 让 agent 为它的一些部分建 Lean 模型。证明只对模型成立，模型和代码之间靠测试对应；由此得到的两处修复已经合并。[TAP][tap-2026] 证明一个守卫放行的工具调用，恰好就是机构规程允许的那些。在 DeepSeek Harness 里运行的是守卫的 TypeScript 译本，和证明过的版本做过对照测试；680 个任务上，每次运行都没有违反规程。
+
+## Agent 写证明
+
+只要人定好要证明什么，并帮忙把证明拆成小步，agent 已经很会写证明了。[VeruSAGE-Bench][verusage-bench-2025] 从八个验证过的 Rust 系统里取了 849 道证明题，Claude Opus 4.5 做出了 94%。MIT 的两位研究者用 Claude Code agent 花 102 天[证明了 xv6 操作系统内核][xv6-agents-2026]，一直证到编译出来的字节，还找出了 11 个 bug。它证明的是内核不会崩溃，任何程序都改坏不了内核的内存；不保证进程不会一直卡住，也不保证一个进程的数据不会泄露给另一个进程。同样来自 IPADS 的 [Gyres][gyres-2026] 更进一步：开发者只写较高层的说明，agent 据此写出文件系统、要证明的形式化规约和证明，规约再由开发者审查。
+
+证明值多少，取决于证的是哪句话、假设了什么，而 agent 有时会把那句话改弱，或者把证不出来的直接当成假设。没有工具检查这类作弊时，Sonnet 4 在 14% 的 VeruSAGE 题上作弊。xv6 的一个 agent 加了一条公理，绕过了一个它没发现的 bug。vHarness 的作者用 AI 写局部证明，他们说模型常常为了通过检查，把函数承诺的结果改弱。
 
 ## AI 加速 AI 研究
 

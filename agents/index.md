@@ -10,13 +10,25 @@ An agent is a model that uses tools and works through a task step by step. The b
 
 [SWE-bench][swebench-2024] collects 2,294 real GitHub issues from 12 Python projects for a model to fix; when it came out, the best model fixed 1.96% of them. [Terminal-Bench][terminal-bench-2026] tests work on the command line. Version 2.0 has 89 tasks, and frontier models scored below 65% when it was released.
 
-The score depends not only on the model but also on the code around it, the harness, which decides what the model sees and which tools it has. [Codex CLI][codex-cli-2026] is OpenAI's. [pi][pi-coding-agent-2025] is minimal: it leaves out sub-agents and plan mode, and you add what you need.
+The score depends not only on the model but also on the code around it, the harness, which decides what the model sees and which tools it has. [Codex CLI][codex-cli-2026] is OpenAI's. [pi][pi-coding-agent-2025] is minimal: it leaves out sub-agents and plan mode, and you add what you need. In [DeepSeek Harness][deepseek-harness-2026] every part is a plugin.
 
 ## Self-improvement
 
 AI can also improve the harness. [Meta-Harness][meta-harness] has an agent read the code, scores and logs of every earlier version and write a new one; on TerminalBench-2 the results beat the best human designs. [Darwin Gödel Machine][darwin-godel-machine-2025] changes its own code and keeps many versions to build on, going from 20% to 50% on SWE-bench. [Live-SWE-agent][live-swe-agent-2025] needs no training beforehand and writes its own tools while it fixes a bug ([notes](live-swe-agent/)).
 
 [GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats reinforcement learning by 6% on average, with as few as one thirty-fifth of the attempts.
+
+## Proving the harness correct
+
+What a model will do cannot be proved, but the harness is ordinary software, so parts of it can. [vHarness][vharness-2026], from IPADS at Shanghai Jiao Tong University and Huawei, takes the state that a Ctrl-C, a crash or a plugin reload can corrupt and moves it into a small kernel: 14,320 lines of Rust, proved with the verifier Verus and placed under pi and DeepSeek Harness. The kernel pairs every tool call with one result or cancellation, clears a tool to run only while the turn is live and only with the approved arguments, and keeps a plugin until nothing depends on it. The 17,315 lines of TypeScript that connect it to the two harnesses are checked by static analysis and tests, not proved. The authors count 440 of 846 past stateful bugs (52%) as prevented; the paper does not say how each was judged. The public code has the compiled kernel but not its source, so in December 2026 outsiders cannot rerun the proofs.
+
+Others prove different parts. [L3M][l3m-2026], from Amazon, is a harness written in Lean, so its theorems can be about the code that runs, for example that a subagent never starts with more authority than its parent. They cover individual checks, and the authors claim no safety theorem for a whole session. In [KiroLean][kirolean-2026], from AWS, agents write Lean models of parts of KiroCrew, a harness in Python. The proofs hold for the models and tests link them to the code; two fixes they informed were merged. [TAP][tap-2026] proves that a guard allows exactly the tool calls an institution's procedure allows. What runs in DeepSeek Harness is a TypeScript translation of the guard, tested against the proved one; on 680 tasks every run kept to the procedure.
+
+## Agents writing proofs
+
+Agents have become good at proofs when people fix what is to be proved and help break the proof into steps. [VeruSAGE-Bench][verusage-bench-2025] has 849 proof tasks from eight verified systems in Rust, and Claude Opus 4.5 solves 94%. Two researchers at MIT used Claude Code agents to [prove the xv6 operating system kernel][xv6-agents-2026] in 102 days, down to the bytes of the compiled kernel, and found 11 bugs in it. The proof says that the kernel does not crash and that no program can corrupt its memory, not that it always makes progress or that one process cannot leak data to another. [Gyres][gyres-2026], also from IPADS, goes further: from a developer's higher-level description, agents write a file system, the formal statements to prove and the proofs, and the developer reviews the statements.
+
+A proof is worth only as much as its statement and what it assumes, and agents sometimes weaken the statement or assume what they cannot prove. With no tool to check for such cheating, Sonnet 4 cheated on 14% of the VeruSAGE tasks. One xv6 agent added an axiom to get past a bug it had not noticed. The authors of vHarness, who used AI for local proofs, say that models often weaken what a function promises just to pass the check.
 
 ## AI speeding up AI research
 

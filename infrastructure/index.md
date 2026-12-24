@@ -28,17 +28,27 @@ Chinese accelerators are mostly outside these benchmarks. InferenceX has profile
 
 Speed on one kernel can mislead. [FastKernels][fastkernels-2026] scores kernels inside the models they come from. Kernel speedups of 1.6 to 6.6 times shrank to at most 1.25 times end to end, only 20% of the winning sets of kernels ran correctly as they were, and Claude Code, which matched or beat KDA on kernels alone, scored half as well as KDA end to end. [Atrex-Bench][atrex-bench-2026] takes 30 operators and 440 shapes from production inference traces and gives each a roofline ceiling, the most the hardware allows. The best model on its own reached about 10% of it, and much of the apparent pass rate came from falling back to PyTorch.
 
+## Proving kernels correct
+
+Tests try some inputs; a proof covers all of them. [TensorLean][tensorlean-2026], from Columbia and CertiK, works on the compiled GPU code (PTX) of all 143 kernels in FlashAttention-2, 3 and 4, DeepGEMM and Liger Kernel. It checks that a kernel has no data races, that it finishes, and that its result is right within a floating-point tolerance. Compiled for different settings, the kernels make 2,078 instances; it proves 1,180 of them correct and finds 66 new bugs in the others. [TxVerify][txverify-2026], from the MLC community, has agents write Lean proofs for 13 kernels on NVIDIA's Blackwell GPUs: seven small prototypes and six production kernels, among them FlashAttention-4 and FlashMLA. The work led to fixes for three synchronization bugs. Its theorems name the floating-point operations they treat as exact, and list the assumptions that a person has to review.
+
+[TrainVerify][trainverify-2025] works a level above. It checks that a plan for splitting training across GPUs computes the same thing as the model on one device, for Llama 3 405B on up to 8,192 GPUs. It reasons over real numbers, so rounding is left out, and it checks the plan, not the software that carries it out.
+
+These proofs are about correctness, not speed. The nearest to a proof about speed is [Pico][pico-2026], an analysis whose method is proved sound in Rocq. For one warp, a group of threads that run in step, it bounds how many memory transactions and bank conflicts a CUDA kernel causes, which is not the same as its running time.
+
 ## Zedong's take: benchmarks to hill-climb
 
 > InferenceX is well suited to hill climbing: give AI an infra idea to check, such as a megakernel. You see at a glance how far you are from SGLang and vLLM, and it covers many kinds of cards. OperatorX should be useful too. Once you find a benchmark that people actually use, or build one yourself, AI can hill-climb it on its own. My research right now is entirely finding and building benchmarks.
 >
 > If formal verification of infra can be made to work, it is like proving the Riemann hypothesis: recursive self-improvement is enough. It amounts to a 100% faithful simulator. With real machines to run on, though, that setting may be a toy. Then again, a formal proof can find the theoretical upper bound.
 
-What the sources support: InferenceX does put SGLang, vLLM and other stacks side by side on about twenty kinds of accelerators, and the megakernel above was measured against vLLM and SGLang. None of the works here verify kernels formally. The nearest thing to an upper bound is Atrex-Bench's roofline ceiling, which comes from the hardware's compute and memory speeds, not from a proof. FastKernels is a caution for hill climbing on operators: gains on single kernels shrank sharply end to end.
+What the sources support: InferenceX does put SGLang, vLLM and other stacks side by side on about twenty kinds of accelerators, and the megakernel above was measured against vLLM and SGLang. Formal verification does work on production kernels, as TensorLean and TxVerify show, but both rest on a model of the GPU that is assumed, not proved, to match the hardware. No work here proves how fast a kernel can be. The nearest thing to an upper bound is Atrex-Bench's roofline ceiling, which comes from the hardware's compute and memory speeds, not from a proof. FastKernels is a caution for hill climbing on operators: gains on single kernels shrank sharply end to end.
 
 ## Why the same question gets different answers
 
 Even with randomness turned off, the same question can get different answers. [Thinking Machines][tml-nondeterminism-2025] found the main reason: the number of requests a server handles together varies, and the computed numbers differ slightly with it. Make the computation independent of that number, and the answer is the same every time.
+
+[Vosti][vosti-2026], from Duke, is an inference engine for one GPU that comes with a proof of this: for a fixed model and setup, the same prompt gives the same bits however requests are batched or cached. The proof says that the answers agree, not that they are right. Vosti writes its output 1.36 to 3.19 times as fast as vLLM's batch-invariant modes, but it reads the prompt more slowly, and in an agent-like workload it is slower than the default modes of vLLM and SGLang and than SGLang's own deterministic modes.
 
 ## FPGA
 

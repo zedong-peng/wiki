@@ -129,3 +129,38 @@
   url: "https://arxiv.org/abs/2612.38337"
   code: "https://github.com/NVlabs/kda"
   project: "https://nvlabs.github.io/kda/"
+- id: "tensorlean-2026"
+  title: "TensorLean: Formal Verification of Production GPU Kernels"
+  authors: ["Wei Qiang", "Ganxiang Yang", "Yi Rong", "Ronghui Gu"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.05654"
+  code: "https://github.com/TensorLean/TensorLean"
+- id: "txverify-2026"
+  title: "What Must We Trust? How TxVerify Uses a Core/Assumption Split to Formally Verify Production GPU Kernels at the PTX Level"
+  aka: "TxVerify"
+  authors: ["MLC Community"]
+  year: 2026
+  venue: "MLC (blog)"
+  url: "https://blog.mlc.ai/2026/11/24/what-must-we-trust-verifying-production-gpu-kernels-with-a-core-assumption-split"
+  code: "https://github.com/mlc-ai/tx-verify"
+- id: "trainverify-2025"
+  title: "TrainVerify: Equivalence-Based Verification for Distributed LLM Training"
+  authors: ["Yunchi Lu", "Youshan Miao", "Cheng Tan", "Peng Huang", "Yi Zhu", "Xian Zhang", "Fan Yang"]
+  year: 2025
+  venue: "SOSP 2025"
+  url: "https://arxiv.org/abs/2506.15961"
+- id: "pico-2026"
+  title: "A Modular Static Cost Analysis for GPU Warp-Level Parallelism"
+  aka: "Pico"
+  authors: ["Gregory Blike", "Hannah Zicarelli", "Udaya Sathiyamoorthy", "Julien Lange", "Tiago Cogumbreiro"]
+  year: 2026
+  venue: "POPL 2026"
+  url: "https://doi.org/10.1145/3776693"
+- id: "vosti-2026"
+  title: "Vosti: Specifying, Implementing, and Verifying Deterministic LLM Inference"
+  authors: ["Jianxing Qin", "Alexander Du", "Danfeng Zhang", "Matthew Lentz", "Danyang Zhuo"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.38981"
+  code: "https://github.com/QDelta/Vosti"
