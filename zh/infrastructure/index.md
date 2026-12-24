@@ -14,6 +14,28 @@ title: 基础设施
 
 [FlashAttention][flashattention-2022] 少在 GPU 的慢内存和快内存之间搬数据，注意力的结果不变，训练 GPT-2 快了 3 倍。[Speculative Decoding][speculative-decoding-2023] 让小模型先猜几个词，大模型一次检查完，输出不变，快 2 到 3 倍。[AWQ][awq-2024] 压缩权重：它发现只要保护好最重要的 1%，误差就会小很多。
 
+推理引擎把模型的一次前向计算拆成约一百个小 kernel，GPU 在 kernel 之间会空等。[Megakernel][megakernel-2025] 把整次前向合成一个 kernel。在 H100 上让 Llama-1B 生成单条序列时，vLLM 和 SGLang 最多只用到 50% 的显存带宽，megakernel 用到 78%，快 1.5 倍以上。
+
+## 基准
+
+[InferenceX][inferencex-2025] 是 SemiAnalysis 做的，2025 年 10 月以 InferenceMAX 的名字上线。它把同样的模型放进 SGLang、vLLM、TensorRT-LLM 等推理框架，在约二十种加速卡上跑，从 NVIDIA H100 到 Google TPU7x、Amazon Trainium3，并且随着软件更新一直测下去。每个数据点都来自一次在真机上跑的公开 GitHub Actions 任务，配方、日志和产物都有链接。同一个仓库里的 [OperatorX][operatorx-2026] 一次只测一个算子，比如一个 GEMM、一层混合专家或一个注意力模块，通过 vLLM 自己的层在 NVIDIA 和 AMD GPU 上计时，形状取自真实模型。
+
+国产加速卡基本不在这些基准里。InferenceX 用它的微基准测过华为昇腾 950PR，OperatorX 有一个单独的脚本在它上面测 GEMM，但不在常规测试里。智源和芯片厂商一起做的 [FlagPerf][flagperf-2022] 测昆仑芯、天数智芯、沐曦、昇腾等国产芯片：厂商只能改和硬件强相关的代码，比如通信和 batch size，测试代码全部开源；但它测的是单颗芯片的离线性能，不测集群，也不测推理服务。这些基准都没有像 InferenceX 测 NVIDIA 和 AMD 那样持续测国产卡上的推理服务，这个方向还空着。
+
+## Agent 写 kernel
+
+[KernelBench][kernelbench-2025] 让模型把 250 个 PyTorch 工作负载改写成更快的 GPU kernel。刚发布时，前沿推理模型只有不到 20% 的情况能追平 PyTorch 的速度。Meta 的 [KernelEvolve][kernelevolve-2025] 在 Triton、CuTe DSL 和更底层的语言里搜索 kernel，面向 NVIDIA、AMD GPU 和 Meta 自己的加速器，KernelBench 的 250 道题全部写出了正确的 kernel。NVlabs 的 [KDA][kda-2026]（Kernel Design Agents）把推理引擎的瓶颈变成任务，每个任务定好工作负载、基线和精度要求；多个 agent 在共享的 GPU 上并行优化，一个隔离的评审检查每个 kernel 并测出加速比。在 B300 上，它的 kernel 让推理服务每个输出 token 的耗时比 SGLang 快 1.13 到 1.42 倍，用它写的 53 个 pull request 已经合进 SGLang、FlashInfer 等项目。它总结的第一条经验：实现很便宜，定义任务和评测才珍贵。
+
+单个 kernel 的速度会骗人。[FastKernels][fastkernels-2026] 把 kernel 放回它所在的模型里打分：单个 kernel 1.6 到 6.6 倍的加速，放到整个模型里最多只剩 1.25 倍；胜出的 kernel 组合只有 20% 能原样正确运行；Claude Code 在单个 kernel 上追平或超过 KDA，端到端得分却只有 KDA 的一半。[Atrex-Bench][atrex-bench-2026] 从生产环境的推理记录里取了 30 个算子、440 种形状，给每个算一条 roofline 上限，也就是硬件允许的最快速度。最好的模型单独做只达到上限的约 10%，看上去的通过率很大一部分来自退回 PyTorch 实现。
+
+## Zedong 的看法：拿基准来 hill climb
+
+> 很适合用来 hill climb，给 AI 验证些 infra 的想法，比如在 InferenceX 验证 megakernel。一眼能看出来和 SGLang、vLLM 差距多大，并且卡种类也全。OperatorX 应该也有用。benchmark 找到了主流用的，或者自己搭完，就可以给 AI 自己 hill climb 了。我现在 research 完全是在找和搭 benchmark。
+>
+> 如果 infra 形式化验证能搞好，那确实就和证明黎曼猜想一样，RSI 就行了，感觉就是搞 100% 仿真器一样。但是有真机器跑，可能这个场景就比较玩具。也不好说，形式化证明就可以找到理论上的上界。
+
+原文能支持的部分：InferenceX 确实把 SGLang、vLLM 等框架放在约二十种加速卡上对比，上面的 megakernel 也是拿 vLLM 和 SGLang 做的对照。这里的工作都没有对 kernel 做形式化验证。最接近上界的是 Atrex-Bench 的 roofline 上限，它来自硬件的算力和带宽，不是证明出来的。FastKernels 提醒，只在算子上 hill climb 要小心：单个 kernel 的提升放到端到端会大幅缩水。
+
 ## 为什么同一个问题答案会变
 
 把随机性关掉，同一个问题还是会得到不同的回答。[Thinking Machines][tml-nondeterminism-2025] 找到的主要原因是，服务器每次一起处理的请求数量不一样，算出来的数会有细小差别。让计算不受这个数量影响，回答就能每次都一样。

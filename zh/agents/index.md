@@ -42,6 +42,10 @@ OpenAI 首席科学家 [Jakub Pachocki][perplexity-intelligence-2026] 提出另�
 
 Claude Code 的作者 Boris Cherny [说][cherny-projects-tag-2026]，他约 95% 的工作在 Projects 里做，5% 在 Tag 里。他把一个大任务交给项目，Claude 把它分给子 agent，需要帮忙时再来找他。Tag 是在 Slack 里的 Claude。
 
+## 在实验页面上做研究
+
+[Wenhao Chai 的实验页][wenhao-experiments-2026] 列了 25 个实验，大多在 2026 年 10 月到 12 月之间，涉及预训练、RL、评测、agent 和生成模型，多数持续几天到几周。每个实验是一个页面，按一份[模板][wenhao-experiment-template-2026]来写。模板读起来像一份规范：记着负责人每条决定和日期，要求写作者先加载一个写作 skill，每次公开推送都要负责人批准。实验还在跑时，页面就是看板：运行中或计划中的图先放上去，画好坐标轴，标上状态（运行中、排队中、计划中），跑完再填数据；不再跑的图直接删掉。页面按问题组织，每个问题标“已回答”或“检验中”，实验记录由 W&B 和 Slurm 队列自动生成，不手写。他博客上有好几篇文章链接回各自的实验页。Zedong 的理解是一种分工：人提问题、定设置，AI 做研究，人和 AI 在实验页上交互，做成了的写进博客，不行的实验就关掉。
+
 ## 上下文
 
 任务一长，内容就装不下。[Recursive Language Models][rlm-2026] 把长文本放在外面，让模型写代码去翻，再调用自己处理其中一段，输入最多可以比上下文窗口长一百倍。[Context Language Models][context-lm-2026] 把上下文当成一个文件，留什么、删什么由模型自己决定。

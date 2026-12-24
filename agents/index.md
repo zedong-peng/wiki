@@ -42,6 +42,10 @@ More messages are not more work. Anthropic describes a team of agents that requi
 
 Boris Cherny, who created Claude Code, [does][cherny-projects-tag-2026] about 95% of his work in Projects and 5% in Tag. He gives a project a big task; Claude splits it among subagents and comes back to him when it needs help. Tag is Claude in Slack.
 
+## Research on an experiments page
+
+[Wenhao Chai's experiments page][wenhao-experiments-2026] lists 25 experiments, most of them from October to December 2026, on pretraining, RL, evaluation, agents and generative models; most stay open for days or weeks. Each is one page built from a [template][wenhao-experiment-template-2026] that reads as a spec: it records the owner's decisions with their dates, tells the writer to load a writing skill, and needs the owner's approval for every public push. While runs go on, the page is a dashboard. Every running or planned figure is already there with its axes and a status, Running, Queued or Planned, and fills in when its runs finish; a figure whose runs are dropped is deleted. The page is organised by question, each marked Answered or Testing, and the record of runs is generated from W&B and the Slurm queue, never typed. Several posts on his blog link back to their experiment pages. Zedong reads it as a division of labour: a person sets the question and the setup, AI does the research, the two meet on the experiments page, results that hold go to the blog, and experiments that fail are closed.
+
 ## Context
 
 Long tasks do not fit in the context window. [Recursive Language Models][rlm-2026] keep the long text outside and let the model search it with code and call itself on parts of it, so the input can be up to a hundred times longer than the window. [Context Language Models][context-lm-2026] treat the context as a file, and the model decides what to keep and what to delete.

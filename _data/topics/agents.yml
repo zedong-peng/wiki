@@ -230,3 +230,15 @@
   year: 2026
   venue: "X"
   url: "https://x.com/bcherny/status/2135821783450460597"
+- id: "wenhao-experiments-2026"
+  title: "Experiments"
+  authors: ["Wenhao Chai"]
+  year: 2026
+  venue: "Wenhao Chai (website)"
+  url: "https://wenhaochai.com/experiments.html"
+- id: "wenhao-experiment-template-2026"
+  title: "Experiment Template"
+  authors: ["Wenhao Chai"]
+  year: 2026
+  venue: "Wenhao Chai (website)"
+  url: "https://wenhaochai.com/exps/pretrain-practice-template.html"
