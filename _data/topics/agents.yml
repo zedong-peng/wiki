@@ -174,3 +174,34 @@
   venue: "EACL 2027"
   url: "https://arxiv.org/abs/2601.00821"
   code: "https://github.com/tao-hpu/cog-canvas"
+- id: "eci-2025"
+  title: "A Rosetta Stone for AI Benchmarks"
+  aka: "Epoch Capabilities Index"
+  authors: ["Anson Ho", "Jean-Stanislas Denain", "David Atanasov", "Samuel Albanie", "Rohin Shah"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2512.00193"
+- id: "metr-ai-rd-acceleration-2026"
+  title: "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026"
+  authors: ["Tom Cunningham", "Nate Rush", "Parker Whitfill", "Hjalmar Wijk"]
+  year: 2026
+  venue: "METR (blog)"
+  url: "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+- id: "openai-research-acceleration-2026"
+  title: "Research acceleration: The jagged frontier"
+  authors: ["OpenAI"]
+  year: 2026
+  venue: "OpenAI (blog)"
+  url: "https://openai.com/index/research-acceleration-jagged-frontier/"
+- id: "metr-time-horizon-2026"
+  title: "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure"
+  authors: ["Megan Kinniment", "Manish Shetty", "Brian Goodrich", "Matt Putz", "Spruce Bondera", "Rowan Huang", "Nikola Jurkovic", "Jonathan Gabor", "Oscar Sykes", "Rif A. Saurous", "Beth Barnes"]
+  year: 2026
+  venue: "METR (blog)"
+  url: "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+- id: "perplexity-intelligence-2026"
+  title: "Perplexity and Intelligence"
+  authors: ["Jakub Pachocki"]
+  year: 2026
+  venue: "OpenAI (blog)"
+  url: "https://openai.com/index/perplexity-and-intelligence/"

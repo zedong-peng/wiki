@@ -22,4 +22,8 @@ Even with randomness turned off, the same question can get different answers. [T
 
 [FlightLLM][flightllm-2024] runs large models on an FPGA, with 6 times the energy efficiency of a V100S GPU when handling one request at a time. [ScaleHLS][scalehls-2022] is a tool for hardware design that automatically optimises designs written in C or C++.
 
+## Spending on compute
+
+[Anthropic's prospectus][anthropic-prospectus-2026] for its November 2026 IPO shows what compute costs at a frontier lab. In the first nine months of 2026, revenue was $33.2 billion, and compute and infrastructure, at $18.8 billion, was the largest expense. Serving customers is the smaller part. Cost of revenue, nearly all of it compute for customer workloads, was $4.8 billion. Research and development, which covers the compute for training, research and Claude's use inside the company as well as staff, was $19.2 billion. In the third quarter, revenue grew 1,127% from a year earlier and compute spending 382%. The models run on four kinds of chips: AWS Trainium, Google TPUs, NVIDIA GPUs and AMD GPUs.
+
 {% include refs.md %}

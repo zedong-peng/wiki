@@ -1,0 +1,113 @@
+# The works of Quant. The page links to them by id.
+- id: "fama-french-1993"
+  title: "Common risk factors in the returns on stocks and bonds"
+  aka: "Fama–French"
+  authors: ["Eugene F. Fama", "Kenneth R. French"]
+  year: 1993
+  venue: "Journal of Financial Economics"
+  url: "https://www.sciencedirect.com/science/article/pii/0304405X93900235"
+- id: "momentum-1993"
+  title: "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency"
+  authors: ["Narasimhan Jegadeesh", "Sheridan Titman"]
+  year: 1993
+  venue: "Journal of Finance"
+  url: "https://doi.org/10.1111/j.1540-6261.1993.tb04702.x"
+- id: "tsmom-2012"
+  title: "Time series momentum"
+  authors: ["Tobias J. Moskowitz", "Yao Hua Ooi", "Lasse Heje Pedersen"]
+  year: 2012
+  venue: "Journal of Financial Economics"
+  url: "https://doi.org/10.1016/j.jfineco.2011.11.003"
+- id: "harvey-liu-zhu-2016"
+  title: "…and the Cross-Section of Expected Returns"
+  authors: ["Campbell R. Harvey", "Yan Liu", "Heqing Zhu"]
+  year: 2016
+  venue: "Review of Financial Studies"
+  url: "https://doi.org/10.1093/rfs/hhv059"
+- id: "jkp-2023"
+  title: "Is There a Replication Crisis in Finance?"
+  authors: ["Theis Ingerslev Jensen", "Bryan Kelly", "Lasse Heje Pedersen"]
+  year: 2023
+  venue: "Journal of Finance"
+  url: "https://doi.org/10.1111/jofi.13249"
+  code: "https://github.com/bkelly-lab/ReplicationCrisis"
+- id: "deflated-sharpe-2014"
+  title: "The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality"
+  authors: ["David H. Bailey", "Marcos López de Prado"]
+  year: 2014
+  venue: "Journal of Portfolio Management"
+  url: "https://doi.org/10.3905/jpm.2014.40.5.094"
+- id: "gkx-2020"
+  title: "Empirical Asset Pricing via Machine Learning"
+  authors: ["Shihao Gu", "Bryan Kelly", "Dacheng Xiu"]
+  year: 2020
+  venue: "Review of Financial Studies"
+  url: "https://doi.org/10.1093/rfs/hhaa009"
+- id: "qlib-2020"
+  title: "Qlib: An AI-oriented Quantitative Investment Platform"
+  authors: ["Xiao Yang", "Weiqing Liu", "Dong Zhou", "Jiang Bian", "Tie-Yan Liu"]
+  year: 2020
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2009.11189"
+  code: "https://github.com/microsoft/qlib"
+- id: "chatgpt-stocks-2023"
+  title: "Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models"
+  authors: ["Alejandro Lopez-Lira", "Yuehua Tang"]
+  year: 2023
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2304.07619"
+- id: "markowitz-1952"
+  title: "Portfolio Selection"
+  authors: ["Harry Markowitz"]
+  year: 1952
+  venue: "Journal of Finance"
+  url: "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
+- id: "demiguel-2009"
+  title: "Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy?"
+  authors: ["Victor DeMiguel", "Lorenzo Garlappi", "Raman Uppal"]
+  year: 2009
+  venue: "Review of Financial Studies"
+  url: "https://doi.org/10.1093/rfs/hhm075"
+- id: "ledoit-wolf-2004"
+  title: "Honey, I Shrunk the Sample Covariance Matrix"
+  authors: ["Olivier Ledoit", "Michael Wolf"]
+  year: 2004
+  venue: "Journal of Portfolio Management"
+  url: "https://doi.org/10.3905/jpm.2004.110"
+- id: "kyle-1985"
+  title: "Continuous Auctions and Insider Trading"
+  authors: ["Albert S. Kyle"]
+  year: 1985
+  venue: "Econometrica"
+  url: "https://doi.org/10.2307/1913210"
+- id: "ofi-2014"
+  title: "The Price Impact of Order Book Events"
+  authors: ["Rama Cont", "Arseniy Kukanov", "Sasha Stoikov"]
+  year: 2010
+  venue: "Journal of Financial Econometrics 2014"
+  url: "https://arxiv.org/abs/1011.6402"
+- id: "almgren-chriss-2001"
+  title: "Optimal execution of portfolio transactions"
+  authors: ["Robert Almgren", "Neil Chriss"]
+  year: 2001
+  venue: "Journal of Risk"
+  url: "https://doi.org/10.21314/JOR.2001.041"
+- id: "halawi-2024"
+  title: "Approaching Human-Level Forecasting with Language Models"
+  authors: ["Danny Halawi", "Fred Zhang", "Chen Yueh-Han", "Jacob Steinhardt"]
+  year: 2024
+  venue: "NeurIPS 2024"
+  url: "https://arxiv.org/abs/2402.18563"
+- id: "forecastbench-2025"
+  title: "ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities"
+  authors: ["Ezra Karger", "Houtan Bastani", "Chen Yueh-Han", "Zachary Jacobs", "Danny Halawi", "Fred Zhang", "Philip E. Tetlock"]
+  year: 2024
+  venue: "ICLR 2025"
+  url: "https://arxiv.org/abs/2409.19839"
+  code: "https://github.com/forecastingresearch/forecastbench"
+- id: "forecastbench-parity-2026"
+  title: "AI models have likely reached parity with superforecasters on ForecastBench"
+  authors: ["Forecasting Research Institute"]
+  year: 2026
+  venue: "Forecasting Research Institute (blog)"
+  url: "https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity"

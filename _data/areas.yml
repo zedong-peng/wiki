@@ -5,3 +5,4 @@
 - { slug: agents, en: Agents, zh: Agent }
 - { slug: robotics, en: Robotics, zh: 机器人 }
 - { slug: infrastructure, en: Infrastructure, zh: 基础设施 }
+- { slug: quant, en: Quant, zh: 量化 }

@@ -22,4 +22,8 @@ title: 基础设施
 
 [FlightLLM][flightllm-2024] 把大模型放到 FPGA 上跑，每次处理一个请求时，能效是 V100S 显卡的 6 倍。[ScaleHLS][scalehls-2022] 是做硬件设计的工具，能自动优化用 C/C++ 写的设计。
 
+## 算力花多少钱
+
+[Anthropic 2026 年 11 月 IPO 的招股书][anthropic-prospectus-2026] 给出了一家前沿实验室的算力账。2026 年前九个月，收入 332 亿美元，算力和基础设施花了 188 亿美元，是最大的一项开支。服务客户只占小头：营业成本 48 亿美元，几乎全是跑客户请求的算力；研发 192 亿美元，包括训练、研究和公司内部用 Claude 的算力，也包括员工的费用。第三季度收入同比增长 1127%，算力开支增长 382%。模型跑在四种芯片上：AWS Trainium、Google TPU、NVIDIA GPU 和 AMD GPU。
+
 {% include refs.md %}
