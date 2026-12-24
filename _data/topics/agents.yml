@@ -205,3 +205,9 @@
   year: 2026
   venue: "OpenAI (blog)"
   url: "https://openai.com/index/perplexity-and-intelligence/"
+- id: "gil-ai-10x-2027"
+  title: "AI 10X in 2027"
+  authors: ["Elad Gil"]
+  year: 2026
+  venue: "Elad Gil (blog)"
+  url: "https://blog.eladgil.com/p/ai-10x-in-2027"

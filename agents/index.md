@@ -30,6 +30,8 @@ From August to October 2026, [METR][metr-ai-rd-acceleration-2026] worked with An
 
 OpenAI's chief scientist, [Jakub Pachocki][perplexity-intelligence-2026], proposes another yardstick: perplexity, how well a model predicts held-out text, which tracks pretraining. On OpenAI's internal code, GPT-3.5 was at a log-perplexity of about 0.99, GPT-4 at about 0.91, and OpenAI's models are now below 0.8. He proposes that labs agree on limits, by perplexity and other measures, that they will not cross until their ability to understand and monitor AI behaviour reaches a concrete milestone, such as a successor to chain-of-thought monitors.
 
+The investor [Elad Gil][gil-ai-10x-2027] predicts, without new measurements, that 2027 will be a 10X year. His reasons: capabilities grow on an exponential while understanding and adoption spread linearly, so the labs are about six months ahead of the rest of Bay Area AI, which is six months ahead of the rest of tech, which is a year or more ahead of everyone else; work is moving from one agent to swarms of agents, such as OpenAI's roughly 10,000 agents in parallel on Navier–Stokes; and a weak form of recursive self-improvement, each model doing more of the work of building the next, is already here. His 10X is not tied to any measure; METR's measurement above is a factor of about two.
+
 ## Context
 
 Long tasks do not fit in the context window. [Recursive Language Models][rlm-2026] keep the long text outside and let the model search it with code and call itself on parts of it, so the input can be up to a hundred times longer than the window. [Context Language Models][context-lm-2026] treat the context as a file, and the model decides what to keep and what to delete.
