@@ -34,4 +34,8 @@ A robot has other proportions and joints than a person, so the motion has to be 
 
 Training happens in simulation, with thousands of copies of the robot at once. Much of the work above uses [MuJoCo][mujoco-2012], a physics engine: the program that computes how bodies move and collide. [mjlab][mjlab-2026] is a toolkit for training robots on MuJoCo's GPU version, and installs with one command; SuperMimic and CanonMimic train in it. [Isaac Lab][isaac-lab-2025] is NVIDIA's toolkit for the same job and also renders realistic images; SONIC trained in it. [NablaEngine][nablaengine-2026] follows MuJoCo's physics and also computes gradients: how much a small change in an action changes what follows. ∇PO uses them to improve its policy.
 
+## Reward design
+
+A reinforcement-learning policy learns from a reward function, and writing a good one takes trial and error. [BIRD][bird-2026], from Anthropic, puts published methods that let language models write and revise rewards into one codebase with matched budgets. Most of the methods perform about the same, most design choices do not reliably help, and a few simple ones combined beat the published methods, yet higher benchmark scores did not mean the robot behaved as intended ([notes](bird/)).
+
 {% include refs.md %}

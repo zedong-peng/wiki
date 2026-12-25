@@ -159,3 +159,25 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2612.14423"
   code: "https://github.com/sailab-ai/NablaEngine"
+- id: "bird-2026"
+  page: robotics/bird
+  title: "A Bird's-Eye View of Iterative Reward Design"
+  aka: "BIRD"
+  authors: ["Logan Mondal Bhamidipaty", "Lauren Robson", "Linda Petrini", "Shengrui Lyu", "Kamal Ndousse"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2610.04364"
+  code: "https://github.com/safety-research/bird"
+  kind: "paper"
+  org_en: "Anthropic Fellows Program, University of Edinburgh, Anthropic"
+  org_zh: "Anthropic Fellows Program、爱丁堡大学、Anthropic"
+  date: "2026-10-03"
+  bib: |
+    @misc{bird-2026,
+      title = {A Bird's-Eye View of Iterative Reward Design},
+      author = {Logan Mondal Bhamidipaty and Lauren Robson and Linda Petrini and Shengrui Lyu and Kamal Ndousse},
+      year = {2026},
+      eprint = {2610.04364},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2610.04364}
+    }
