@@ -12,7 +12,7 @@ An agent is a model that uses tools and works through a task step by step. The b
 
 The score depends not only on the model but also on the code around it, the harness, which decides what the model sees and which tools it has. [Codex CLI][codex-cli-2026] is OpenAI's. [pi][pi-coding-agent-2025] is minimal: it leaves out sub-agents and plan mode, and you add what you need. In [DeepSeek Harness][deepseek-harness-2026] every part is a plugin.
 
-George Hotz (geohot) [writes][geohot-ai-is-smarter-than-me-2026] that Gemini Neon was the first model to beat him at writing GPU kernels. He also put Fable 5.2 in charge of several Opus agents and got a faster server than he thought he could build in the time available. [The next day][geohot-get-in-losers-2026] he pointed out that there had always been people smarter than him. What struck him about AI was how easy it was to hire ([figure and notes](ai-is-smarter-than-me/)).
+[George Hotz][geohot-ai-is-smarter-than-me-2026] says Gemini Neon was the first AI to beat him at writing GPU kernels ([figure](ai-is-smarter-than-me/) · [follow-up][geohot-get-in-losers-2026]).
 
 ## Self-improvement
 
