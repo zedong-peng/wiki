@@ -211,6 +211,30 @@
   year: 2026
   venue: "Elad Gil (blog)"
   url: "https://blog.eladgil.com/p/ai-10x-in-2027"
+- id: "geohot-ai-is-smarter-than-me-2026"
+  page: agents/ai-is-smarter-than-me
+  title: "AI is Now Smarter than Me"
+  authors: ["George Hotz"]
+  year: 2026
+  venue: "the singularity is nearer"
+  kind: "blog"
+  date: "2026-11-30"
+  url: "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+  bib: |
+    @online{geohot-ai-is-smarter-than-me-2026,
+      author = {Hotz, George},
+      title = {{AI} is Now Smarter than Me},
+      date = {2026-11-30},
+      url = {https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html}
+    }
+- id: "geohot-get-in-losers-2026"
+  title: "Get in losers, we're building AI"
+  authors: ["George Hotz"]
+  year: 2026
+  venue: "the singularity is nearer"
+  kind: "blog"
+  date: "2026-12-01"
+  url: "https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html"
 - id: "anthropic-scaling-agents-2026"
   title: "Evidence from scaling agents at Anthropic"
   authors: ["Zhengdong Wang", "Marina Favaro", "Jack Clark"]

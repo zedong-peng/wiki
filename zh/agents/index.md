@@ -12,6 +12,8 @@ Agent 是能自己用工具、一步步把事做完的模型。基本的做法�
 
 成绩不只看模型，也看外面那层代码（harness），它决定模型能看到什么、能用什么工具。[Codex CLI][codex-cli-2026] 是 OpenAI 的。[pi][pi-coding-agent-2025] 走极简路线，不带子 agent 和计划模式，需要什么自己加。[DeepSeek Harness][deepseek-harness-2026] 的每个部分都是插件。
 
+George Hotz（geohot）[写道][geohot-ai-is-smarter-than-me-2026]，Gemini Neon 是第一个写 GPU kernel 能赢他的模型。他又让 Fable 5.2 指挥几个 Opus 做服务器，觉得自己在同样的时间里做不到这个性能。[第二天][geohot-get-in-losers-2026]他补了一句，比他聪明的人一直都有，AI 妙就妙在太好雇了（[配图和笔记](ai-is-smarter-than-me/)）。
+
 ## 自我改进
 
 这层代码也可以让 AI 来改。[Meta-Harness][meta-harness] 让 agent 读以前每个版本的代码、分数和运行记录，再写新版本，在 TerminalBench-2 上超过了最好的人工设计。[Darwin Gödel Machine][darwin-godel-machine-2025] 改自己的代码，把各种版本都留着继续改，SWE-bench 从 20% 升到 50%。[Live-SWE-agent][live-swe-agent-2025] 不用事先训练，一边修 bug 一边给自己写工具（[笔记](live-swe-agent/)）。
