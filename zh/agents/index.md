@@ -74,7 +74,7 @@ Claude Code 的作者 Boris Cherny [说][cherny-projects-tag-2026]，他约 95% 
 
 ## 其他
 
-看模型的综合能力，可以看 [Artificial Analysis 指数][artificial-analysis-evals-2026]，它把九项测试合成一个分数；还有 [HLE][hle-2025]，2500 道各学科专家出的难题。
+看模型的综合能力，可以看 [Artificial Analysis 指数][artificial-analysis-evals-2026]，它把九项测试合成一个分数；还有 [HLE][hle-2025]，2500 道各学科专家出的难题。[AA-Omniscience][aa-omniscience-2025] 测闭卷事实知识和幻觉，共 6000 道题、42 个主题，得分范围 -100 到 100：答对加分、乱答扣分、不知道放弃得 0 分。端到端科研能力方面，[FrontierPhysics][frontierphysics-2026] 由 42 位物理学家基于自己的研究设计了 56 个覆盖九个领域的任务，要求 agent 完成文献调研、实验并写出论文稿，结合确定性验证器与专家评分标准评判；26 种模型配置里，最高也只通过了 168 次运行中的 46 次。
 
 [Pluribus][pluribus-2019] 不是语言模型。它和自己的五个副本对打，学会了六人德州扑克，赢了顶尖的职业选手。
 

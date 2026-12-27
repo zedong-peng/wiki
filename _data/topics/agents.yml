@@ -42,6 +42,18 @@
   year: 2026
   venue: ""
   url: "https://artificialanalysis.ai/evaluations"
+- id: "aa-omniscience-2025"
+  title: "AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Large Language Models"
+  authors: ["Declan Jackson", "William Keating", "George Cameron", "Micah Hill-Smith"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2511.13029"
+- id: "frontierphysics-2026"
+  title: "FrontierPhysics: Evaluating Agents for End-to-End Physics Research"
+  authors: ["Bingran You", "Wenjun Ke", "Ria Rosenauer", "Bo Liu", "Wenbo Chen", "Min Chen", "Shuqi Xu", "Yue Ma", "Jiechao Feng", "Bo Chen", "Xiangkai Sun", "Jiarui Liu", "others"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2611.06910"
 - id: "react-2022"
   title: "ReAct: Synergizing Reasoning and Acting in Language Models"
   authors: ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"]

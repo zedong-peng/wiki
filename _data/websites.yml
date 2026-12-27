@@ -43,6 +43,26 @@
         - { en: X, zh: X, url: "https://x.com/theo" }
       en: Maker of T3 Code and T3 Chat.
       zh: T3 Code 和 T3 Chat 的作者。
+    - name: Qizheng Zhang
+      url: https://alex-q-z.github.io/
+      en: CS PhD student at Stanford, working on recursive self-improvement and agent infrastructure.
+      zh: 斯坦福 CS 博士生，研究递归自我改进与 Agent 基础设施。
+    - name: Hanchen Li
+      url: https://hanchenli.github.io/
+      en: CS PhD student at UC Berkeley Sky Lab, working on agent infrastructure, benchmarks, and LLM inference.
+      zh: 伯克利 Sky Lab 博士生，研究 Agent 基础设施、基准测试与大模型推理。
+    - name: Zhuohan Gu
+      url: https://zhuohangu.github.io/
+      en: CS PhD student at MIT CSAIL, working on ML systems for post-training, test-time scaling, and KV cache serving.
+      zh: MIT CSAIL 博士生，研究后训练、测试时扩展与 KV cache 推理系统。
+    - name: Ruihang Lai
+      url: https://ruihanglai.com/
+      en: CS PhD student at CMU Catalyst, working on ML compilation and LLM systems (MLC LLM, FlashInfer, PithTrain).
+      zh: CMU Catalyst 博士生，研究机器学习编译与大模型系统（MLC LLM、FlashInfer、PithTrain）。
+    - name: Leon Chen
+      url: https://cliangyu.com/
+      en: CS PhD candidate at Stanford AI Lab, working on data and evaluation for AI agents (Terminal-Bench, OpenThoughts).
+      zh: 斯坦福 AI Lab 博士候选人，研究 AI Agent 数据与评测（Terminal-Bench、OpenThoughts）。
     - name: Zedong Peng
       links:
         - { en: Blog, zh: 博客, url: "https://zedongpeng.com/blog/" }

@@ -17,5 +17,6 @@ layout: default
     {% endfor %}
     {% assign sites = 0 %}{% for g in site.data.websites %}{% assign sites = sites | plus: g.sites.size %}{% endfor %}
     <li><a href="{{ root | append: 'websites/' | relative_url }}">{% if zh %}网站{% else %}Websites{% endif %} <span>{{ sites }}</span></a></li>
+    <li><a href="{{ root | append: 'timeline/' | relative_url }}">{% if zh %}时间线{% else %}Timeline{% endif %} <span>{{ site.data.timeline.size }}</span></a></li>
   </ul>
 </div>

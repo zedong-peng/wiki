@@ -68,6 +68,19 @@
   year: 2026
   venue: "SEC filing"
   url: "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+- id: "anthropic-ipo-factsheet-2026"
+  title: "Anthropic, PBC: IPO Website, Fact Sheet, and Founders' Letter"
+  aka: "IPO, Form FWP"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "SEC filing"
+  url: "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072949/anthropicpbc-fwpipowebsi.htm"
+- id: "shixiang-2026-roundtable"
+  title: "拾象年末闭门讨论：哪些前沿信号正在改写 2027？"
+  authors: ["拾象科技 (Shixiang Tech)"]
+  year: 2026
+  venue: "海外独角兽 / 智源社区"
+  url: "https://hub.baai.ac.cn/view/61030"
 - id: "megakernel-2025"
   title: "Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B"
   authors: ["Benjamin Spector", "Jordan Juravsky", "Stuart Sul", "Owen Dugan", "Dylan Lim", "Dan Fu", "Simran Arora", "Chris Ré"]

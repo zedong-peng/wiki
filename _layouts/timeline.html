@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<header class="col page-head">
+  <div class="post-meta">
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a></p>
+    {% include lang.html %}
+  </div>
+  <h1>{{ page.title }}</h1>
+</header>
+<div class="col prose">
+  {% for item in site.data.timeline %}
+  <h2 id="{{ item.id }}">{{ item.date }}{% if zh and item.title_zh %} · {{ item.title_zh }}{% elsif item.title_en %} · {{ item.title_en }}{% endif %}</h2>
+  {% if zh %}{{ item.zh | markdownify }}{% else %}{{ item.en | markdownify }}{% endif %}
+  {% if item.quote %}<blockquote><p>{{ item.quote | escape }}</p></blockquote>{% endif %}
+  {% if item.image %}
+  <figure>
+    <a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}"{% if item.width %} width="{{ item.width }}"{% endif %}{% if item.height %} height="{{ item.height }}"{% endif %} alt="{% if zh %}{{ item.alt_zh | default: item.title_zh | escape }}{% else %}{{ item.alt_en | default: item.title_en | escape }}{% endif %}"></a>
+    {% if item.caption_en or item.caption_zh %}<figcaption>{% if zh %}{{ item.caption_zh }}{% else %}{{ item.caption_en }}{% endif %}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  {% if item.url %}<p class="small"><a href="{{ item.url }}">{{ item.source | default: item.url }}</a></p>{% endif %}
+  {% endfor %}
+</div>
