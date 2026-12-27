@@ -9,6 +9,7 @@ layout: default
     <p class="eyebrow">
       {% if page.url != root %}<a href="{{ root | relative_url }}">Wiki</a>{% endif %}
       {% if page.topic %}{% for a in site.data.areas %}{% if a.slug == page.topic %} / <a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% endif %}{% endfor %}{% endif %}
+      {% if page.parent %}{% assign pu = root | append: page.parent | append: '/' %}{% assign pp = site.pages | where: 'url', pu | first %} / <a href="{{ pu | relative_url }}">{{ pp.title }}</a>{% endif %}
     </p>
     {% include lang.html %}
   </div>

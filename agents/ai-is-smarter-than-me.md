@@ -1,6 +1,7 @@
 ---
 topic: agents
 ref: geohot-ai-is-smarter-than-me-2026
+parent: agents/coding-agents
 title: AI is Now Smarter than Me
 ---
 

@@ -1,8 +1,30 @@
 # The areas on the home page, in order. An area has its page at <slug>/ and its works in _data/topics/<slug>.yml.
-- { slug: pretrain, en: Pretrain, zh: 预训练 }
-- { slug: post-train, en: Post-Train, zh: 后训练 }
-- { slug: alignment, en: Alignment, zh: 对齐 }
-- { slug: agents, en: Agents, zh: Agent }
-- { slug: robotics, en: Robotics, zh: 机器人 }
-- { slug: infrastructure, en: Infrastructure, zh: 基础设施 }
-- { slug: quant, en: Quant, zh: 量化 }
+# pages: its subject pages in order, by path from the wiki's root; a page shared by several areas is listed under each.
+- slug: pretrain
+  en: Pretrain
+  zh: 预训练
+  pages: [pretrain/scale, pretrain/architecture, pretrain/diffusion-language-models]
+- slug: post-train
+  en: Post-Train
+  zh: 后训练
+  pages: [post-train/reinforcement-learning, post-train/distillation-and-lora, post-train/continual-learning]
+- slug: alignment
+  en: Alignment
+  zh: 对齐
+  pages: [alignment/training, alignment/interpretability]
+- slug: agents
+  en: Agents
+  zh: Agent
+  pages: [agents/coding-agents, agents/self-improvement, formal-verification, agents/working-with-agents, agents/memory, agents/general-ability]
+- slug: robotics
+  en: Robotics
+  zh: 机器人
+  pages: [robotics/vla, robotics/world-models, robotics/whole-body-motion, robotics/motion-data, robotics/simulators, robotics/reward-design]
+- slug: infrastructure
+  en: Infrastructure
+  zh: 基础设施
+  pages: [infrastructure/serving, infrastructure/faster-computation, infrastructure/accelerator-benchmarks, infrastructure/agents-writing-kernels, formal-verification, infrastructure/nondeterminism, infrastructure/fpga, infrastructure/compute-spending]
+- slug: quant
+  en: Quant
+  zh: 量化
+  pages: [quant/factors, quant/overfitting, quant/machine-learning, quant/portfolios, quant/market-microstructure, quant/forecasting]

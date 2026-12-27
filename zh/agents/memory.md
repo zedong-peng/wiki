@@ -16,6 +16,6 @@ title: 上下文和记忆
 
 哪种好还有争论。[Fidelity Before Structure][fidelity-before-structure-2026] 只换存法，其他都不变，存原文在 LoCoMo 上高 15.9 分。[MemoryTax][memorytax-2026] 在一段 LoCoMo 对话上发现，Mem0 只有配 GPT-4o-mini 时才比直接读全文强；换成 Claude Opus 5.5，让 agent 自己搜原文最准，花的钱还不到读全文的一半。
 
-把学到的东西直接写进权重，是[持续学习](../../post-train/)。
+把学到的东西直接写进权重，是[持续学习](../../post-train/continual-learning/)。
 
 {% include refs.md %}

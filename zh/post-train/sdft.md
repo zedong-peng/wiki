@@ -1,6 +1,7 @@
 ---
 topic: post-train
 ref: sdft-2026
+parent: post-train/continual-learning
 title: Self-Distillation Enables Continual Learning（SDFT）
 description: 用示范教模型时，让看过示范的同一个模型来当老师。新任务比普通微调学得好，旧能力也忘得少。
 ---

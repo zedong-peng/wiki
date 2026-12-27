@@ -4,15 +4,15 @@ areas: [agents]
 title: Self-improvement
 ---
 
-AI can improve the harness, the code around a model, and speed up the research behind the next model.
+AI can improve the [harness](../coding-agents/), the code around a model, and speed up the research behind the next model.
 
 ## Improving the harness
 
 [Meta-Harness][meta-harness] has an agent read the code, scores and logs of every earlier version and write a new one; on TerminalBench-2 the results beat the best human designs. [Darwin Gödel Machine][darwin-godel-machine-2025] changes its own code and keeps many versions to build on, going from 20% to 50% on SWE-bench. [Live-SWE-agent][live-swe-agent-2025] needs no training beforehand and writes its own tools while it fixes a bug ([notes](../live-swe-agent/)).
 
-[GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats reinforcement learning by 6% on average, with as few as one thirty-fifth of the attempts.
+[GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats [reinforcement learning](../../post-train/reinforcement-learning/) by 6% on average, with as few as one thirty-fifth of the attempts.
 
-The same loop is used on [GPU kernels](../../infrastructure/) and [robot rewards](../../robotics/).
+The same loop is used on [GPU kernels](../../infrastructure/agents-writing-kernels/) and [robot rewards](../../robotics/reward-design/).
 
 ## AI speeding up AI research
 
@@ -24,7 +24,7 @@ From August to October 2026, [METR][metr-ai-rd-acceleration-2026] worked with An
 
 [METR's time horizon][metr-time-horizon-2026] is the length of task, in human working time, that a model finishes half the time. It doubles about every 3.6 months. Claude Opus 5.5 and GPT-6 Astra are at about 39 and 40 hours, with wide intervals (12 to 1,253 hours for Opus 5.5) because the tasks are running out; METR has added a new suite of longer ones.
 
-OpenAI's chief scientist, [Jakub Pachocki][perplexity-intelligence-2026], proposes another yardstick: perplexity, how well a model predicts held-out text, which tracks [pretraining](../../pretrain/). On OpenAI's internal code, GPT-3.5 was at a log-perplexity of about 0.99, GPT-4 at about 0.91, and OpenAI's models are now below 0.8. He proposes that labs agree on limits, by perplexity and other measures, that they will not cross until their ability to understand and monitor AI behaviour reaches a concrete milestone, such as a successor to chain-of-thought monitors.
+OpenAI's chief scientist, [Jakub Pachocki][perplexity-intelligence-2026], proposes another yardstick: perplexity, how well a model predicts held-out text, which tracks [pretraining](../../pretrain/scale/). On OpenAI's internal code, GPT-3.5 was at a log-perplexity of about 0.99, GPT-4 at about 0.91, and OpenAI's models are now below 0.8. He proposes that labs agree on limits, by perplexity and other measures, that they will not cross until their ability to understand and monitor AI behaviour reaches a concrete milestone, such as a successor to chain-of-thought monitors.
 
 The investor [Elad Gil][gil-ai-10x-2027] predicts, without new measurements, that 2027 will be a 10X year. His reasons: capabilities grow on an exponential while understanding and adoption spread linearly, so the labs are about six months ahead of the rest of Bay Area AI, which is six months ahead of the rest of tech, which is a year or more ahead of everyone else; work is moving from one agent to swarms of agents, such as OpenAI's roughly 10,000 agents in parallel on Navier–Stokes; and a weak form of recursive self-improvement, each model doing more of the work of building the next, is already here. His 10X is not tied to any measure; METR's measurement above is a factor of about two.
 

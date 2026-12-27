@@ -16,6 +16,6 @@ There are two approaches. One organises first and stores the result: [Mem0][mem0
 
 Which is better is still argued. [Fidelity Before Structure][fidelity-before-structure-2026] changed only what is stored, and the original text scored 15.9 points higher on LoCoMo. [MemoryTax][memorytax-2026] found on one LoCoMo conversation that Mem0 beats reading the full history only with GPT-4o-mini; with Claude Opus 5.5, an agent that searches the original text itself is the most accurate, for less than half of what reading everything costs.
 
-Putting what was learned into the weights instead is [continual learning](../../post-train/).
+Putting what was learned into the weights instead is [continual learning](../../post-train/continual-learning/).
 
 {% include refs.md %}

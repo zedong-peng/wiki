@@ -13,6 +13,7 @@ layout: default
 {% assign works = site.data.topics[page.area] | sort: 'year' | reverse %}
 <div class="col prose">
   {{ content }}
+  {% for a in site.data.areas %}{% if a.slug == page.area %}{% include pages.html area=a %}{% endif %}{% endfor %}
   <details class="w-works">
     <summary>{% if zh %}全部 {{ works.size }} 篇{% else %}All {{ works.size }} works{% endif %}</summary>
     <ul>{% for w in works %}{% include row.html %}{% endfor %}</ul>

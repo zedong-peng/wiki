@@ -1,6 +1,7 @@
 ---
 topic: alignment
 ref: anthropic-training-interventions-2026
+parent: alignment/training
 title: Anthropic's alignment training interventions
 description: How Anthropic trains Claude, stage by stage, as of December 2026. Much of the fine-tuning data comes from earlier models' reinforcement learning, and a short final phase shapes behaviour.
 ---

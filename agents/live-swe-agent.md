@@ -1,6 +1,7 @@
 ---
 topic: agents
 ref: live-swe-agent-2025
+parent: agents/self-improvement
 title: Live-SWE-agent
 description: A coding agent that starts with only a shell and writes its own tools while it works on a bug. Strong models gain from this; weak ones can get much worse.
 ---

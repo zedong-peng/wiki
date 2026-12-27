@@ -1,6 +1,7 @@
 ---
 topic: post-train
 ref: when-cl-requires-learning-2026
+parent: post-train/continual-learning
 title: When Does Continual Learning Require Learning
 description: Runs eight ways of updating a model through the same sequence of changes. Which one works depends on what changed.
 ---

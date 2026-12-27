@@ -4,15 +4,15 @@ areas: [agents]
 title: 自我改进
 ---
 
-AI 可以改进模型外面那层代码（harness），也可以加快造下一代模型的研究。
+AI 可以改进模型外面那层代码（[harness](../coding-agents/)），也可以加快造下一代模型的研究。
 
 ## 改进 harness
 
 [Meta-Harness][meta-harness] 让 agent 读以前每个版本的代码、分数和运行记录，再写新版本，在 TerminalBench-2 上超过了最好的人工设计。[Darwin Gödel Machine][darwin-godel-machine-2025] 改自己的代码，把各种版本都留着继续改，SWE-bench 从 20% 升到 50%。[Live-SWE-agent][live-swe-agent-2025] 不用事先训练，一边修 bug 一边给自己写工具（[笔记](../live-swe-agent/)）。
 
-[GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比强化学习高 6%，尝试次数最少只要三十五分之一。
+[GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比[强化学习](../../post-train/reinforcement-learning/)高 6%，尝试次数最少只要三十五分之一。
 
-同样的循环也用在 [GPU kernel](../../infrastructure/) 和[机器人的奖励](../../robotics/)上。
+同样的循环也用在 [GPU kernel](../../infrastructure/agents-writing-kernels/) 和[机器人的奖励](../../robotics/reward-design/)上。
 
 ## AI 加速 AI 研究
 
@@ -24,7 +24,7 @@ AI 可以改进模型外面那层代码（harness），也可以加快造下一�
 
 [METR 的时间跨度][metr-time-horizon-2026] 指的是模型有一半把握做完的任务有多长，按人做要花的时间算。它大约每 3.6 个月翻一倍。Claude Opus 5.5 和 GPT-6 Astra 分别在 39 和 40 小时左右，但区间很宽（Opus 5.5 是 12 到 1253 小时），因为题快不够用了，METR 又加了一套更长的任务。
 
-OpenAI 首席科学家 [Jakub Pachocki][perplexity-intelligence-2026] 提出另一把尺子：困惑度，也就是模型预测没见过的文本有多准，它反映的是[预训练](../../pretrain/)的进展。在 OpenAI 内部代码上，GPT-3.5 的对数困惑度约 0.99，GPT-4 约 0.91，现在 OpenAI 的模型已经低于 0.8。他提议各家实验室按困惑度和其他指标约定一条线，在理解和监控 AI 行为的能力达到某个具体里程碑之前（比如做出思维链监控的下一代），谁都不越过。
+OpenAI 首席科学家 [Jakub Pachocki][perplexity-intelligence-2026] 提出另一把尺子：困惑度，也就是模型预测没见过的文本有多准，它反映的是[预训练](../../pretrain/scale/)的进展。在 OpenAI 内部代码上，GPT-3.5 的对数困惑度约 0.99，GPT-4 约 0.91，现在 OpenAI 的模型已经低于 0.8。他提议各家实验室按困惑度和其他指标约定一条线，在理解和监控 AI 行为的能力达到某个具体里程碑之前（比如做出思维链监控的下一代），谁都不越过。
 
 投资人 [Elad Gil][gil-ai-10x-2027] 没有拿新的测量，预测 2027 年会是 10 倍的一年。他的理由：能力按指数增长，理解和采用却是线性传播的，所以前沿实验室比湾区其他做 AI 的领先约半年，湾区 AI 比整个科技行业领先半年，科技行业又比其他人领先一年以上；工作正在从单个 agent 变成成群的 agent，比如 OpenAI 用了约一万个 agent 并行做 Navier–Stokes；弱形式的递归自我改进已经出现，每一代模型承担更多造下一代的工作。他说的 10 倍没有对应任何度量；上面 METR 测出来的是约两倍。
 

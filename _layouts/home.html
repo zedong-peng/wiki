@@ -10,13 +10,12 @@ layout: default
   </div>
   <h1>{{ site.title }}</h1>
 </header>
-<div class="col">
-  <ul class="w-areas">
+<div class="col prose">
+  <ul>
     {% for a in site.data.areas %}
-    <li><a href="{{ root | append: a.slug | append: '/' | relative_url }}">{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %} <span>{{ site.data.topics[a.slug].size }}</span></a></li>
+    <li><a href="{{ root | append: a.slug | append: '/' | relative_url }}"><strong>{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</strong></a>{% include pages.html area=a %}</li>
     {% endfor %}
-    {% assign sites = 0 %}{% for g in site.data.websites %}{% assign sites = sites | plus: g.sites.size %}{% endfor %}
-    <li><a href="{{ root | append: 'websites/' | relative_url }}">{% if zh %}网站{% else %}Websites{% endif %} <span>{{ sites }}</span></a></li>
-    <li><a href="{{ root | append: 'timeline/' | relative_url }}">{% if zh %}时间线{% else %}Timeline{% endif %} <span>{{ site.data.timeline.size }}</span></a></li>
+    <li><a href="{{ root | append: 'websites/' | relative_url }}"><strong>{% if zh %}网站{% else %}Websites{% endif %}</strong></a></li>
+    <li><a href="{{ root | append: 'timeline/' | relative_url }}"><strong>{% if zh %}时间线{% else %}Timeline{% endif %}</strong></a></li>
   </ul>
 </div>

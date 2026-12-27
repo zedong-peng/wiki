@@ -34,4 +34,15 @@ for data in sorted((here / "_data/topics").glob("*.yml")):
         for url in re.findall(r'^  url: "(.*)"$', data.read_text(), re.M):
             if f'href="{url}"' not in article:
                 print(f"not mentioned in {lang}{data.stem}: {url}")
+# Every page should be listed on the home page, and every link between pages should lead to one.
+for lang in ("", "zh/"):
+    home = out / lang / "index.html"
+    listed = {(home.parent / h).resolve() for h in re.findall(r'href="([^"#:]+)"', home.read_text())}
+    for page in out.rglob("*.html"):
+        if page.relative_to(out).as_posix().startswith("zh/") == bool(lang) and page != home and page.resolve() not in listed:
+            print(f"not on the {lang}home page: {page.relative_to(out)}")
+for page in out.rglob("*.html"):
+    for href in re.findall(r'href="([^"#:]+\.html)"', page.read_text()):
+        if not (page.parent / href).resolve().is_file():
+            print(f"broken link in {page.relative_to(out)}: {href}")
 print(out / "index.html")

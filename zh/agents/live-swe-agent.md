@@ -1,6 +1,7 @@
 ---
 topic: agents
 ref: live-swe-agent-2025
+parent: agents/self-improvement
 title: Live-SWE-agent
 description: 一个写代码的 agent，开始时只有命令行，修 bug 的过程中自己写工具。强模型用了会变好，弱模型可能差很多。
 ---
