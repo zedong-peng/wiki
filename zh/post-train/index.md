@@ -22,7 +22,7 @@ LoRA 不动原来的权重，只训一小组附加的参数。[LoRA Without Regr
 
 ## 持续学习
 
-模型上线以后，还能不能接着学？过去主要担心学了新的忘了旧的。[Lampinen][lampinen-real-problems-2026] 认为规模和预训练已经大大减轻了遗忘，真正缺的是越学越会学（[笔记](real-problems-of-continual-learning/)）。
+模型上线以后，还能不能接着学？（存在权重外面的记忆见 [Agent](../agents/memory/)。）过去主要担心学了新的忘了旧的。[Lampinen][lampinen-real-problems-2026] 认为规模和预训练已经大大减轻了遗忘，真正缺的是越学越会学（[笔记](real-problems-of-continual-learning/)）。
 
 在减少遗忘上，[RL's Razor][rls-razor-2025] 发现，新任务学得一样好时，强化学习比监督微调忘得少，因为它会选离原模型最近的解法。[SDFT][sdft-2026] 不需要奖励，让看过示范的同一个模型当老师，也能忘得少（[笔记](sdft/)）。
 

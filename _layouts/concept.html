@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% if page.lang contains 'zh' %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<header class="col page-head">
+  <div class="post-meta">
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a>{% for slug in page.areas %} {% if forloop.first %}/{% else %}·{% endif %} {% for a in site.data.areas %}{% if a.slug == slug %}<a href="{{ root | append: slug | append: '/' | relative_url }}">{% if page.lang contains 'zh' %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% endif %}{% endfor %}{% endfor %}</p>
+    {% include lang.html %}
+  </div>
+  <h1>{{ page.title }}</h1>
+</header>
+<div class="col prose">
+  {{ content }}
+</div>

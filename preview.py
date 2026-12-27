@@ -24,12 +24,13 @@ for page in out.rglob("*.html"):
     text = page.read_text()
     text = re.sub(r'(href|src)="/assets/(?:css|js)/', rf'\1="{up}home/', text)
     text = re.sub(r'href="/wiki/([^"#]*)', lambda m: f'href="{up}{m[1]}' + ("index.html" if not m[1] or m[1].endswith("/") else ""), text)
-    text = re.sub(r'href="((?:\.\./)?[\w-]+/)"', r'href="\1index.html"', text)
+    text = re.sub(r'href="((?:\.\./)*(?:[\w-]+/)+)"', r'href="\1index.html"', text)
     page.write_text(text)
-# Every work should be mentioned in its area's article, in both languages.
+# Every work should be mentioned in an article, in both languages. Notes pages (w-box) don't count.
+pages = {p.relative_to(out).as_posix(): p.read_text().split("<details")[0] for p in out.rglob("*.html")}
+articles = {lang: "".join(t for p, t in pages.items() if p.startswith("zh/") == bool(lang) and "w-box" not in t) for lang in ("", "zh/")}
 for data in sorted((here / "_data/topics").glob("*.yml")):
-    for lang in ("", "zh/"):
-        article = (out / lang / data.stem / "index.html").read_text().split("<details")[0]
+    for lang, article in articles.items():
         for url in re.findall(r'^  url: "(.*)"$', data.read_text(), re.M):
             if f'href="{url}"' not in article:
                 print(f"not mentioned in {lang}{data.stem}: {url}")

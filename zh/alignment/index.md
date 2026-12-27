@@ -8,7 +8,7 @@ title: 对齐
 
 ## 怎么训练
 
-[InstructGPT][instructgpt-2022] 先让人写示范教模型，再让人给几个回答排序，用排序做强化学习。结果 13 亿参数的 InstructGPT，比 1750 亿参数的 GPT-3 更受欢迎。
+[InstructGPT][instructgpt-2022] 先让人写示范教模型，再让人给几个回答排序，用排序做[强化学习](../post-train/)。结果 13 亿参数的 InstructGPT，比 1750 亿参数的 GPT-3 更受欢迎。
 
 [Constitutional AI][constitutional-ai-2022] 不再靠人去标哪些回答有害。人只写一份原则，模型照着批评、修改自己的回答，再由 AI 判断哪个更好。
 

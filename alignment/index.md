@@ -8,7 +8,7 @@ Alignment means getting a model to do what people intend, and to do no harm.
 
 ## Training
 
-[InstructGPT][instructgpt-2022] first learns from demonstrations written by people, then from people's rankings of its answers, through reinforcement learning. People preferred the 1.3-billion-parameter InstructGPT to the 175-billion-parameter GPT-3.
+[InstructGPT][instructgpt-2022] first learns from demonstrations written by people, then from people's rankings of its answers, through [reinforcement learning](../post-train/). People preferred the 1.3-billion-parameter InstructGPT to the 175-billion-parameter GPT-3.
 
 [Constitutional AI][constitutional-ai-2022] no longer needs people to label harmful answers. They write only a list of principles; the model criticises and revises its own answers by them, and an AI judges which answer is better.
 

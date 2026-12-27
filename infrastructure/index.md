@@ -8,7 +8,7 @@ How to run models faster and for less.
 
 ## Serving
 
-For every word it writes, a model uses results it has already computed. They are kept in the KV cache, which takes a lot of GPU memory. [vLLM][vllm-2023] manages it in pages, as an operating system does with memory, so almost nothing is wasted and throughput rises 2 to 4 times. [SGLang][sglang-2024] lets requests reuse the same cache, which suits programs that call a model again and again, such as agents. [DistServe][distserve-2024] puts reading the input and writing the output on different GPUs, so that they do not slow each other down.
+For every word it writes, a model uses results it has already computed. They are kept in the KV cache, which takes a lot of GPU memory. [vLLM][vllm-2023] manages it in pages, as an operating system does with memory, so almost nothing is wasted and throughput rises 2 to 4 times. [SGLang][sglang-2024] lets requests reuse the same cache, which suits programs that call a model again and again, such as [agents](../agents/). [DistServe][distserve-2024] puts reading the input and writing the output on different GPUs, so that they do not slow each other down.
 
 ## Faster computation
 
@@ -30,11 +30,7 @@ Speed on one kernel can mislead. [FastKernels][fastkernels-2026] scores kernels 
 
 ## Proving kernels correct
 
-Tests try some inputs; a proof covers all of them. [TensorLean][tensorlean-2026], from Columbia and CertiK, works on the compiled GPU code (PTX) of all 143 kernels in FlashAttention-2, 3 and 4, DeepGEMM and Liger Kernel. It checks that a kernel has no data races, that it finishes, and that its result is right within a floating-point tolerance. Compiled for different settings, the kernels make 2,078 instances; it proves 1,180 of them correct and finds 66 new bugs in the others. [TxVerify][txverify-2026], from the MLC community, has agents write Lean proofs for 13 kernels on NVIDIA's Blackwell GPUs: seven small prototypes and six production kernels, among them FlashAttention-4 and FlashMLA. The work led to fixes for three synchronization bugs. Its theorems name the floating-point operations they treat as exact, and list the assumptions that a person has to review.
-
-[TrainVerify][trainverify-2025] works a level above. It checks that a plan for splitting training across GPUs computes the same thing as the model on one device, for Llama 3 405B on up to 8,192 GPUs. It reasons over real numbers, so rounding is left out, and it checks the plan, not the software that carries it out.
-
-These proofs are about correctness, not speed. The nearest to a proof about speed is [Pico][pico-2026], an analysis whose method is proved sound in Rocq. For one warp, a group of threads that run in step, it bounds how many memory transactions and bank conflicts a CUDA kernel causes, which is not the same as its running time.
+Tests try some inputs; a proof covers all of them. [TensorLean][tensorlean-2026] and [TxVerify][txverify-2026] prove production GPU kernels correct, and turned up new bugs along the way. [TrainVerify][trainverify-2025] checks plans for splitting training across GPUs. These proofs are about correctness, not speed. See [Formal verification](../formal-verification/).
 
 ## Zedong's take: benchmarks to hill-climb
 

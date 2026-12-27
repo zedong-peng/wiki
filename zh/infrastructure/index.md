@@ -8,7 +8,7 @@ title: 基础设施
 
 ## 推理服务
 
-模型每写一个词，都要用到前面算过的结果。这些结果存在 KV 缓存里，很占显存。[vLLM][vllm-2023] 像操作系统管内存那样分页管理它，几乎不浪费，吞吐提升 2 到 4 倍。[SGLang][sglang-2024] 让不同请求重复使用同一份缓存，适合 agent 这种反复调用模型的程序。[DistServe][distserve-2024] 把读输入和写输出分到不同的 GPU，免得互相拖慢。
+模型每写一个词，都要用到前面算过的结果。这些结果存在 KV 缓存里，很占显存。[vLLM][vllm-2023] 像操作系统管内存那样分页管理它，几乎不浪费，吞吐提升 2 到 4 倍。[SGLang][sglang-2024] 让不同请求重复使用同一份缓存，适合 [agent](../agents/) 这种反复调用模型的程序。[DistServe][distserve-2024] 把读输入和写输出分到不同的 GPU，免得互相拖慢。
 
 ## 加速计算
 
@@ -30,11 +30,7 @@ title: 基础设施
 
 ## 证明 kernel 是对的
 
-测试只能试一些输入，证明管的是所有输入。哥伦比亚大学和 CertiK 的 [TensorLean][tensorlean-2026] 针对编译后的 GPU 代码（PTX），覆盖 FlashAttention-2、3、4，DeepGEMM 和 Liger Kernel 的全部 143 个 kernel，检查有没有数据竞争、会不会结束、结果是否在浮点误差允许的范围内。这些 kernel 按不同配置编译出 2078 个实例，它证明了 1180 个是对的，在其余的里面找到 66 个新 bug。MLC 社区的 [TxVerify][txverify-2026] 让 agent 给 NVIDIA Blackwell GPU 上的 13 个 kernel 写 Lean 证明：七个是小的原型，六个是生产环境用的，包括 FlashAttention-4 和 FlashMLA。过程中修掉了三个同步 bug。它的定理会写明哪些浮点运算被当作精确的，并列出需要人来审查的假设。
-
-[TrainVerify][trainverify-2025] 高一层：检查把训练拆到多张 GPU 上的方案，算出来的和单卡模型是不是一回事，最大验证到 8192 张 GPU 上的 Llama 3 405B。它按实数推理，不考虑舍入；检查的是方案，不是执行方案的软件。
-
-这些证明管的是对不对，不管快不快。最接近速度的是 [Pico][pico-2026]，它的分析方法在 Rocq 里证明过是可靠的，针对一个 warp（一组同步执行的线程），能给出一个 CUDA kernel 的内存事务数和 bank 冲突数的界，但这不等于运行时间。
+测试只能试一些输入，证明管的是所有输入。[TensorLean][tensorlean-2026] 和 [TxVerify][txverify-2026] 证明了生产环境用的 GPU kernel 是对的，过程中还找出了新 bug。[TrainVerify][trainverify-2025] 检查把训练拆到多张 GPU 上的方案。这些证明管的是对不对，不管快不快。见[形式化验证](../formal-verification/)。
 
 ## Zedong 的看法：拿基准来 hill climb
 
