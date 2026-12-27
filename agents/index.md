@@ -74,7 +74,7 @@ Which is better is still argued. [Fidelity Before Structure][fidelity-before-str
 
 ## Other
 
-For a model's general ability, there is the [Artificial Analysis index][artificial-analysis-evals-2026], which combines nine tests into one score, and [HLE][hle-2025], 2,500 hard questions written by experts in many subjects. [AA-Omniscience][aa-omniscience-2025] tests closed-book factual recall and hallucination across 6,000 questions in 42 topics, scoring from -100 to 100 by rewarding right answers, penalising wrong ones, and giving zero for abstaining. For end-to-end scientific research, [FrontierPhysics][frontierphysics-2026] collects 56 tasks from 42 physicists' own work across nine domains—requiring literature review, experiments and a manuscript, graded by deterministic verifiers and expert rubrics—and across 26 model setups none passed more than 46 of 168 rollouts.
+For a model's general ability, there is the [Artificial Analysis index][artificial-analysis-evals-2026], which combines nine tests into one score, and [HLE][hle-2025], 2,500 hard questions written by experts in many subjects. [AA-Omniscience][aa-omniscience-2025] tests factual recall and hallucination across 6,000 questions, rewarding right answers, penalising wrong ones and giving zero for abstaining. [FrontierPhysics][frontierphysics-2026] tests end-to-end physics research across 56 tasks from 42 physicists; across 26 model setups, none passed more than 46 of 168 rollouts.
 
 [Pluribus][pluribus-2019] is not a language model. It learned six-player poker by playing against five copies of itself, and beat elite professionals.
 

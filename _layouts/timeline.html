@@ -12,15 +12,10 @@ layout: default
 </header>
 <div class="col prose">
   {% for item in site.data.timeline %}
-  <h2 id="{{ item.id }}">{{ item.date }}{% if zh and item.title_zh %} · {{ item.title_zh }}{% elsif item.title_en %} · {{ item.title_en }}{% endif %}</h2>
-  {% if zh %}{{ item.zh | markdownify }}{% else %}{{ item.en | markdownify }}{% endif %}
-  {% if item.quote %}<blockquote><p>{{ item.quote | escape }}</p></blockquote>{% endif %}
-  {% if item.image %}
-  <figure>
-    <a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}"{% if item.width %} width="{{ item.width }}"{% endif %}{% if item.height %} height="{{ item.height }}"{% endif %} alt="{% if zh %}{{ item.alt_zh | default: item.title_zh | escape }}{% else %}{{ item.alt_en | default: item.title_en | escape }}{% endif %}"></a>
-    {% if item.caption_en or item.caption_zh %}<figcaption>{% if zh %}{{ item.caption_zh }}{% else %}{{ item.caption_en }}{% endif %}</figcaption>{% endif %}
-  </figure>
-  {% endif %}
-  {% if item.url %}<p class="small"><a href="{{ item.url }}">{{ item.source | default: item.url }}</a></p>{% endif %}
+  <h2 id="{{ item.id }}">{{ item.date }} · {% if zh %}{{ item.title_zh | default: item.title_en }}{% else %}{{ item.title_en }}{% endif %}</h2>
+  {% if zh and item.zh %}{{ item.zh | markdownify }}{% elsif item.en %}{{ item.en | markdownify }}{% endif %}
+  {% if item.quote %}<blockquote><p>{{ item.quote | escape }}{% if item.url %} — <a href="{{ item.url }}">{{ item.source | default: item.url }}</a>{% endif %}</p></blockquote>{% endif %}
+  {% if item.image %}<figure><a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}"{% if item.width %} width="{{ item.width }}"{% endif %}{% if item.height %} height="{{ item.height }}"{% endif %} alt="{% if zh %}{{ item.title_zh | default: item.title_en | escape }}{% else %}{{ item.title_en | escape }}{% endif %}"></a></figure>{% endif %}
+  {% if item.url and item.quote == nil %}<p class="small"><a href="{{ item.url }}">{{ item.source | default: item.url }}</a></p>{% endif %}
   {% endfor %}
 </div>

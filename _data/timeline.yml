@@ -1,23 +1,16 @@
-# The Timeline page, timeline/ and zh/timeline/: newest first, both languages in one file.
-# Each entry has id, date, title_en/title_zh, en/zh (Markdown), and optional quote, image (with width/height/caption_en/caption_zh), url, source.
+# The Timeline page, timeline/ and zh/timeline/: newest first.
 - id: t3-code-wrapped-2026
   date: "2026-12-26"
   title_en: T3 Code Wrapped 2026
   title_zh: T3 Code 2026 年度总结
-  en: Main model Opus 5.5 (49 days), up to 39 agents running at once (top 1%), 81 agent hours in a single day, 7,228 prompts (403 in one thread) and 71 active days.
-  zh: 主力模型 Opus 5.5（49 天），最高同时运行 39 个 agent（前 1%），单日最高 81 个 agent 小时，共 7,228 条提示（单线程最高 403 条），活跃 71 天。
   image: /assets/t3-code-wrapped-2026.png
   width: 2042
   height: 1568
-  alt_en: T3 Code Wrapped 2026 summary card showing Opus 5.5, 39 agents at once, 81 agent hours in one day, 7,228 prompts, and 71 active days.
-  alt_zh: T3 Code Wrapped 2026 总结卡片，显示 Opus 5.5、同时 39 个 agent、单日 81 agent 小时、7228 条提示和 71 个活跃日。
 
 - id: beni-galvani-resume-gap-2026
   date: "2026-11-11"
-  title_en: "Beni (@beniduboss) on the six-year resume gap"
-  title_zh: "Beni（@beniduboss）授权填补六年简历空白"
-  en: "Replying to @KinguOG's joke about explaining a six-year resume gap spent trading crypto, Beni offered everyone a real dissolved firm—Galvani Capital LLC—to put on their resume."
-  zh: "回复 @KinguOG“怎么解释简历上六年炒币空白期”的调侃，Beni 公开授权大家写自己 2019–2025 年在他已解散的公司 Galvani Capital LLC 做过实习生或量化分析师，并保证背调时帮大家夸到天上。"
+  title_en: Beni on the six-year resume gap
+  title_zh: Beni 谈简历六年空白期
   quote: "I authorize all of you to say that you worked for Beni industries, aka Galvani Capital LLC, at any point from 2019-2025 when I dissolved it. Say that you were either an intern or a quantitative analyst. In the off chance they actually reach out to me, trust me to tell them all about how exceptional you were and how lucky they'd be to have you."
   url: https://x.com/beniduboss
-  source: "@beniduboss on X"
+  source: "@beniduboss"
