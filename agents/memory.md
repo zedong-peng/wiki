@@ -6,17 +6,16 @@ title: Context and memory
 
 ## Context
 
-Long tasks do not fit in the context window. [Recursive Language Models][rlm-2026] keep the long text outside and let the model search it with code and call itself on parts of it, so the input can be up to a hundred times longer than the window. [Context Language Models][context-lm-2026] treat the context as a file, and the model decides what to keep and what to delete.
+Long tasks do not fit in the context window. [Recursive Language Models][rlm-2026] keep the long text outside and let the model search it with code. [Context Language Models][context-lm-2026] let the model decide what to keep and what to delete.
 
 ## Memory
 
-How does an agent remember what was said long ago? The usual tests are [LoCoMo][locomo-2024] and [LongMemEval][longmemeval-2025]: a very long chat history, and questions about its details.
+There are two ways to remember what was said long ago, usually tested on [LoCoMo][locomo-2024] and [LongMemEval][longmemeval-2025]:
 
-There are two approaches. One organises first and stores the result: [Mem0][mem0-2025] extracts the key points of a conversation, [Zep][zep-2025] builds a knowledge graph with times, and [Hindsight][hindsight-2025] stores facts, experiences and beliefs separately. The other keeps the original text and searches it when needed: [HippoRAG][hipporag-2024] retrieves through a graph, and [zg][zvec-grep-2026] lets the agent search by keyword or by meaning.
+- **Organise first, then store.** [Mem0][mem0-2025] keeps key points, [Zep][zep-2025] a knowledge graph with times, and [Hindsight][hindsight-2025] facts, experiences and beliefs separately.
+- **Keep the original and search it.** [HippoRAG][hipporag-2024] searches through a graph; [zg][zvec-grep-2026] lets the agent search by keyword or meaning.
 
-Which is better is still argued. [Fidelity Before Structure][fidelity-before-structure-2026] changed only what is stored, and the original text scored 15.9 points higher on LoCoMo. [MemoryTax][memorytax-2026] found on one LoCoMo conversation that Mem0 beats reading the full history only with GPT-4o-mini; with Claude Opus 5.5, an agent that searches the original text itself is the most accurate, for less than half of what reading everything costs.
-
-Claude Code also searches the original: it [dropped its vector database for finding code][cherny-lesse-interview-2026], and its memory is plain text files ([notes](../cherny-lesse-interview/)). [Anthropic's guide][anthropic-context-engineering-2025] is milder: a mix of searching and fetching beforehand may suit material that changes little, such as legal or finance work.
+Recent evidence favours keeping the original, at least with strong models. It [scored 15.9 points higher][fidelity-before-structure-2026] on LoCoMo when only the storage changed. In [a small test][memorytax-2026] with Claude Opus 5.5, searching the original was the most accurate, at less than half the cost of reading everything. Claude Code [works this way too][cherny-lesse-interview-2026], with text files and no vector database ([notes](../cherny-lesse-interview/)). For material that changes little, such as legal work, [Anthropic suggests][anthropic-context-engineering-2025] that a mix of searching and fetching beforehand may suit better.
 
 Putting what was learned into the weights instead is [continual learning](../../post-train/continual-learning/).
 

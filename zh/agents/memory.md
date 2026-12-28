@@ -6,17 +6,16 @@ title: 上下文和记忆
 
 ## 上下文
 
-任务一长，内容就装不下。[Recursive Language Models][rlm-2026] 把长文本放在外面，让模型写代码去翻，再调用自己处理其中一段，输入最多可以比上下文窗口长一百倍。[Context Language Models][context-lm-2026] 把上下文当成一个文件，留什么、删什么由模型自己决定。
+任务一长，内容就装不下。[Recursive Language Models][rlm-2026] 把长文本放在外面，让模型写代码去翻。[Context Language Models][context-lm-2026] 让模型自己决定留什么、删什么。
 
 ## 记忆
 
-聊得太久，agent 怎么记住以前的事？常用的考题是 [LoCoMo][locomo-2024] 和 [LongMemEval][longmemeval-2025]：给一段很长的聊天记录，问里面的细节。
+要记住很久以前说过的话，有两种做法，常用 [LoCoMo][locomo-2024] 和 [LongMemEval][longmemeval-2025] 来考：
 
-做法有两种。一种是先整理再存：[Mem0][mem0-2025] 从对话里抽出要点，[Zep][zep-2025] 存成带时间的知识图谱，[Hindsight][hindsight-2025] 把事实、经历和看法分开存。另一种是留着原文，用的时候再找：[HippoRAG][hipporag-2024] 靠图谱检索，[zg][zvec-grep-2026] 让 agent 自己按关键词或意思搜。
+- **先整理再存。** [Mem0][mem0-2025] 存要点，[Zep][zep-2025] 存成带时间的知识图谱，[Hindsight][hindsight-2025] 把事实、经历和看法分开存。
+- **留着原文，用时再找。** [HippoRAG][hipporag-2024] 靠图谱检索，[zg][zvec-grep-2026] 让 agent 按关键词或意思搜。
 
-哪种好还有争论。[Fidelity Before Structure][fidelity-before-structure-2026] 只换存法，其他都不变，存原文在 LoCoMo 上高 15.9 分。[MemoryTax][memorytax-2026] 在一段 LoCoMo 对话上发现，Mem0 只有配 GPT-4o-mini 时才比直接读全文强；换成 Claude Opus 5.5，让 agent 自己搜原文最准，花的钱还不到读全文的一半。
-
-Claude Code 也是直接搜原文：找代码[不再用向量数据库][cherny-lesse-interview-2026]，记忆就是纯文本文件（[笔记](../cherny-lesse-interview/)）。[Anthropic 的指南][anthropic-context-engineering-2025]说得缓和一些：法律、金融这类变化少的材料，可能更适合一边搜、一边事先取好一部分。
+最近的证据偏向留着原文，至少模型够强时是这样。只换存法时，存原文在 LoCoMo 上[高 15.9 分][fidelity-before-structure-2026]。在一个用 Claude Opus 5.5 的[小测试][memorytax-2026]里，搜原文最准，花的钱还不到读全文的一半。Claude Code [也是这么做的][cherny-lesse-interview-2026]，用文本文件，不用向量数据库（[笔记](../cherny-lesse-interview/)）。法律这类变化少的材料，[Anthropic 认为][anthropic-context-engineering-2025]可能更适合一边搜、一边事先取好一部分。
 
 把学到的东西直接写进权重，是[持续学习](../../post-train/continual-learning/)。
 
