@@ -19,6 +19,23 @@
   year: 2025
   venue: "Thinking Machines (blog)"
   url: "https://thinkingmachines.ai/blog/lora/"
+- id: "engram-lora-size-2026"
+  page: post-train/lora-size
+  title: "Predicting LoRA size for any dataset"
+  authors: ["Engram"]
+  year: 2026
+  venue: "Engram (blog)"
+  url: "https://engram.com/blog/lora-size"
+  kind: "blog"
+  date: "2026-11-24"
+  bib: |
+    @misc{engram2026loramemorize,
+      author = {{Engram}},
+      title = {Predicting LoRA size for any dataset},
+      year = {2026},
+      howpublished = {Engram blog},
+      url = {https://engram.com/blog/lora-size}
+    }
 - id: "on-policy-distillation-2025"
   title: "On-Policy Distillation"
   authors: ["Kevin Lu", "Thinking Machines Lab"]
