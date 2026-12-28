@@ -16,7 +16,7 @@ title: 上下文和记忆
 
 哪种好还有争论。[Fidelity Before Structure][fidelity-before-structure-2026] 只换存法，其他都不变，存原文在 LoCoMo 上高 15.9 分。[MemoryTax][memorytax-2026] 在一段 LoCoMo 对话上发现，Mem0 只有配 GPT-4o-mini 时才比直接读全文强；换成 Claude Opus 5.5，让 agent 自己搜原文最准，花的钱还不到读全文的一半。
 
-Claude Code 也是直接搜原文。[作者 Boris Cherny 说][cherny-lesse-interview-2026]，它以前用向量数据库找代码，后来不用了；现在的记忆就是纯文本文件，由模型自己写、自己搜（[笔记](../cherny-lesse-interview/)）。这是在代码上的经验，没有给数字。[Anthropic 的指南][anthropic-context-engineering-2025]说，用的时候再搜，不会碰上过期的索引，但事先取一部分更快；法律、金融这类变化少的材料，可能更适合两种混着用。
+Claude Code 也是直接搜原文：找代码[不再用向量数据库][cherny-lesse-interview-2026]，记忆就是纯文本文件（[笔记](../cherny-lesse-interview/)）。[Anthropic 的指南][anthropic-context-engineering-2025]说得缓和一些：法律、金融这类变化少的材料，可能更适合一边搜、一边事先取好一部分。
 
 把学到的东西直接写进权重，是[持续学习](../../post-train/continual-learning/)。
 

@@ -16,16 +16,17 @@ The same loop is used on [GPU kernels](../../infrastructure/agents-writing-kerne
 
 ## AI speeding up AI research
 
-The same question at the scale of a whole lab: is AI making AI research faster? Measuring it needs a scale that outlasts any one benchmark, since benchmarks saturate within months. The [Epoch Capabilities Index][eci-2025] stitches dozens of benchmarks together and puts every model on one scale, with Claude 3.5 Sonnet at 130 and GPT-5 at 150. Anthropic and OpenAI each keep a version that adds their internal benchmarks.
+By METR's measurement, Anthropic now improves its models on well-specified tasks about twice as fast as before, mostly because of AI. AI cannot yet do the most important parts of training on its own.
 
-From August to October 2026, [METR][metr-ai-rd-acceleration-2026] worked with Anthropic's internal data. On Anthropic's version of the index, the benchmark scores of its models have grown 1.9 times as fast since October 2025 as before (95% interval 1.5 to 2.8): about two years of the earlier progress in one. METR's overall judgment is that Anthropic is improving its models on well-specified tasks about twice as fast as from March 2024 to October 2025, perhaps 80% of the speed-up because of AI. AI cannot yet make highly significant contributions to the most important parts of training on its own.
+- **Measured from outside.** [METR][metr-ai-rd-acceleration-2026] studied Anthropic's internal data in autumn 2026. It puts progress at about twice the rate before October 2025, with perhaps 80% of the speed-up due to AI.
+- **Measured from inside.** [OpenAI][openai-research-acceleration-2026] says its agents' success on research tasks of 2 to 4 hours doubled in seven months, to 46%. They are good at watching training runs and weak at writing inference code.
 
-[OpenAI's report][openai-research-acceleration-2026] shows the same from inside. From March to October 2026, its agents' success without human help on research tasks that take a person 2 to 4 hours rose from 23% to 46%. The gain is jagged: 79% for monitoring training runs, 25% for writing inference and serving code. On OpenAI's version of the index, its best model rose about 9 points in 2025 and another 22 in 2026.
+Benchmarks fill up within months, so the choice of scale matters:
 
-[METR's time horizon][metr-time-horizon-2026] is the length of task, in human working time, that a model finishes half the time. It doubles about every 3.6 months. Claude Opus 5.5 and GPT-6 Astra are at about 39 and 40 hours, with wide intervals (12 to 1,253 hours for Opus 5.5) because the tasks are running out; METR has added a new suite of longer ones.
+- The [Epoch Capabilities Index][eci-2025] joins dozens of benchmarks into one scale.
+- [METR's time horizon][metr-time-horizon-2026] is the length of task a model finishes half the time. It doubles about every 3.6 months, but is now very uncertain because the tasks are running out.
+- [Perplexity][perplexity-intelligence-2026], how well a model predicts unseen text, is the proposal of OpenAI's Jakub Pachocki, who wants labs to agree on limits based partly on it.
 
-OpenAI's chief scientist, [Jakub Pachocki][perplexity-intelligence-2026], proposes another yardstick: perplexity, how well a model predicts held-out text, which tracks [pretraining](../../pretrain/scale/). On OpenAI's internal code, GPT-3.5 was at a log-perplexity of about 0.99, GPT-4 at about 0.91, and OpenAI's models are now below 0.8. He proposes that labs agree on limits, by perplexity and other measures, that they will not cross until their ability to understand and monitor AI behaviour reaches a concrete milestone, such as a successor to chain-of-thought monitors.
-
-The investor [Elad Gil][gil-ai-10x-2027] predicts, without new measurements, that 2027 will be a 10X year. His reasons: capabilities grow on an exponential while understanding and adoption spread linearly, so the labs are about six months ahead of the rest of Bay Area AI, which is six months ahead of the rest of tech, which is a year or more ahead of everyone else; work is moving from one agent to swarms of agents, such as OpenAI's roughly 10,000 agents in parallel on Navier–Stokes; and a weak form of recursive self-improvement, each model doing more of the work of building the next, is already here. His 10X is not tied to any measure; METR's measurement above is a factor of about two.
+The investor [Elad Gil][gil-ai-10x-2027] predicts a "10X year" in 2027, without a measurement behind the number.
 
 {% include refs.md %}

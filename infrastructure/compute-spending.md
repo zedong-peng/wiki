@@ -4,10 +4,10 @@ areas: [infrastructure]
 title: Spending on compute
 ---
 
-[Anthropic's prospectus][anthropic-prospectus-2026] for its November 2026 IPO shows what compute costs at a frontier lab. In the first nine months of 2026, revenue was $33.2 billion, and compute and infrastructure, at $18.8 billion, was the largest expense. Serving customers is the smaller part. Cost of revenue, nearly all of it compute for customer workloads, was $4.8 billion. Research and development, which covers the compute for training, research and [Claude's use inside the company](../../agents/working-with-agents/) as well as staff, was $19.2 billion. In the third quarter, revenue grew 1,127% from a year earlier and compute spending 382%. The models run on four kinds of chips: AWS Trainium, Google TPUs, NVIDIA GPUs and AMD GPUs.
+At Anthropic, compute is the largest expense, and research takes more of the money than serving customers. In the first nine months of 2026, it [had revenue][anthropic-prospectus-2026] of $33.2 billion and spent $18.8 billion on compute and infrastructure. Cost of revenue, nearly all of it compute for customers, was $4.8 billion; research and development, including staff and [Claude's use inside the company](../../agents/working-with-agents/), was $19.2 billion.
 
-Its [IPO fact sheet][anthropic-ipo-factsheet-2026] reports compute efficiency (revenue divided by compute cost) rising from 0.40x in Q1 2025 to 2.08x in Q2 2026 and 1.72x in Q3 2026, October run-rate revenue of about $81 billion, roughly $900 billion in compute commitments, and over 90% of September 2026 codebase contributions written by Claude.
+Revenue has outgrown the compute bill: by [its own figures][anthropic-ipo-factsheet-2026], each dollar of compute brought in $0.40 in early 2025 and $1.72 in the third quarter of 2026, though that was down from $2.08 the quarter before.
 
-A [Shixiang Tech roundtable][shixiang-2026-roundtable] argues that the model business itself is weak: customers switch freely to the strongest model, OpenAI and Anthropic together added about $30 billion in ARR per quarter in Q2 and Q3 while cutting prices repeatedly, and marginal compute cost plus a six-month model shelf life make the economics look more like manufacturing than software.
+A [Shixiang Tech roundtable][shixiang-2026-roundtable] still thinks the business is weak. Customers switch to whichever model is strongest, and a model stays competitive for about six months, so the economics look more like manufacturing than software.
 
 {% include refs.md %}

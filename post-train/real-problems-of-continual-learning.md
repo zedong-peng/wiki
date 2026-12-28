@@ -6,23 +6,13 @@ title: What are the real problems of continual learning?
 description: Andrew Lampinen argues that forgetting is no longer the main obstacle. What models lack is learning that builds on itself.
 ---
 
-## The argument
+For decades, continual learning meant fighting forgetting. Lampinen argues that scale and pretraining have greatly reduced that problem: if large models forgot as badly as small ones, training them in stages would not work.
 
-Continual learning is the ability to keep improving over a lifetime. For decades the field worked mainly on catastrophic forgetting, where learning a new task ruins an old one, and more recently on loss of plasticity, where earlier learning makes later learning harder.
+What is missing is **learning that builds on itself**. A mathematician who knows hundreds of concepts picks up the next one faster. Language models have trained on far more tasks and still do not learn a new field that efficiently.
 
-Lampinen thinks scale and pretraining have greatly reduced both, though not removed them. Large models go through pretraining, fine-tuning and reinforcement learning on very different data. If they forgot as badly as small networks do, that pipeline would not work.
+He sees two ways forward and does not choose:
 
-The weak point is **positive transfer**. A mathematician who has learned hundreds of concepts picks up the next one faster, and may understand the old ones better for it. Language models have trained on a huge number of tasks and still do not learn a new field as efficiently or reliably as that should allow. They can often learn a task within a context, but there is no general recipe for carrying it beyond.
+1. **Combine what exists**: the model takes notes, looks things up and distills the useful parts into its weights, as [SDFT](../sdft/) and similar work attempt.
+2. **Remove the boundary** between learning in context and learning in weights.
 
-## Two ways forward
-
-1. **Combine what exists.** Let the model write notes, look things up and distill the useful parts back into its weights. The obstacle may be mostly practical, such as the cost of updating weights often or separately for each user.
-2. **Remove the boundary.** Today, learning in context and learning in weights are two separate systems. In brains, learning systems overlap across timescales. Something similar may be needed.
-
-He does not say which is right.
-
-## How to read it
-
-This is an opinion piece with links to research, not a study. In a footnote he adds that continual learning may not be necessary for any particular goal, since models have already reached new results without it.
-
-The first route is close to what [SDFT](../sdft/) and similar work attempt.
+This is an opinion piece, not a study.
