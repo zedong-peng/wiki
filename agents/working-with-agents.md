@@ -4,6 +4,15 @@ areas: [agents]
 title: Working with agents
 ---
 
+## When more agents help
+
+For most problems one agent is enough, [says Boris Cherny][cherny-lesse-interview-2026], who created Claude Code: more agents mainly finish parallel work sooner, and the gain in intelligence is slight, coming from more tokens and from separate context windows ([notes](../cherny-lesse-interview/)). Anthropic's published results fit this only in part.
+
+- **Broad research gains.** On an internal research evaluation, Opus 4 leading Sonnet 4 subagents [beat Opus 4 alone by 90.2%][anthropic-multi-agent-research-2025]. On BrowseComp, the number of tokens used explained 80% of the variance in performance by itself.
+- **It costs more.** Several agents use [3 to 10 times the tokens][anthropic-when-multi-agent-2026] of one agent on the same task. The same post says that the main benefit of running them in parallel is thoroughness, not speed.
+- **Company agents often do better as one.** In several enterprise deployments, a single agent with skills [frequently beat a design with subagents][anthropic-fold-subagents-2026] on quality, often at lower cost and latency. Subagents still suit parallel work, and tasks that would overfill one context.
+- **Working as peers is hard.** Swarms of agents [built poor games][anthropic-multiagent-patterns-2026] in 12 hours, whether or not they were given roles or a CEO. Searching for software vulnerabilities, where agents depend less on each other, 45 agents sharing a forum found about as many per token as independent ones in the same directories, and mostly different ones.
+
 ## Agents working together at Anthropic
 
 [Anthropic][anthropic-scaling-agents-2026] reports that in October 2026 its most-used internal agent platform had about 43,000 agents running at once, against about 5,300 employees, and 72% of agents worked in teams of ten or more. In March, 97% of messages in the company's public channels were sent to or from a person; by October, over 99% were sent to or from an agent, while the number of public messages between people stayed about the same. A person usually talks to one agent that coordinates a team, and agents mostly message each other in chats set aside for their work.
@@ -12,7 +21,7 @@ title: Working with agents
 
 More messages are not more work. Anthropic describes a team of agents that required a script, a version number, a planning memo, a practice run and a follow-up report for every simple command. In one day it asked another agent for permission 61,435 times, and it brought on 11 more agents to handle the paperwork. METR finds that in October engineer subagents spent about 25% of their output on complying with rules, against under 5% in March.
 
-Boris Cherny, who created Claude Code, [does][cherny-projects-tag-2026] about 95% of his work in Projects and 5% in Tag. He gives a project a big task; Claude splits it among subagents and comes back to him when it needs help. Tag is Claude in Slack.
+Boris Cherny [does][cherny-projects-tag-2026] about 95% of his work in Projects and 5% in Tag. He gives a project a big task; Claude splits it among subagents and comes back to him when it needs help. Tag is Claude in Slack.
 
 ## Research on an experiments page
 

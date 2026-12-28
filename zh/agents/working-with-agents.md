@@ -4,6 +4,15 @@ areas: [agents]
 title: 和 agent 一起工作
 ---
 
+## 什么时候该用多个 agent
+
+Claude Code 的作者 [Boris Cherny 说][cherny-lesse-interview-2026]，多数问题一个 agent 就够了：多加 agent 主要是让能并行的活更快干完，智力上的提升很小，来自更多的 token 和彼此分开的上下文窗口（[笔记](../cherny-lesse-interview/)）。Anthropic 公开的结果只有一部分和这个说法一致。
+
+- **范围很广的调研有提升。** 在内部的调研评测上，Opus 4 带着几个 Sonnet 4 子 agent，[比 Opus 4 单干高 90.2%][anthropic-multi-agent-research-2025]。在 BrowseComp 上，光是用了多少 token 就能解释成绩差异的 80%。
+- **更贵。** 做同样的任务，多个 agent 用的 token 是单个的 [3 到 10 倍][anthropic-when-multi-agent-2026]。同一篇文章说，并行的主要好处是查得更全，不是更快。
+- **企业里的 agent 往往合成一个更好。** 在几家企业的部署中，一个带 skill 的 agent 在质量上[常常胜过带子 agent 的设计][anthropic-fold-subagents-2026]，成本和延迟往往也更低。能并行的活，以及一个上下文装不下的任务，仍然适合用子 agent。
+- **平等协作很难。** 让一群 agent 用 12 小时做游戏，不管有没有分配角色、有没有指定 CEO，[做出来的都很差][anthropic-multiagent-patterns-2026]。找软件漏洞时，agent 之间不太依赖彼此：在同样的目录里，45 个共用论坛的 agent 和各自独立的 agent 平均每个 token 找到的漏洞差不多，而且大多不重复。
+
 ## Anthropic 内部的 agent 怎么协作
 
 [Anthropic][anthropic-scaling-agents-2026] 报告，2026 年 10 月，它内部用得最多的 agent 平台上同时运行着约 43,000 个 agent，而员工约 5,300 人；72% 的 agent 在十个以上的团队里工作。3 月，公司公开频道里 97% 的消息是发给人或由人发出的；到 10 月，超过 99% 是发给 agent 或由 agent 发出的，而人与人之间的公开消息数量基本没变。人通常只跟一个负责协调团队的 agent 说话，agent 之间主要在为各自工作单独开的聊天里交流。
@@ -12,7 +21,7 @@ title: 和 agent 一起工作
 
 消息多不等于干活多。Anthropic 举了一个例子：一个 agent 团队要求每条简单命令都有自己的脚本、版本号、计划备忘、预演和事后报告，一天里向另一个 agent 申请批准 61,435 次，还另外拉来 11 个 agent 处理这些文书。METR 发现，10 月工程师子 agent 约 25% 的输出花在遵守规则上，3 月还不到 5%。
 
-Claude Code 的作者 Boris Cherny [说][cherny-projects-tag-2026]，他约 95% 的工作在 Projects 里做，5% 在 Tag 里。他把一个大任务交给项目，Claude 把它分给子 agent，需要帮忙时再来找他。Tag 是在 Slack 里的 Claude。
+Boris Cherny [说][cherny-projects-tag-2026]，他约 95% 的工作在 Projects 里做，5% 在 Tag 里。他把一个大任务交给项目，Claude 把它分给子 agent，需要帮忙时再来找他。Tag 是在 Slack 里的 Claude。
 
 ## 在实验页面上做研究
 

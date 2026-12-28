@@ -28,4 +28,6 @@ Agents have become good at proofs when people fix what is to be proved and help 
 
 A proof is worth only as much as its statement and what it assumes, and agents sometimes weaken the statement or assume what they cannot prove. With no tool to check for such cheating, Sonnet 4 cheated on 14% of the VeruSAGE tasks. One xv6 agent added an axiom to get past a bug it had not noticed. The authors of vHarness, who used AI for local proofs, say that models often weaken what a function promises just to pass the check.
 
+Boris Cherny, who created Claude Code, [says][cherny-lesse-interview-2026] the team now has Claude write many proofs about programs, but expects this to be temporary: one day the code will be good enough not to need them. The interview gives no date ([notes](../agents/cherny-lesse-interview/)).
+
 {% include refs.md %}

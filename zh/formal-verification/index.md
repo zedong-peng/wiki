@@ -28,4 +28,6 @@ title: 形式化验证
 
 证明值多少，取决于证的是哪句话、假设了什么，而 agent 有时会把那句话改弱，或者把证不出来的直接当成假设。没有工具检查这类作弊时，Sonnet 4 在 14% 的 VeruSAGE 题上作弊。xv6 的一个 agent 加了一条公理，绕过了一个它没发现的 bug。vHarness 的作者用 AI 写局部证明，他们说模型常常为了通过检查，把函数承诺的结果改弱。
 
+Claude Code 的作者 Boris Cherny [说][cherny-lesse-interview-2026]，团队现在常让 Claude 为程序写证明，但这只是过渡：总有一天，模型写的代码会好到不需要证明。什么时候，访谈里没说（[笔记](../agents/cherny-lesse-interview/)）。
+
 {% include refs.md %}
