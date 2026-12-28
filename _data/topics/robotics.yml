@@ -181,3 +181,27 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.04364}
     }
+- id: "acp-2025"
+  title: "Adaptive Compliance Policy: Learning Approximate Compliance for Diffusion Guided Control"
+  aka: "ACP"
+  authors: ["Yifan Hou", "Zeyi Liu", "Cheng Chi", "Eric Cousineau", "Naveen Kuppuswamy", "Siyuan Feng", "Benjamin Burchfiel", "Shuran Song"]
+  year: 2025
+  venue: "ICRA 2025"
+  url: "https://arxiv.org/abs/2410.09309"
+  code: "https://github.com/yifan-hou/adaptive_compliance_policy"
+- id: "umi-ft-2026"
+  title: "In-the-Wild Compliant Manipulation with UMI-FT"
+  aka: "UMI-FT"
+  authors: ["Hojung Choi", "Yifan Hou", "Chuer Pan", "Seongheon Hong", "Austin Patel", "Xiaomeng Xu", "Mark R. Cutkosky", "Shuran Song"]
+  year: 2026
+  venue: "ICRA 2026"
+  url: "https://arxiv.org/abs/2601.09988"
+  code: "https://github.com/real-stanford/UMI-FT"
+- id: "cr-dagger-2025"
+  title: "Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation with Human Corrections"
+  aka: "CR-DAgger"
+  authors: ["Xiaomeng Xu", "Yifan Hou", "Chendong Xin", "Zeyi Liu", "Shuran Song"]
+  year: 2025
+  venue: "NeurIPS 2025"
+  url: "https://arxiv.org/abs/2506.16685"
+  code: "https://github.com/yifan-hou/cr-dagger"

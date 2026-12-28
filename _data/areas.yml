@@ -19,7 +19,7 @@
 - slug: robotics
   en: Robotics
   zh: 机器人
-  pages: [robotics/vla, robotics/world-models, robotics/whole-body-motion, robotics/motion-data, robotics/simulators, robotics/reward-design]
+  pages: [robotics/vla, robotics/world-models, robotics/whole-body-motion, robotics/motion-data, robotics/simulators, robotics/reward-design, robotics/touch-and-force]
 - slug: infrastructure
   en: Infrastructure
   zh: 基础设施
