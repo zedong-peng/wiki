@@ -5,16 +5,23 @@ layout: default
 {% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
 <header class="col page-head">
   <div class="post-meta">
-    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a> &gt; {{ page.title }}</p>
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a> &gt; {{ page.title }} · <a href="{{ '/timeline/feed.xml' | relative_url }}">RSS</a></p>
     {% include lang.html %}
   </div>
 </header>
 <div class="col prose">
   {% for item in site.data.timeline %}
-  <h2 id="{{ item.id }}">{{ item.date }} · {% if zh %}{{ item.title_zh | default: item.title_en }}{% else %}{{ item.title_en }}{% endif %}</h2>
-  {% if zh and item.zh %}{{ item.zh | markdownify }}{% elsif item.en %}{{ item.en | markdownify }}{% endif %}
-  {% if item.quote %}<blockquote><p>{{ item.quote | escape }}{% if item.url %} — <a href="{{ item.url }}">{{ item.source | default: item.url }}</a>{% endif %}</p></blockquote>{% endif %}
-  {% if item.image %}<figure><a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}"{% if item.width %} width="{{ item.width }}"{% endif %}{% if item.height %} height="{{ item.height }}"{% endif %} alt="{% if zh %}{{ item.title_zh | default: item.title_en | escape }}{% else %}{{ item.title_en | escape }}{% endif %}"></a></figure>{% endif %}
-  {% if item.url and item.quote == nil %}<p class="small"><a href="{{ item.url }}">{{ item.source | default: item.url }}</a></p>{% endif %}
+  <section class="t-item" id="{{ item.id }}">
+    <p class="eyebrow"><a href="#{{ item.id }}">{{ item.date }}</a></p>
+    {% if zh and item.zh %}{{ item.zh | markdownify }}{% elsif item.en %}{{ item.en | markdownify }}{% endif %}
+    {% if item.quote %}<blockquote><p>{{ item.quote | escape }}{% if item.url %} — <a href="{{ item.url }}">{{ item.source | default: item.url }}</a>{% endif %}</p></blockquote>{% endif %}
+    {% if item.image %}<figure><a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}"{% if item.width %} width="{{ item.width }}"{% endif %}{% if item.height %} height="{{ item.height }}"{% endif %} alt="{% if zh %}{{ item.alt_zh | default: item.zh | default: item.alt_en | default: item.en | strip_html | escape }}{% else %}{{ item.alt_en | default: item.en | strip_html | escape }}{% endif %}"></a></figure>{% endif %}
+    {% if item.url and item.quote == nil %}<p class="small"><a href="{{ item.url }}">{{ item.source | default: item.url }}</a></p>{% endif %}
+  </section>
   {% endfor %}
+</div>
+<div class="col">
+  <section class="comments" id="giscus_thread" data-term="wiki/timeline/">
+    <script defer src="/assets/js/giscus-setup.js"></script>
+  </section>
 </div>

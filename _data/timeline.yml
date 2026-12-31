@@ -1,16 +1,14 @@
-# The Timeline page, timeline/ and zh/timeline/: newest first.
+# The Timeline page, timeline/ and zh/timeline/: newest first, short untitled entries by Zedong.
 - id: t3-code-wrapped-2026
   date: "2026-12-26"
-  title_en: T3 Code Wrapped 2026
-  title_zh: T3 Code 2026 年度总结
+  en: T3 Code Wrapped 2026.
+  zh: T3 Code 2026 年度总结。
   image: /assets/t3-code-wrapped-2026.png
-  width: 2042
-  height: 1568
+  width: 2000
+  height: 1220
 
 - id: beni-galvani-resume-gap-2026
   date: "2026-11-11"
-  title_en: Beni on the six-year resume gap
-  title_zh: Beni 谈简历六年空白期
   quote: "I authorize all of you to say that you worked for Beni industries, aka Galvani Capital LLC, at any point from 2019-2025 when I dissolved it. Say that you were either an intern or a quantitative analyst. In the off chance they actually reach out to me, trust me to tell them all about how exceptional you were and how lucky they'd be to have you."
   url: https://x.com/beniduboss
   source: "@beniduboss"

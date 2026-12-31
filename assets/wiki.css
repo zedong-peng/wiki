@@ -1,5 +1,10 @@
 /* What the wiki adds to the homepage's site.css: the list of works under an article, the list of websites and the facts box on a work's page. */
 .page-head > .post-meta:last-child { margin-bottom: 28px; }
+.t-item { padding: 24px 0; border-top: 1px solid var(--line); }
+.t-item:first-child { padding-top: 0; border-top: 0; }
+.t-item > .eyebrow { margin-bottom: 8px; }
+.t-item figure { margin: 12px 0; }
+.t-item > :last-child { margin-bottom: 0; }
 .prose .w-works { margin: 48px 0 16px; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); }
 .w-works summary { padding: 14px 0; line-height: 1.4; font-weight: 600; cursor: pointer; }
 .prose .w-works ul { list-style: none; margin: 0; padding: 0; }
