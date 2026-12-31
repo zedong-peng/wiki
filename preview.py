@@ -3,7 +3,7 @@
 
 Needs Docker and a checkout of the homepage beside this one, whose stylesheet, header and footer the wiki uses.
 """
-import pathlib, re, shutil, subprocess, os
+import collections, pathlib, re, shutil, subprocess, os
 
 here = pathlib.Path(__file__).resolve().parent
 home = here.parent / "zedong-peng.github.io"
@@ -23,8 +23,12 @@ for page in out.rglob("*.html"):
     up = "../" * len(page.relative_to(out).parts[:-1])
     text = page.read_text()
     text = re.sub(r'(href|src)="/assets/(?:css|js)/', rf'\1="{up}home/', text)
-    text = re.sub(r'href="/wiki/([^"#]*)', lambda m: f'href="{up}{m[1]}' + ("index.html" if not m[1] or m[1].endswith("/") else ""), text)
-    text = re.sub(r'href="((?:\.\./)*(?:[\w-]+/)+)"', r'href="\1index.html"', text)
+    text = re.sub(
+        r'href="/wiki/([^"#]*)(#[^"]*)?"',
+        lambda m: f'href="{up}{m[1]}' + ("index.html" if not m[1] or m[1].endswith("/") else "") + (m[2] or "") + '"',
+        text,
+    )
+    text = re.sub(r'href="((?:\.\./)+(?:\w[\w-]*/)*|(?:\w[\w-]*/)+)(#[^"]*)?"', r'href="\1index.html\2"', text)
     page.write_text(text)
 # Every work should be mentioned in an article, in both languages. Notes pages (w-box) don't count.
 pages = {p.relative_to(out).as_posix(): p.read_text().split("<details")[0] for p in out.rglob("*.html")}
@@ -34,15 +38,31 @@ for data in sorted((here / "_data/topics").glob("*.yml")):
         for url in re.findall(r'^  url: "(.*)"$', data.read_text(), re.M):
             if f'href="{url}"' not in article:
                 print(f"not mentioned in {lang}{data.stem}: {url}")
-# Every page should be listed on the home page, and every link between pages should lead to one.
+# Every internal link and anchor should resolve, and every page should be reachable from its language's home page.
+for page in sorted(out.rglob("*.html")):
+    text = page.read_text()
+    for href, anchor in re.findall(r'href="([^"#:]*)(#[^"]*)?"', text):
+        if href.startswith("http") or (not href and not anchor):
+            continue
+        if href and not href.endswith(".html"):
+            continue
+        target = (page.parent / href).resolve() if href else page.resolve()
+        if not target.is_file():
+            print(f"broken link in {page.relative_to(out)}: {href}{anchor or ''}")
+        elif anchor and f'id="{anchor[1:]}"' not in target.read_text():
+            print(f"broken anchor in {page.relative_to(out)}: {href}{anchor}")
 for lang in ("", "zh/"):
-    home = out / lang / "index.html"
-    listed = {(home.parent / h).resolve() for h in re.findall(r'href="([^"#:]+)"', home.read_text())}
-    for page in out.rglob("*.html"):
-        if page.relative_to(out).as_posix().startswith("zh/") == bool(lang) and page != home and page.resolve() not in listed:
-            print(f"not on the {lang}home page: {page.relative_to(out)}")
-for page in out.rglob("*.html"):
-    for href in re.findall(r'href="([^"#:]+\.html)"', page.read_text()):
-        if not (page.parent / href).resolve().is_file():
-            print(f"broken link in {page.relative_to(out)}: {href}")
+    start = (out / lang / "index.html").resolve()
+    seen = {start}
+    queue = collections.deque([start])
+    while queue:
+        cur = queue.popleft()
+        for href in re.findall(r'href="([^"#:]+\.html)(?:#[^"]*)?"', cur.read_text()):
+            nxt = (cur.parent / href).resolve()
+            if nxt.is_file() and nxt not in seen and nxt.relative_to(out.resolve()).as_posix().startswith("zh/") == bool(lang):
+                seen.add(nxt)
+                queue.append(nxt)
+    for page in sorted(out.rglob("*.html")):
+        if page.relative_to(out).as_posix().startswith("zh/") == bool(lang) and page.resolve() not in seen:
+            print(f"unreachable from {lang}home: {page.relative_to(out)}")
 print(out / "index.html")

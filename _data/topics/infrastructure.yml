@@ -177,3 +177,64 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2609.38981"
   code: "https://github.com/QDelta/Vosti"
+- id: "xai-grok-2023"
+  title: "Announcing Grok"
+  authors: ["xAI"]
+  year: 2023
+  venue: "xAI (blog)"
+  url: "https://x.ai/news/grok"
+- id: "musk-just-c-2026"
+  title: "Not object oriented, just C"
+  authors: ["Elon Musk"]
+  year: 2026
+  venue: "X"
+  url: "https://x.com/elonmusk/status/2136701328810524687"
+- id: "musk-c-stack-2026"
+  title: "All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there."
+  authors: ["Elon Musk", "Joe Doliner"]
+  year: 2026
+  venue: "X"
+  url: "https://x.com/elonmusk/status/2136999973866897692"
+- id: "grok-build-2026"
+  title: "grok-build"
+  authors: ["SpaceXAI"]
+  year: 2026
+  venue: "GitHub"
+  url: "https://github.com/xai-org/grok-build"
+- id: "anthropic-rust-api-2026"
+  title: "Migrating our Messages API to Rust"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic Engineering"
+  url: "https://www.anthropic.com/research/migrating-api-to-rust"
+- id: "anthropic-amazon-compute-2026"
+  title: "Anthropic and Amazon expand collaboration for up to 5 gigawatts of new compute"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic"
+  url: "https://www.anthropic.com/news/anthropic-amazon-compute"
+- id: "anthropic-google-broadcom-2026"
+  title: "Anthropic expands partnership with Google and Broadcom for multiple gigawatts of next-generation compute"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic"
+  url: "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+- id: "openai-pytorch-2020"
+  title: "OpenAI standardizes on PyTorch"
+  authors: ["OpenAI"]
+  year: 2020
+  venue: "OpenAI"
+  url: "https://openai.com/index/openai-pytorch/"
+- id: "openai-triton-2021"
+  title: "Introducing Triton: Open-source GPU programming for neural networks"
+  authors: ["OpenAI"]
+  year: 2021
+  venue: "OpenAI"
+  url: "https://openai.com/index/triton/"
+  code: "https://github.com/triton-lang/triton"
+- id: "openai-astral-2026"
+  title: "OpenAI to acquire Astral"
+  authors: ["OpenAI"]
+  year: 2026
+  venue: "OpenAI"
+  url: "https://openai.com/index/openai-to-acquire-astral/"

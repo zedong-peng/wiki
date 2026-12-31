@@ -1,8 +1,6 @@
 ---
 layout: default
 ---
-{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
-{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
 <header class="col page-head">
   <div class="post-meta">
     <p class="eyebrow"></p>
@@ -11,11 +9,5 @@ layout: default
   <h1>{{ site.title }}</h1>
 </header>
 <div class="col prose">
-  <ul>
-    {% for a in site.data.areas %}
-    <li><a href="{{ root | append: a.slug | append: '/' | relative_url }}"><strong>{% if zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</strong></a>{% include pages.html area=a %}</li>
-    {% endfor %}
-    <li><a href="{{ root | append: 'websites/' | relative_url }}"><strong>{% if zh %}网站{% else %}Websites{% endif %}</strong></a></li>
-    <li><a href="{{ root | append: 'timeline/' | relative_url }}"><strong>{% if zh %}时间线{% else %}Timeline{% endif %}</strong></a></li>
-  </ul>
+  {{ content }}
 </div>

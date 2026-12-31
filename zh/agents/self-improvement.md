@@ -10,9 +10,9 @@ AI 可以改进模型外面那层代码（[harness](../coding-agents/)），也�
 
 [Meta-Harness][meta-harness] 让 agent 读以前每个版本的代码、分数和运行记录，再写新版本，在 TerminalBench-2 上超过了最好的人工设计。[Darwin Gödel Machine][darwin-godel-machine-2025] 改自己的代码，把各种版本都留着继续改，SWE-bench 从 20% 升到 50%。[Live-SWE-agent][live-swe-agent-2025] 不用事先训练，一边修 bug 一边给自己写工具（[笔记](../live-swe-agent/)）。
 
-[GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比[强化学习](../../post-train/reinforcement-learning/)高 6%，尝试次数最少只要三十五分之一。
+[GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比[强化学习](../../post-train/#reinforcement-learning)高 6%，尝试次数最少只要三十五分之一。
 
-同样的循环也用在 [GPU kernel](../../infrastructure/agents-writing-kernels/) 和[机器人的奖励](../../robotics/reward-design/)上。
+同样的循环也用在 [GPU kernel](../../infrastructure/agents-writing-kernels/) 和[机器人的奖励](../../robotics/#reward-design)上。
 
 ## AI 加速 AI 研究
 

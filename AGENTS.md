@@ -1,9 +1,11 @@
 # Zedong's Wiki
 
-The works are in `_data/topics/`. To add or change one, follow [llmwiki-collect](https://github.com/zedong-peng/zedong-skill/blob/main/llmwiki-collect/SKILL.md).
+Zedong's Wiki is written like a small encyclopedia, not a nested directory. The repo is public: keep prose plain and restrained, verify every factual claim against a primary source, and put no unpublished ideas here.
 
-Every subject has its own short page (`layout: concept`, `areas: [...]`), such as `agents/memory.md`. A subject shared by several areas has one page at the top, such as `formal-verification/`. Put a work's sentence on its subject's page, not in the area's article (`<area>/index.md`), which holds only a short introduction. Wherever a page mentions another page's subject, link to that page. `pages` in `_data/areas.yml` lists each area's subject pages in order, and the home page and the area's page are built from that list. A notes page names its subject's page with `parent:`. `python3 preview.py` warns about any page missing from the home page and any link that leads nowhere.
-
-The Websites page lists `_data/websites.yml`, both languages in one file.
-
-The Timeline page lists `_data/timeline.yml` (newest first), both languages in one file.
+- **Home (`index.md`, `zh/index.md`)**: short plain-prose introduction explaining that this is Zedong's wiki (his personal context) and linking only the top-level areas, Websites and Timeline. Do not list subpages on the home page.
+- **Area articles (`<area>/index.md`, `zh/<area>/index.md`)**: write directly about the area in prose, using headings when helpful, and link inline to primary sources (`[name][id]` from `_data/topics/<area>.yml`) or to standalone wiki pages. Do not turn an area page into a directory of links.
+- **Standalone subject pages (`layout: concept`, `areas: [...]`) and notes pages (`layout: work`)**: split a topic into its own page only when it is shared across areas (such as `formal-verification/`), substantial on its own, or carries dedicated notes pages (`parent:` when under a subject page, omitted when directly under an area). Short 1–2 paragraph subjects stay inside their area article.
+- **Cross-links**: wherever a page mentions another page's or section's subject, link to it (use explicit `{#anchor}` IDs on headings that other pages link to, so EN and ZH share the same anchor).
+- **Works**: store primary sources in `_data/topics/<area>.yml` (shared by both languages) following [llmwiki-collect](https://github.com/zedong-peng/zedong-skill/blob/main/llmwiki-collect/SKILL.md). Every work should be cited in an article in both languages.
+- **Websites & Timeline**: `_data/websites.yml` and `_data/timeline.yml` (newest first), both languages in one file.
+- **Check**: run `python3 preview.py` to verify that every work is cited in both languages, every page is reachable from its language's home page, and no internal links are broken.

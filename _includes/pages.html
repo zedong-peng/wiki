@@ -1,6 +1,0 @@
-{% comment %}The subject pages of include.area, each with the notes pages whose parent it is. Needs root.{% endcomment %}
-<ul>
-  {% for p in include.area.pages %}{% assign u = root | append: p | append: '/' %}{% assign s = site.pages | where: 'url', u | first %}{% assign notes = site.pages | where: 'parent', p | where: 'lang', page.lang %}
-  <li><a href="{{ u | relative_url }}">{{ s.title }}</a>{% if notes.size > 0 %}<ul>{% for n in notes %}<li><a href="{{ n.url | relative_url }}">{{ n.title }}</a></li>{% endfor %}</ul>{% endif %}</li>
-  {% endfor %}
-</ul>

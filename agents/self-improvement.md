@@ -10,9 +10,9 @@ AI can improve the [harness](../coding-agents/), the code around a model, and sp
 
 [Meta-Harness][meta-harness] has an agent read the code, scores and logs of every earlier version and write a new one; on TerminalBench-2 the results beat the best human designs. [Darwin Gödel Machine][darwin-godel-machine-2025] changes its own code and keeps many versions to build on, going from 20% to 50% on SWE-bench. [Live-SWE-agent][live-swe-agent-2025] needs no training beforehand and writes its own tools while it fixes a bug ([notes](../live-swe-agent/)).
 
-[GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats [reinforcement learning](../../post-train/reinforcement-learning/) by 6% on average, with as few as one thirty-fifth of the attempts.
+[GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats [reinforcement learning](../../post-train/#reinforcement-learning) by 6% on average, with as few as one thirty-fifth of the attempts.
 
-The same loop is used on [GPU kernels](../../infrastructure/agents-writing-kernels/) and [robot rewards](../../robotics/reward-design/).
+The same loop is used on [GPU kernels](../../infrastructure/agents-writing-kernels/) and [robot rewards](../../robotics/#reward-design).
 
 ## AI speeding up AI research
 

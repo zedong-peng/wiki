@@ -4,7 +4,7 @@ areas: [infrastructure]
 title: Accelerator benchmarks
 ---
 
-- [InferenceX][inferencex-2025] runs the same models through [serving stacks](../serving/) such as SGLang and vLLM on about twenty kinds of accelerators, and keeps measuring as the software changes. Every result links to its public run.
+- [InferenceX][inferencex-2025] runs the same models through [serving stacks](../#serving) such as SGLang and vLLM on about twenty kinds of accelerators, and keeps measuring as the software changes. Every result links to its public run.
 - [OperatorX][operatorx-2026], in the same repository, times one operator at a time on NVIDIA and AMD GPUs.
 - [FlagPerf][flagperf-2022] tests Chinese chips, one at a time and offline, not serving.
 

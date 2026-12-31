@@ -1,7 +1,6 @@
 ---
 topic: robotics
 ref: bird-2026
-parent: robotics/reward-design
 title: "A Bird's-Eye View of Iterative Reward Design（BIRD）"
 description: 让语言模型编写、修改强化学习奖励的各种方法，放进同一套代码比较。条件对齐后多数方法打平，几个简单选择组合起来胜过所有方法，而高分常常来自不自然的动作。
 ---

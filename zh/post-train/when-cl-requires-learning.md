@@ -10,8 +10,8 @@ description: 让八种更新模型的方法经历同样的一连串变化。哪�
 
 | 变的是什么 | 管用的 |
 |---|---|
-| 一个接一个的新领域 | SDFT，一种[蒸馏](../distillation-and-lora/) |
-| 事实 | GRPO，一种[强化学习](../reinforcement-learning/)，不过涨得不多 |
+| 一个接一个的新领域 | SDFT，一种[蒸馏](../#distillation-and-lora) |
+| 事实 | GRPO，一种[强化学习](../#reinforcement-learning)，不过涨得不多 |
 | 缓慢而嘈杂的趋势 | SDFT |
 | agent 自己的操作 | 改提示的 ACE，以及普通微调（SFT） |
 

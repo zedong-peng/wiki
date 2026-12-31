@@ -10,8 +10,8 @@ The paper runs eight ways of updating a model through the same sequence of chang
 
 | What changed | What worked |
 |---|---|
-| New domains, one after another | SDFT, a form of [distillation](../distillation-and-lora/) |
-| Facts | GRPO, a form of [reinforcement learning](../reinforcement-learning/), though its gains were small |
+| New domains, one after another | SDFT, a form of [distillation](../#distillation-and-lora) |
+| Facts | GRPO, a form of [reinforcement learning](../#reinforcement-learning), though its gains were small |
 | A slow, noisy trend | SDFT |
 | The agent's own actions | ACE, which edits the prompt, and plain fine-tuning (SFT) |
 

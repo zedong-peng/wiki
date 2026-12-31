@@ -20,7 +20,7 @@ What a model will do cannot be proved, but the [harness](../agents/coding-agents
 - [TensorLean][tensorlean-2026] checks compiled GPU kernels, including FlashAttention's. It proved just over half of 2,078 instances and found 66 new bugs.
 - [TxVerify][txverify-2026] has agents write Lean proofs for 13 kernels, and lists the assumptions a person has to review.
 - [TrainVerify][trainverify-2025] checks that a plan for splitting training across GPUs computes the same thing as one device. It ignores rounding.
-- [Vosti][vosti-2026] proves that an inference engine gives [the same answer to the same prompt](../infrastructure/nondeterminism/).
+- [Vosti][vosti-2026] proves that an inference engine gives [the same answer to the same prompt](../infrastructure/#nondeterminism).
 
 These proofs are about correctness, not speed. The nearest to speed is [Pico][pico-2026], which bounds a kernel's memory traffic, not its running time.
 

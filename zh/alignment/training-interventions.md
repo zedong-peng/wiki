@@ -1,7 +1,6 @@
 ---
 topic: alignment
 ref: anthropic-training-interventions-2026
-parent: alignment/training
 title: Anthropic's alignment training interventions
 description: Anthropic 截至 2026 年 12 月训练 Claude 的做法，按阶段讲。微调数据很多来自之前模型的强化学习，最后一段很短的训练专门塑造行为。
 ---

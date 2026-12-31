@@ -4,7 +4,7 @@ areas: [infrastructure]
 title: 加速器基准
 ---
 
-- [InferenceX][inferencex-2025] 把同样的模型放进 SGLang、vLLM 等[推理框架](../serving/)，在约二十种加速卡上跑，并且随着软件更新一直测下去。每个结果都能链接到公开的运行记录。
+- [InferenceX][inferencex-2025] 把同样的模型放进 SGLang、vLLM 等[推理框架](../#serving)，在约二十种加速卡上跑，并且随着软件更新一直测下去。每个结果都能链接到公开的运行记录。
 - [OperatorX][operatorx-2026] 在同一个仓库里，一次只测一个算子，针对 NVIDIA 和 AMD GPU。
 - [FlagPerf][flagperf-2022] 测国产芯片，但只测单颗芯片的离线性能，不测推理服务。
 

@@ -20,7 +20,7 @@ title: 形式化验证
 - [TensorLean][tensorlean-2026] 检查编译后的 GPU kernel，包括 FlashAttention。2078 个实例里证明了一半多，找到 66 个新 bug。
 - [TxVerify][txverify-2026] 让 agent 给 13 个 kernel 写 Lean 证明，并列出需要人来审查的假设。
 - [TrainVerify][trainverify-2025] 检查把训练拆到多张 GPU 上的方案，算出来的和单卡是不是一回事，不考虑舍入。
-- [Vosti][vosti-2026] 证明一个推理引擎对[同样的提示词给出同样的回答](../infrastructure/nondeterminism/)。
+- [Vosti][vosti-2026] 证明一个推理引擎对[同样的提示词给出同样的回答](../infrastructure/#nondeterminism)。
 
 这些证明管的是对不对，不管快不快。最接近速度的是 [Pico][pico-2026]，它给出的是 kernel 内存访问量的界，不是运行时间。
 

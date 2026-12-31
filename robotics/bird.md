@@ -1,7 +1,6 @@
 ---
 topic: robotics
 ref: bird-2026
-parent: robotics/reward-design
 title: "A Bird's-Eye View of Iterative Reward Design (BIRD)"
 description: One codebase for methods that let a language model write and revise RL rewards. Compared on equal terms, most methods tie, a few simple choices beat them all, and high scores often come from unnatural behaviour.
 ---
