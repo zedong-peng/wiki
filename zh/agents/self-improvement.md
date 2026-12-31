@@ -12,6 +12,8 @@ AI 可以改进模型外面那层代码（[harness](../coding-agents/)），也�
 
 [GEPA][gepa-2025] 只改提示词：让模型读自己的运行记录，总结教训。六个任务上平均比[强化学习](../../post-train/#reinforcement-learning)高 6%，尝试次数最少只要三十五分之一。
 
+Andrej Karpathy 的 [autoresearch][karpathy-autoresearch-2026] 把同样的循环放到了单卡预训练研究上：人只改一份 Markdown 说明（`program.md`），agent 自己改简化的 `nanochat` 训练代码、跑五分钟、看结果决定留还是弃，整夜循环。
+
 同样的循环也用在 [GPU kernel](../../infrastructure/agents-writing-kernels/) 和[机器人的奖励](../../robotics/#reward-design)上。
 
 ## AI 加速 AI 研究

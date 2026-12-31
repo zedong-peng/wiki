@@ -40,4 +40,8 @@ Forecasting events rather than prices. [Halawi and colleagues][halawi-2024] buil
 
 [ForecastBench][forecastbench-2025] keeps asking 1,000 questions whose answers are not yet known, so no model can have seen them. In 2024 expert forecasters beat the best model. By [July 2026][forecastbench-parity-2026], several AI systems were statistically indistinguishable from superforecasters, and one ranked above the superforecasters' median on questions from prediction markets, though the superforecasters' own forecasts date from 2024.
 
+## Trading agents {#trading-agents}
+
+[NanoQuant][nanoquant-2026] tests language models in a simulated order-book exchange where ten bots trade against noisy customers and each other. After 30 models iterate alone in an arena and a swarm of up to seven agents shares code and scores across 22 seasons (403 bots), the best bot ties a professional human quant trader over 1,000 days (+17.9% vs. +17.6% certainty-equivalent growth).
+
 {% include refs.md %}

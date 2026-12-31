@@ -77,6 +77,21 @@
   year: 2025
   venue: "arXiv"
   url: "https://arxiv.org/abs/2504.16084"
+- id: "maxrl-2026"
+  title: "Maximum Likelihood Reinforcement Learning"
+  aka: "MaxRL"
+  authors: ["Fahim Tajwar", "Guanning Zeng", "Yueer Zhou", "Yuda Song", "Daman Arora", "Yiding Jiang", "Jeff Schneider", "Ruslan Salakhutdinov", "Haiwen Feng", "Andrea Zanette"]
+  year: 2026
+  venue: "ICML 2026"
+  url: "https://arxiv.org/abs/2602.02710"
+  code: "https://github.com/tajwarfahim/maxrl"
+- id: "rufus-air-2026"
+  title: "Rufus-Air: An Open LLM Post-Training Recipe"
+  aka: "Rufus-Air"
+  authors: ["Chia-Yuan Chang", "Renyuan Cheng", "Rui Feng", "Xiaotian Han", "Yuan He", "Hongye Jin", "Linwei Li", "Shiyang Li", "Fenglin Liu", "Xin Liu", "Priyanka Nigam", "Haoyang Wen", "others"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.29421"
 - id: "in-place-ttt-2026"
   page: post-train/in-place-ttt
   title: "In-Place Test-Time Training"
@@ -98,6 +113,14 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2604.06169}
     }
+- id: "ttt-e2e-2025"
+  title: "End-to-End Test-Time Training for Long Context"
+  aka: "TTT-E2E"
+  authors: ["Arnuv Tandon", "Karan Dalal", "Xinhao Li", "Daniel Koceja", "Marcel Rød", "Sam Buchanan", "Xiaolong Wang", "Jure Leskovec", "Sanmi Koyejo", "Tatsunori Hashimoto", "Carlos Guestrin", "Jed McCaleb", "Yejin Choi", "Yu Sun"]
+  year: 2025
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2512.23675"
+  code: "https://github.com/test-time-training/e2e"
 - id: "rls-razor-2025"
   title: "RL's Razor: Why Online Reinforcement Learning Forgets Less"
   authors: ["Idan Shenfeld", "Jyothish Pari", "Pulkit Agrawal"]

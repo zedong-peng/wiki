@@ -20,6 +20,14 @@
   year: 2025
   venue: "arXiv"
   url: "https://arxiv.org/abs/2512.24880"
+- id: "engram-2026"
+  title: "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models"
+  aka: "Engram"
+  authors: ["Xin Cheng", "Rui Tian", "Wangding Zeng", "Damai Dai", "Qinyu Chen", "Bingxuan Wang", "Zhenda Xie", "Kezhao Huang", "Xingkai Yu", "Chengqi Deng", "Shangyan Zhou", "Chenggang Zhao", "Zhewen Hao", "Yukun Li", "Han Zhang", "Zhengyan Zhang", "Yixu Wei", "M.Y Xu", "Huishuai Zhang", "Dongyan Zhao", "Wenfeng Liang"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2601.07372"
+  code: "https://github.com/deepseek-ai/Engram"
 - id: "mdlm-2024"
   title: "Simple and Effective Masked Diffusion Language Models"
   aka: "MDLM"
@@ -64,3 +72,11 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2412.19437"
   code: "https://github.com/deepseek-ai/DeepSeek-V3"
+- id: "swe-pretrain-2026"
+  title: "SWE-PreTrain: Solving SWE-bench Tasks with a 22.8M Model"
+  aka: "SWE-PreTrain"
+  authors: ["Wenhao Chai"]
+  year: 2026
+  venue: "Wenhao Chai (blog)"
+  url: "https://wenhaochai.com/blogs/swe-pretrain.html"
+  code: "https://github.com/wenhaochai/swe-pretrain"

@@ -12,6 +12,8 @@ AI can improve the [harness](../coding-agents/), the code around a model, and sp
 
 [GEPA][gepa-2025] changes only the prompt: the model reads its own logs and draws lessons from them. Over six tasks it beats [reinforcement learning](../../post-train/#reinforcement-learning) by 6% on average, with as few as one thirty-fifth of the attempts.
 
+[autoresearch][karpathy-autoresearch-2026], by Andrej Karpathy, applies the same loop to pretraining research on one GPU: the person edits a markdown spec (`program.md`), and the agent modifies a simplified `nanochat` training script, trains for five minutes, keeps or discards the change, and repeats overnight.
+
 The same loop is used on [GPU kernels](../../infrastructure/agents-writing-kernels/) and [robot rewards](../../robotics/#reward-design).
 
 ## AI speeding up AI research

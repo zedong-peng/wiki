@@ -1,4 +1,11 @@
 # The works of Infrastructure. The page links to them by id.
+- id: "orca-2022"
+  title: "Orca: A Distributed Serving System for Transformer-Based Generative Models"
+  aka: "Orca"
+  authors: ["Gyeong-In Yu", "Joo Seong Jeong", "Geon-Woo Kim", "Soojeong Kim", "Byung-Gon Chun"]
+  year: 2022
+  venue: "OSDI 2022"
+  url: "https://www.usenix.org/conference/osdi22/presentation/yu"
 - id: "vllm-2023"
   title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
   aka: "vLLM"
@@ -21,6 +28,21 @@
   venue: "OSDI 2024"
   url: "https://arxiv.org/abs/2401.09670"
   code: "https://github.com/LLMServe/DistServe"
+- id: "mooncake-2024"
+  title: "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving"
+  aka: "Mooncake"
+  authors: ["Ruoyu Qin", "Zheming Li", "Weiran He", "Mingxing Zhang", "Yongwei Wu", "Weimin Zheng", "Xinran Xu"]
+  year: 2024
+  venue: "FAST 2025"
+  url: "https://arxiv.org/abs/2407.00079"
+  code: "https://github.com/kvcache-ai/Mooncake"
+- id: "megascale-infer-2025"
+  title: "MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism"
+  aka: "MegaScale-Infer"
+  authors: ["Ruidong Zhu", "Ziheng Jiang", "Chao Jin", "Peng Wu", "Cesar A. Stuardo", "Dongyang Wang", "Xinlei Zhang", "Huaping Zhou", "Haoran Wei", "Yang Cheng", "Jianzhe Xiao", "Xinyi Zhang", "others"]
+  year: 2025
+  venue: "SIGCOMM 2025"
+  url: "https://arxiv.org/abs/2504.02263"
 - id: "flashattention-2022"
   title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
   authors: ["Tri Dao", "Daniel Y. Fu", "Stefano Ermon", "Atri Rudra", "Christopher Ré"]
@@ -28,6 +50,14 @@
   venue: "NeurIPS"
   url: "https://arxiv.org/abs/2205.14135"
   code: "https://github.com/Dao-AILab/flash-attention"
+- id: "flashattention4-2026"
+  title: "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling"
+  aka: "FlashAttention-4"
+  authors: ["Ted Zadouri", "Markus Hoehnerbach", "Jay Shah", "Timmy Liu", "Vijay Thakkar", "Tri Dao"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2603.05451"
+  code: "https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute"
 - id: "speculative-decoding-2023"
   title: "Fast Inference from Transformers via Speculative Decoding"
   authors: ["Yaniv Leviathan", "Matan Kalman", "Yossi Matias"]

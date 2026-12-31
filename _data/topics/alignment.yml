@@ -47,3 +47,32 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2507.21509"
   code: "https://github.com/safety-research/persona_vectors"
+- id: "anthropic-alignment-evals-2026"
+  title: "Anthropic's alignment evaluations"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic Alignment Blog"
+  url: "https://alignment.anthropic.com/training/evaluations/"
+- id: "anthropic-taste-2026"
+  title: "TASTE: Can AI models judge AI safety research proposals?"
+  aka: "TASTE"
+  authors: ["Hasan Baig", "Hailey Joren", "Joe Benton"]
+  year: 2026
+  venue: "Anthropic Alignment Blog"
+  url: "https://alignment.anthropic.com/2026/taste/"
+- id: "anthropic-aar-2026"
+  title: "Automated researchers can mitigate well-characterized alignment failures"
+  aka: "AAR"
+  authors: ["Chen Yueh-Han", "Jiaxin Wen", "Jan Hendrik Kirchner"]
+  year: 2026
+  venue: "Anthropic Alignment Blog"
+  url: "https://alignment.anthropic.com/2026/automated-alignment-researchers/"
+  code: "https://github.com/YuehHanChen/automated_alignment_researcher"
+- id: "xyeval-2026"
+  title: "XYEval: Agents say yes to bad advice"
+  aka: "XYEval"
+  authors: ["Zhengxuan Wu", "Yuxuan Li", "Oyvind Tafjord", "Been Kim"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2609.23939"
+  code: "https://github.com/google-deepmind/xyeval"

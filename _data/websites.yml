@@ -63,6 +63,16 @@
       url: https://cliangyu.com/
       en: CS PhD candidate at Stanford AI Lab, working on data and evaluation for AI agents (Terminal-Bench, OpenThoughts).
       zh: 斯坦福 AI Lab 博士候选人，研究 AI Agent 数据与评测（Terminal-Bench、OpenThoughts）。
+    - name: Jiayi Weng
+      links:
+        - { en: Blog, zh: 博客, url: "https://trinkle23897.github.io/" }
+        - { en: CV, zh: 简历, url: "https://trinkle23897.github.io/cv/" }
+      en: Research engineer on OpenAI's post-training team working on RL infrastructure; creator of Tianshou and EnvPool.
+      zh: OpenAI 后训练团队研究工程师，负责大规模 RL 基础设施；Tianshou 与 EnvPool 作者。
+    - name: Jon Barron
+      url: https://jonbarron.info/
+      en: Principal research scientist at Google DeepMind working on radiance fields, world models (Genie), and Gemini.
+      zh: Google DeepMind 首席研究科学家，研究辐射场、世界模型（Genie）与 Gemini。
     - name: Zedong Peng
       links:
         - { en: Blog, zh: 博客, url: "https://zedongpeng.com/blog/" }

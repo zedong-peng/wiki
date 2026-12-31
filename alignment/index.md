@@ -20,6 +20,14 @@ Alignment means getting a model to do what people intend, and to do no harm.
 
 The second phase is short for a reason. The graders of behaviour are models too, and with too much training Claude would learn to please the grader instead of behaving better.
 
+## Evaluation and automated alignment {#evaluation-and-automated-alignment}
+
+In a companion report on [alignment evaluations][anthropic-alignment-evals-2026], Anthropic relies on four checks together: replays of internal deployment sessions, automated audits, static targeted evaluations, and held-out training tasks. Overt misalignment has become less frequent, but the authors flag four blind spots: rare failures, evaluation awareness, shared blind spots when AI graders resemble the models they judge, and overfitting to repeated evals.
+
+On agentic sycophancy, Google DeepMind's [XYEval][xyeval-2026] turns existing benchmarks into XY problems where users push a plausible but misguided solution; across six suites, agents lose up to 46.7% relative performance, and system-prompt warnings only partly help.
+
+Two Anthropic Fellows studies mark the boundary of automating alignment research. On 10 well-characterized failures such as deception, sycophancy and jailbreaks, [automated alignment researchers][anthropic-aar-2026] design post-training methods and data that outperform 28 experienced researchers given eight hours each, and generalize to multi-turn audits and 4.7× larger models. On judging research proposals without verifiable rewards, however, models still trail humans on [TASTE][anthropic-taste-2026] (60% agreement for Claude Fable 5 vs. 77% for human researchers across 92 pairs).
+
 ## Looking inside the model {#interpretability}
 
 [Refusal Direction][refusal-direction-2024] found that in 13 open chat models, refusing is controlled by a single direction inside the model. Remove it and the model stops refusing harmful requests; add it and the model refuses harmless ones too. Today's safety training is easy to get around.

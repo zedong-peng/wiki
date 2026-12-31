@@ -14,6 +14,8 @@ title: 后训练
 
 [TTRL][ttrl-2025] 连标准答案都不要：同一道题答多次，把票数最多的当成答案来训练。
 
+[MaxRL][maxrl-2026] 把二值奖励强化学习写成成功条件分布下的最大似然梯度，在 $T=1$（REINFORCE）与 $T\to\infty$（最大似然）之间插值，并给出 $N$ 个样本对 $N$ 阶截断目标无偏的估计量。把整条流程串起来，Amazon 的 [Rufus-Air][rufus-air-2026] 公开了在 GLM-4.5-Air-Base 上完全基于开源组件和公开数据的八阶段串行后训练配方（SFT、推理/代码/指令 RL、三类 Agent 阶段与 RLHF），按奖励可靠性从硬可验证排到软评委，不靠私有教师模型即超过官方后训练版。
+
 ## 蒸馏和 LoRA {#distillation-and-lora}
 
 [强化学习](#reinforcement-learning)一次只告诉模型对不对，不说错在哪。[On-Policy Distillation][on-policy-distillation-2025] 让学生自己写，老师给每个 token 打分，反馈就细得多。

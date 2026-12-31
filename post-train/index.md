@@ -14,6 +14,8 @@ Whether it learns anything new is disputed. [Yue et al.][yue-rlvr-2025] had mode
 
 [TTRL][ttrl-2025] does without correct answers: the model answers a question several times, and the most common answer is used for training.
 
+[MaxRL][maxrl-2026] reformulates binary-reward RL as maximum likelihood over successful rollouts, interpolating from REINFORCE ($T=1$) to maximum likelihood ($T\to\infty$) with an unbiased $N$-sample estimator for the $N$-th order truncated objective. Putting a full pipeline together, Amazon's [Rufus-Air][rufus-air-2026] documents an eight-stage serial recipe on GLM-4.5-Air-Base (SFT, reasoning/coding/instruction RL, three agent stages, then RLHF) built on open components and public data without a proprietary teacher, ordering stages from hard verifiable rewards to softer judges and surpassing the official post-trained release.
+
 ## Distillation and LoRA {#distillation-and-lora}
 
 [Reinforcement learning](#reinforcement-learning) tells a model only whether it was right, not where it went wrong. In [On-Policy Distillation][on-policy-distillation-2025], the student writes and a teacher scores every token, so the feedback is much finer.

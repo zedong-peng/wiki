@@ -111,3 +111,11 @@
   year: 2026
   venue: "Forecasting Research Institute (blog)"
   url: "https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity"
+- id: "nanoquant-2026"
+  title: "NanoQuant: The Next Frontier Capability"
+  aka: "NanoQuant"
+  authors: ["Wenhao Chai"]
+  year: 2026
+  venue: "Wenhao Chai (blog)"
+  url: "https://wenhaochai.com/blogs/nanoquant.html"
+  code: "https://github.com/wenhaochai/nanoquant"

@@ -8,11 +8,11 @@ title: 基础设施
 
 ## 推理服务 {#serving}
 
-模型每写一个词，都要用到前面算过的结果。这些结果存在 KV 缓存里，很占显存。[vLLM][vllm-2023] 像操作系统管内存那样分页管理它，几乎不浪费，吞吐提升 2 到 4 倍。[SGLang][sglang-2024] 让不同请求重复使用同一份缓存，适合 [agent](../agents/) 这种反复调用模型的程序。[DistServe][distserve-2024] 把读输入和写输出分到不同的 GPU，免得互相拖慢。
+[Orca][orca-2022] 提出迭代级调度（连续批处理），每个解码步都允许已完成的请求退出、新请求加入，不用等整批跑完。模型每写一个词，都要用到前面算过的结果。这些结果存在 KV 缓存里，很占显存。[vLLM][vllm-2023] 像操作系统管内存那样分页管理它，几乎不浪费，吞吐提升 2 到 4 倍。[SGLang][sglang-2024] 让不同请求重复使用同一份缓存，适合 [agent](../agents/) 这种反复调用模型的程序。[DistServe][distserve-2024] 把读输入和写输出分到不同的 GPU，免得互相拖慢。[Mooncake][mooncake-2024] 为 Kimi 搭起以 KV 缓存为核心的 PD 分离架构，用集群空闲的 CPU、内存和 SSD 做分布式 KV 缓存池，真实负载下请求承载量提高 75%。针对稀疏 MoE 模型，[MegaScale-Infer][megascale-infer-2025] 进一步把每一层的注意力和专家 FFN 拆开部署，用乒乓微批流水隐藏通信开销。
 
 ## 加速计算 {#faster-computation}
 
-[FlashAttention][flashattention-2022] 少在 GPU 的慢内存和快内存之间搬数据，注意力的结果不变，训练 GPT-2 快了 3 倍。[Speculative Decoding][speculative-decoding-2023] 让小模型先猜几个词，大模型一次检查完，输出不变，快 2 到 3 倍。[AWQ][awq-2024] 压缩权重：它发现只要保护好最重要的 1%，误差就会小很多。
+[FlashAttention][flashattention-2022] 少在 GPU 的慢内存和快内存之间搬数据，注意力的结果不变，训练 GPT-2 快了 3 倍。[FlashAttention-4][flashattention4-2026] 针对 Blackwell GPU 上张量核心算力翻倍、而共享内存带宽和指数单元未同步放大的非对称扩展重构流水线，在 B200 BF16 上跑到最高 1613 TFLOPs/s（71% 利用率，最高快过 cuDNN 9.13 1.3 倍、Triton 2.7 倍），并改用嵌入 Python 的 CuTe-DSL 实现，编译比传统 C++ 模板快 20 到 30 倍。[Speculative Decoding][speculative-decoding-2023] 让小模型先猜几个词，大模型一次检查完，输出不变，快 2 到 3 倍。[AWQ][awq-2024] 压缩权重：它发现只要保护好最重要的 1%，误差就会小很多。
 
 推理引擎把模型的一次前向计算拆成约一百个小 kernel，GPU 在 kernel 之间会空等。[Megakernel][megakernel-2025] 把整次前向合成一个 kernel。在 H100 上让 Llama-1B 生成单条序列时，[vLLM 和 SGLang](#serving) 最多只用到 50% 的显存带宽，megakernel 用到 78%，快 1.5 倍以上。
 

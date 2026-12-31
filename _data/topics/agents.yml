@@ -73,6 +73,14 @@
   year: 2025
   venue: "GitHub"
   url: "https://github.com/earendil-works/pi"
+- id: "freehand-2026"
+  title: "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+  aka: "Freehand"
+  authors: ["Zezi Zeng", "Yuke Zhao", "Muzhao Tian", "Yifan Yang", "Qi Dai", "Bei Liu", "Kai Qiu", "Zhaoxin Luo", "Ji Li", "Rao Fu", "Carlos Castro", "Shengyu Fu", "Bohan Zhuang", "Jihua Zhu", "Chong Luo"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.02442"
+  code: "https://github.com/microsoft/FreeHand"
 - id: "meta-harness"
   title: "Meta-Harness: End-to-End Optimization of Model Harnesses"
   authors: ["Yoonho Lee", "Roshen Nair", "Qizheng Zhang", "Kangwook Lee", "Omar Khattab", "Chelsea Finn"]
@@ -94,6 +102,12 @@
   venue: "arXiv"
   url: "https://arxiv.org/abs/2609.37725"
   code: "https://github.com/facebookresearch/context-language-models"
+- id: "no-long-context-2026"
+  title: "You don't need long context"
+  authors: ["Peter Belcak", "Saurav Muralidharan", "Jindong Jiang", "Yonggan Fu", "Wonmin Byeon", "Hanrong Ye", "Ryan Angilly", "Ali Taghibakhshi", "Shih-Yang Liu", "Siru Ouyang", "Greg Heinrich", "Pavlo Molchanov"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2611.05306"
 - id: "gepa-2025"
   title: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning"
   authors: ["Lakshya A Agrawal", "Shangyin Tan", "Dilara Soylu", "Noah Ziems", "Rishi Khare", "Krista Opsahl-Ong", "Arnav Singhvi", "Herumb Shandilya", "Michael J Ryan", "Meng Jiang", "Christopher Potts", "Koushik Sen", "Alexandros G. Dimakis", "Ion Stoica", "Dan Klein", "Matei Zaharia", "Omar Khattab"]
@@ -101,6 +115,12 @@
   venue: "ICLR 2026"
   url: "https://arxiv.org/abs/2507.19457"
   code: "https://github.com/gepa-ai/gepa"
+- id: "karpathy-autoresearch-2026"
+  title: "autoresearch"
+  authors: ["Andrej Karpathy"]
+  year: 2026
+  venue: "GitHub"
+  url: "https://github.com/karpathy/autoresearch"
 - id: "live-swe-agent-2025"
   page: agents/live-swe-agent
   title: "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?"
@@ -172,6 +192,14 @@
   venue: "NeurIPS 2024"
   url: "https://arxiv.org/abs/2405.14831"
   code: "https://github.com/OSU-NLP-Group/HippoRAG"
+- id: "hipporag2-2025"
+  title: "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models"
+  aka: "HippoRAG 2"
+  authors: ["Bernal Jiménez Gutiérrez", "Yiheng Shu", "Weijian Qi", "Sizhe Zhou", "Yu Su"]
+  year: 2025
+  venue: "ICML 2025"
+  url: "https://arxiv.org/abs/2502.14802"
+  code: "https://github.com/OSU-NLP-Group/HippoRAG"
 - id: "memorytax-2026"
   title: "MemoryTax: The Bitter Lesson of Agent Memory"
   authors: ["Zedong Peng"]
@@ -186,6 +214,21 @@
   venue: "EACL 2027"
   url: "https://arxiv.org/abs/2601.00821"
   code: "https://github.com/tao-hpu/cog-canvas"
+- id: "anthropic-agent-memory-2026"
+  title: "The components of agent memory"
+  authors: ["Anthropic"]
+  year: 2026
+  venue: "Anthropic (blog)"
+  url: "https://www.anthropic.com/research/components-of-agent-memory"
+  code: "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki"
+- id: "rag-in-a-trenchcoat-2026"
+  title: "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't"
+  aka: "BRIDGE"
+  authors: ["Jingyu Liu", "Zongze Li", "Zach Xu", "Zhanhui Zhou", "Tahseen Rabbani", "Dawn Song", "Ce Zhang"]
+  year: 2026
+  venue: "NeurIPS 2026"
+  url: "https://arxiv.org/abs/2611.22179"
+  code: "https://github.com/Jingyu6/rag-in-a-trenchcoat"
 - id: "eci-2025"
   title: "A Rosetta Stone for AI Benchmarks"
   aka: "Epoch Capabilities Index"
