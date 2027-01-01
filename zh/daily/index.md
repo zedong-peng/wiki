@@ -1,4 +1,4 @@
 ---
 layout: daily
-title: 日报
+title: Daily
 ---
