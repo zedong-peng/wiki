@@ -22,9 +22,9 @@ layout: default
     </ul>
     {% endif %}
     {% if day.articles %}
-    <ul class="d-articles">
+    <ul class="d-items">
       {% for a in day.articles %}
-      <li><a href="{{ a.slug }}/">{% if zh and a.zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a></li>
+      <li><a href="{{ a.slug }}/">{% if zh and a.zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a>{% if zh and a.summary_zh %}：{{ a.summary_zh }}{% elsif a.summary_en %}: {{ a.summary_en }}{% endif %}</li>
       {% endfor %}
     </ul>
     {% endif %}

@@ -14,6 +14,8 @@
     - slug: ergodicity-kelly
       en: Ergodicity and the Kelly criterion
       zh: 遍历性与凯利判据
+      summary_en: "In multiplicative games, a positive ensemble average does not guarantee individual growth; the Kelly criterion gives the optimal compounding bet size."
+      summary_zh: "乘法博弈里集合平均为正不等于个体会赢；凯利公式给出最大化长期复利增长的最优下注比例。"
 
 - date: "2026-12-31"
   items:
@@ -27,6 +29,8 @@
     - slug: kleiber-scaling
       en: Kleiber's metabolic scaling
       zh: Kleiber 代谢标度律
+      summary_en: "Mammalian metabolism scales as mass to the 3/4 power rather than 2/3; like Rent's rule in chip wiring, fractal transport networks set the exponent."
+      summary_zh: "哺乳动物代谢率按体重 3/4 次方而非表面积 2/3 次方缩放；类比芯片互连的 Rent 法则，分形输运网络决定了标度指数。"
 
 - date: "2026-12-30"
   items:
@@ -42,6 +46,8 @@
     - slug: braess-paradox
       en: Braess's paradox
       zh: Braess 悖论
+      summary_en: "Adding a zero-latency shortcut to a congested network can worsen everyone's equilibrium travel time; the gap to social optimum is the price of anarchy."
+      summary_zh: "在拥堵网络里加一条零延迟捷径，反而可能让所有人的均衡通行时间变长；自私路由与系统最优的差距即无政府代价。"
 
 - date: "2026-12-29"
   items:
@@ -61,12 +67,18 @@
     - slug: cerebellar-prediction
       en: Cerebellar prediction
       zh: 小脑预测控制
+      summary_en: "The brain uses an internal forward model to predict sensory consequences and offset neural delay—the same mechanism behind why you can't tickle yourself and the Smith predictor."
+      summary_zh: "大脑靠内部前向模型预测自身动作的感官后果来抵消神经延迟——这正是自己挠自己不痒、以及控制论里 Smith 预估器的共同机制。"
 
 - date: "2026-12-27"
   articles:
     - slug: bid-ask-spread
       en: The bid–ask spread
       zh: 买卖价差
+      summary_en: "The bid–ask spread prices adverse selection, not just order-handling cost; Glosten–Milgrom and Kyle models show how informed order flow shapes price discovery."
+      summary_zh: "买卖价差不仅是做市商的手续费，更是逆向选择成本的定价；Glosten–Milgrom 与 Kyle 模型刻画了知情交易者如何改变价格发现。"
     - slug: landauer-principle
       en: Landauer's principle
       zh: Landauer 原理
+      summary_en: "Erasing one bit dissipates at least <i>k</i><sub>B</sub><i>T</i> ln 2 of heat—computation can be reversible, but erasure is not; modern CMOS still sits orders of magnitude above this limit."
+      summary_zh: "擦除 1 比特信息至少耗散 <i>k</i><sub>B</sub><i>T</i> ln 2 热量，计算本身可逆但信息不可逆；现代晶体管的能耗仍比这一热力学下限高出数个数量级。"

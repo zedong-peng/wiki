@@ -26,7 +26,7 @@ permalink: /daily/feed.xml
     <link href="{{ '/daily/' | append: a.slug | append: '/' | absolute_url }}" rel="alternate" type="text/html"/>
     <id>{{ '/daily/' | append: a.slug | append: '/' | absolute_url }}</id>
     <updated>{{ day.date }}T00:00:00Z</updated>
-    <content type="html">{{ a.en | xml_escape }}</content>
+    <content type="html">{% if a.summary_en %}{{ a.summary_en | xml_escape }}{% else %}{{ a.en | xml_escape }}{% endif %}</content>
   </entry>
   {% endfor %}{% endif %}
   {% endfor %}
