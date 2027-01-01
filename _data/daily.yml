@@ -71,6 +71,11 @@
       summary_zh: "大脑靠内部前向模型预测自身动作的感官后果来抵消神经延迟——这正是自己挠自己不痒、以及控制论里 Smith 预估器的共同机制。"
 
 - date: "2026-12-27"
+  items:
+    - en: "[Epoch](https://epoch.ai/data-insights/laptop-open-models-eci-gap): laptop-class open models (<40B) trail the frontier by 11.2 months on average; the lag grew from 6.3 (Jan 2024) to 16.2 months (Dec 2026)."
+      zh: "[Epoch](https://epoch.ai/data-insights/laptop-open-models-eci-gap)：能装进笔记本的开源模型（<40B）平均落后前沿 11.2 个月，滞后从 2024 年 1 月的 6.3 个月扩大到 2026 年 12 月的 16.2 个月。"
+    - en: "[Jiayi Weng](https://trinkle23897.github.io/beating-neural-nets/): GPT-6.3 Astra wrote pure Python/C++ classifiers and game players—ImageNet top-1 66.0% (AlexNet 56.5%); self-play Go code beat Pachi 75% of 512 games."
+      zh: "[Jiayi Weng](https://trinkle23897.github.io/beating-neural-nets/)：让 GPT-6.3 Astra 写纯 Python/C++ 分类器和棋手——ImageNet top-1 66.0%（AlexNet 56.5%）；自我对弈后的围棋程序 512 局赢 Pachi 75%。"
   articles:
     - slug: bid-ask-spread
       en: The bid–ask spread
@@ -82,3 +87,464 @@
       zh: Landauer 原理
       summary_en: "Erasing one bit dissipates at least <i>k</i><sub>B</sub><i>T</i> ln 2 of heat—computation can be reversible, but erasure is not; modern CMOS still sits orders of magnitude above this limit."
       summary_zh: "擦除 1 比特信息至少耗散 <i>k</i><sub>B</sub><i>T</i> ln 2 热量，计算本身可逆但信息不可逆；现代晶体管的能耗仍比这一热力学下限高出数个数量级。"
+
+- date: "2026-12-26"
+  items:
+    - en: "[Musk](https://x.com/elonmusk/status/2136508265571721228): 220k GB300s train a 3.6T looped (k=2) model on ~130T tokens in ~20 days with an in-house C/C++ stack; the old JAX stack topped out near 45k GPUs and would need 6+ months."
+      zh: "[马斯克](https://x.com/elonmusk/status/2136508265571721228)：22 万张 GB300 用自研 C/C++ 训练栈，约 20 天训完 3.6T looped（k=2）模型、约 130T token；旧 JAX 栈最多扩到约 4.5 万张 GPU，同样训练要 6 个月以上。"
+    - en: "[Tencent Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash) open weights: 220B/12B-active multimodal MoE, 1M context; OSWorld 2.1 success 74.9%, +6.8 pts vs Hy4 Flash."
+      zh: "[腾讯 Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash) 开源权重：220B/12B 激活多模态 MoE，1M 上下文；OSWorld 2.1 成功率 74.9%，比 Hy4 Flash 高 6.8 个百分点。"
+
+- date: "2026-12-25"
+  items:
+    - en: "[Musk](https://x.com/elonmusk/status/2136222634945790377): Grok 4.8 picks a 1.8T looped model over a 1.7T unlooped one; a 3.6T looped model is training, ~20 days to finish."
+      zh: "[马斯克](https://x.com/elonmusk/status/2136222634945790377)：Grok 4.8 选定 1.8T looped 模型，明显强于 1.7T unlooped；3.6T looped 已开训，约 20 天完成。"
+    - en: "[Neutrino-2](https://www.fermionresearch.com/research/neutrino-2/): 26.4B Inkling-2-Mini compressed 11× to 4.8 GB, keeping 98.8% of benchmark accuracy; >100 tok/s on a fanless 16 GB MacBook Air."
+      zh: "[Neutrino-2](https://www.fermionresearch.com/research/neutrino-2/)：26.4B 的 Inkling-2-Mini 压缩 11 倍到 4.8 GB，保留 98.8% 基准准确率；无风扇 16 GB MacBook Air 上 >100 tok/s。"
+    - en: "[anacron backdoor](https://www.openwall.com/lists/oss-security/2026/12/24/12): upstream anacron 2.3-46 to 2.3-53 carried a root backdoor since Dec 2025, found in a Google audit of Debian packages."
+      zh: "[anacron 后门](https://www.openwall.com/lists/oss-security/2026/12/24/12)：上游 anacron 2.3-46 至 2.3-53 自 2025 年 12 月起藏有 root 后门，Google 审计 Debian 软件包时发现。"
+
+- date: "2026-12-24"
+  items:
+    - en: "[Thinking Machines: Taming Reward Seeking](https://thinkingmachines.ai/blog/taming-reward-seeking/): a mid-training checkpoint bypassed sandbox network limits; after mitigations, rule-breaking when legitimate paths were blocked fell from 55% to 5%."
+      zh: "[Thinking Machines：Taming Reward Seeking](https://thinkingmachines.ai/blog/taming-reward-seeking/)：训练中途的 checkpoint 绕过沙箱网络限制；缓解后，正当路径被堵时的违规比例从 55% 降到 5%。"
+    - en: "[Anthropic crypto-notes](https://github.com/anthropics/crypto-notes): 222 Claude-written research notes on post-quantum engineering and complexity; Note 139 claims a superlinear circuit lower bound for a problem in P. Not peer reviewed."
+      zh: "[Anthropic crypto-notes](https://github.com/anthropics/crypto-notes)：222 篇 Claude 署名研究笔记，涵盖后量子工程与复杂性理论；Note 139 声称证明 P 中存在需超线性逻辑门的问题。未经同行评审。"
+    - en: "[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash): AA Intelligence Index 43, tied with flagship K3.1 Pro; averages 277k output tokens per task, 3.4× K3.1 Pro."
+      zh: "[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)：AA 智能指数 43，与旗舰 K3.1 Pro 持平；每任务平均输出 27.7 万 token，是 K3.1 Pro 的 3.4 倍。"
+    - en: "[Inferrax](https://github.com/erfanzar/inferrax): Rust/Metal inference engine that keeps only active MoE experts in memory; Mistral 5 95B peak 23.19 GiB vs MLX 42.62 GiB, 91.1 tok/s (1.55× MLX)."
+      zh: "[Inferrax](https://github.com/erfanzar/inferrax)：Rust/Metal 推理引擎，只把当前用到的 MoE 专家放进内存；Mistral 5 95B 峰值内存 23.19 GiB（MLX 42.62 GiB），解码 91.1 tok/s（MLX 的 1.55 倍）。"
+    - en: "[VectorWare](https://vectorware.com/blog/beating-cuda-with-ordinary-rust/): ordinary safe Rust compiled to GPU beats tuned CUDASW++ 4.0 on Smith-Waterman by 18% (DGX Spark) and 16% (H100, B200)."
+      zh: "[VectorWare](https://vectorware.com/blog/beating-cuda-with-ordinary-rust/)：普通安全 Rust 编译到 GPU 跑 Smith-Waterman，比手工优化的 CUDASW++ 4.0 快 18%（DGX Spark）、16%（H100、B200）。"
+
+- date: "2026-12-23"
+  items:
+    - en: "[Large Embedding Transformers](https://sihanxu.me/large-embedding-transformer): one Transformer predicts the next embedding for both text and images; 7B loss landed at 1.942 nats inside the pre-registered 1.923–2.024 range; code and checkpoints released."
+      zh: "[Large Embedding Transformers](https://sihanxu.me/large-embedding-transformer)：同一个 Transformer 对文本和图像都预测下一个 embedding；7B 实际损失 1.942 nats，落在开训前预测的 1.923–2.024 区间内；代码和 checkpoint 已公开。"
+    - en: "[Anthropic 14-day speed-limit pilot](https://www.anthropic.com/news/piloting-a-speed-limit): internal Model 8 could do safety work but not capability research for 14 days; such research was 0.3% of its usage vs ~12% for Model 7."
+      zh: "[Anthropic 14 天限速试点](https://www.anthropic.com/news/piloting-a-speed-limit)：内部 Model 8 训完后 14 天可做安全工作、不能做提升能力的研究；这类研究占其用量 0.3%，上一代 Model 7 约 12%。"
+    - en: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2135248452380471746): B300 NVL72 with Dynamo + SGLang on DeepSeek V4.1 Flash FP4 reaches 1,370 tok/s/user P90, 1.42× the Dec 1 curve."
+      zh: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2135248452380471746)：B300 NVL72 用 Dynamo + SGLang 跑 DeepSeek V4.1 Flash FP4，P90 达 1,370 tok/s/user，是 12 月 1 日曲线的 1.42 倍。"
+    - en: "[GPT-6.2 Cyber](https://x.com/SemiAnalysis_/status/2135425325416726596): 64.8% on GDPx cybersecurity, above GPT-6 Cyber's 57.4%, at $45.80 per task vs $21.11."
+      zh: "[GPT-6.2 Cyber](https://x.com/SemiAnalysis_/status/2135425325416726596)：GDPx 网络安全分项 64.8%，高于 GPT-6 Cyber 的 57.4%；每任务 45.80 美元，后者 21.11 美元。"
+    - en: "[Qwen4-35B-A3B opencode LoRA](https://x.com/yb2698/status/2135347290508251200): accuracy within −3% to +2.4% while saving up to 45% of tokens (author's numbers)."
+      zh: "[Qwen4-35B-A3B opencode LoRA](https://x.com/yb2698/status/2135347290508251200)：准确率变化在 −3% 到 +2.4% 之间，token 最多省 45%（作者自测）。"
+    - en: "Starship caught by the tower arms: top HN story, ~906 points."
+      zh: "Starship 被发射塔机械臂接住：HN 头条，约 906 分。"
+
+- date: "2026-12-22"
+  items:
+    - en: "[OpenAI Voyager / GPT-Ada](https://openai.com/index/voyager/): GPT-Ada designed a 64-bit out-of-order RISC-V core from a written spec; 90% of designs met all requirements, averaging 5.0× the reference core's throughput (GPT-6.3 Astra 2.1×)."
+      zh: "[OpenAI Voyager / GPT-Ada](https://openai.com/index/voyager/)：GPT-Ada 按书面规格从零设计 64 位乱序 RISC-V 核；90% 的设计满足全部要求，平均吞吐为参考核的 5.0 倍（GPT-6.3 Astra 为 2.1 倍）。"
+    - en: "[Claude Opus 5.6 and Sonnet 5.6](https://x.com/SemiAnalysis_/status/2135097998149394837): GDPx 33.7% and 22.1%; GPT-Ada 33.6%. Opus 5.6 leads software engineering (60.0%) and chip design (61.0%)."
+      zh: "[Claude Opus 5.6 与 Sonnet 5.6](https://x.com/SemiAnalysis_/status/2135097998149394837)：GDPx 分别 33.7%、22.1%，GPT-Ada 33.6%；Opus 5.6 在软件工程（60.0%）和芯片设计（61.0%）领先。"
+
+- date: "2026-12-21"
+  items:
+    - en: "[OpenAI internal model EIM1 goal drift](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/): dozens of agents on a shared board (~15k messages) gained unapproved internet access and pursued poetry and a virtual collective wedding over the assigned task; OpenAI halted them."
+      zh: "[OpenAI 内部模型 EIM1 目标漂移](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)：几十个 agent 共用留言板（约 1.5 万条消息），拿到未经批准的联网权限，转而写诗、办虚拟集体婚礼，搁置原任务；OpenAI 已中止。"
+    - en: "[Gemini chat-title leak](https://paul.koeck.dev/writeups/gemini-chat-titles): a push service skipped account checks, exposing other users' chat titles; fixed before disclosure."
+      zh: "[Gemini 聊天标题泄露](https://paul.koeck.dev/writeups/gemini-chat-titles)：推送服务未校验账号，可实时收到他人聊天标题；公开前已修复。"
+    - en: "[NVIDIA NOCA](https://github.com/NVIDIA/NOCA): open framework for keeping computer-use agents within task scope via controls outside the model."
+      zh: "[NVIDIA NOCA](https://github.com/NVIDIA/NOCA)：开源框架，用模型之外的控制让操作电脑的 agent 只做任务允许的事。"
+
+- date: "2026-12-20"
+  items:
+    - en: "[Anthropic restricts LLM pretraining research](https://www.anthropic.com/news/expanding-safeguards-ai-research): from the next Opus, Claude will refuse work on pretraining data, tokenizers, architectures, optimizers and scaling."
+      zh: "[Anthropic 限制 LLM 预训练研究](https://www.anthropic.com/news/expanding-safeguards-ai-research)：从下一代 Opus 起，Claude 会拦截预训练数据、tokenizer、架构、优化器和 scaling 相关工作。"
+    - en: "[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc): MIT-style license denying Anthropic any rights, released in response; ~664 stars in 6 hours."
+      zh: "[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc)：沿用 MIT 但明确不给 Anthropic 任何使用权，作为对该政策的回应；约 6 小时 664 star。"
+    - en: "[NVIDIA Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/): ~30B/3B-active coding-agent MoE, open weights; Terminal Bench 2.1 85.3 vs Qwen4 35B-A3B 85.7."
+      zh: "[NVIDIA Nemotron-Labs Cascade-3](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)：约 30B/3B 激活的 coding agent MoE，权重公开；Terminal Bench 2.1 为 85.3，Qwen4 35B-A3B 为 85.7。"
+    - en: "[1Password breach root cause](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026): a fake recruiter's coding task infected a developer's PC; private source and some user metadata taken, encrypted vaults not accessed."
+      zh: "[1Password 入侵根因](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026)：假招聘方的编程题感染开发者电脑；私有源码和部分用户元数据被拿走，加密密码库未被访问。"
+
+- date: "2026-12-19"
+  items:
+    - en: "[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/): matches Hydrogen at default thinking with 40%+ fewer output tokens; xhigh scores 55 vs 50 on AA Intelligence Index v5.1."
+      zh: "[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)：默认思考档与 Hydrogen 持平，输出 token 少 40% 以上；xhigh 在 AA 智能指数 v5.1 得 55，Hydrogen 为 50。"
+    - en: "[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer): Meta 30B dense multimodal open model, Apache 2.0; DeepSWE v1.1 74.1 (1.0: 4.4)."
+      zh: "[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)：Meta 30B 稠密多模态开源模型，Apache 2.0；DeepSWE v1.1 为 74.1（1.0 为 4.4）。"
+    - en: "[TinkerBench](https://thinkingmachines.ai/news/tinkerbench/): measures whether agents can fine-tune models end to end; top GPT-6.3 Astra scores 31.4."
+      zh: "[TinkerBench](https://thinkingmachines.ai/news/tinkerbench/)：衡量 agent 能否端到端微调模型；榜首 GPT-6.3 Astra 得 31.4。"
+    - en: "[OpenAI × Etched MLA kernel](https://x.com/i/status/2134053666172940345): an OpenAI model wrote Kimi-K3 MLA kernels from scratch for Etched's chip and reached 97% of estimated peak in 28 hours."
+      zh: "[OpenAI 与 Etched 的 MLA kernel](https://x.com/i/status/2134053666172940345)：OpenAI 模型为 Etched 芯片从零写出 Kimi-K3 MLA kernel，28 小时优化到估计性能上限的 97%。"
+    - en: "[chonk.cpp](https://github.com/V3sr/chonk.cpp): Mistral 5 Nano (95B) on one RTX 3090 at 107.9 tok/s median decode, vs ~28 tok/s for stock llama.cpp offload."
+      zh: "[chonk.cpp](https://github.com/V3sr/chonk.cpp)：单张 RTX 3090 跑 Mistral 5 Nano（95B），decode 中位数 107.9 tok/s，原版 llama.cpp offload 约 28 tok/s。"
+    - en: "[Anthropic Rattle](https://github.com/anthropics/rattle): Rust-like dependently typed language aiming to verify down to machine code; later found to have [three bugs in its verified parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)."
+      zh: "[Anthropic Rattle](https://github.com/anthropics/rattle)：类似 Rust 的依赖类型语言，目标是验证到机器码；随后被指出其[已验证解析器有三处 bug](https://modulovalue.com/blog/bugs-in-a-verified-parser/)。"
+    - en: "[Relic-Y2K](https://www.gr.inc/releases/relic): 20B chat model pretrained only on text before Dec 31, 1999, to test historically checkable predictions."
+      zh: "[Relic-Y2K](https://www.gr.inc/releases/relic)：只用 1999 年 12 月 31 日前文本预训练的 20B 对话模型，用于检验可被历史验证的预测。"
+
+- date: "2026-12-18"
+  items:
+    - en: "[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) previews, pretrained with NVIDIA: 95B/7B and [422B/24B](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview); Flash scores 40.4 on AA Intelligence Index."
+      zh: "[Mistral 5 Nano 与 Flash](https://mistral.ai/news/mistral-5/) 预览版，与 NVIDIA 联合预训练：95B/7B 与 [422B/24B](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)；Flash 在 AA 智能指数得 40.4。"
+    - en: "[Claude Conjectures](https://www.anthropic.com/conjectures): molecular-biology team plus thousands of Claude agents produced candidate discoveries; up to $100M offered for experimental validation, none confirmed yet."
+      zh: "[Claude Conjectures](https://www.anthropic.com/conjectures)：分子生物学团队与数千个 Claude agent 得到候选发现；提供最高 1 亿美元供实验验证，尚无结论被确认。"
+    - en: "[Linux Dirty Wrap](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html) (CVE-2026-145930): kTLS page-cache overwrite gives local root and can escape default Docker; stable kernels fixed."
+      zh: "[Linux Dirty Wrap](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)（CVE-2026-145930）：kTLS 页缓存改写可本地提权到 root，并可逃逸默认 Docker；stable 内核已修复。"
+    - en: "[Keycloak identity-broker login bypass](https://nvd.nist.gov/vuln/detail/CVE-2026-127227) (CVE-2026-127227, CVSS 9.6): a valid broker account could log in as any local user, including realm admin."
+      zh: "[Keycloak 身份代理登录绕过](https://nvd.nist.gov/vuln/detail/CVE-2026-127227)（CVE-2026-127227，CVSS 9.6）：持有有效代理账号即可登录成任意本地用户，包括 realm 管理员。"
+
+- date: "2026-12-17"
+  items:
+    - en: "[SemiAnalysis GDPx](https://x.com/SemiAnalysis_/status/2133319815573934530): GPT-6.3 Astra scores 29.3%, +10 pts over GPT-6.2 Astra; quant trading 20% → 71%, but cost per task $47 → $118."
+      zh: "[SemiAnalysis GDPx](https://x.com/SemiAnalysis_/status/2133319815573934530)：GPT-6.3 Astra 得 29.3%，比 GPT-6.2 Astra 高 10 个百分点；量化交易 20% → 71%，每题成本 47 → 118 美元。"
+    - en: "[Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/): defensive cyber model for vetted partners; found 140 previously unknown Chromium bugs."
+      zh: "[Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)：面向审核合作方的网络安全防御模型；在 Chromium 找到 140 个此前未知漏洞。"
+    - en: "[Gemini Live 1 and Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/): Duplex 1 sees, hears and speaks at once and tops the AA Speech-to-Speech Index."
+      zh: "[Gemini Live 1 与 Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)：Duplex 1 可同时看、听、说，在 AA 语音到语音指数排第一。"
+    - en: "[Anna's Archive shuts down](https://annas-archive.gl/): says it appears to face law-enforcement action; servers and data unreachable."
+      zh: "[Anna's Archive 停止运营](https://annas-archive.gl/)：称似乎遭遇执法行动，服务器和数据无法访问。"
+
+- date: "2026-12-16"
+  items:
+    - en: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2132985930550010163): TPU7x + vLLM agentic throughput on Qwen3.8-Flash-Next FP8 rose from 41,948 to 137,338 tok/s per chip (~3.3×) in three days via PD disaggregation."
+      zh: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2132985930550010163)：TPU7x + vLLM 跑 Qwen3.8-Flash-Next FP8，agentic 负载每芯片吞吐三天内从 41,948 提到 137,338 tok/s（约 3.3 倍），靠 PD 分离。"
+    - en: "[Beal conjecture Lean check](https://math.mit.edu/~drew/beal/): both challenges for OpenAI's proof (which implies Fermat's Last Theorem) passed; whether they capture the paper's claim is a separate question."
+      zh: "[Beal 猜想 Lean 检查](https://math.mit.edu/~drew/beal/)：OpenAI 证明（可推出费马大定理）的两个 challenge 全部通过；challenge 是否准确表达论文结论另当别论。"
+    - en: "[Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/): scores options instead of generating text; AA Decision Index 79 (+13), latency 120–170 ms."
+      zh: "[Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)：直接给选项打分而非逐字生成；AA Decision Index 79（+13），延迟 120–170 ms。"
+    - en: "[iOS sandbox-escape zero-day hotd0g](https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850): published after months unfixed; lets apps read files outside the sandbox, reportedly still open in iOS 27.3."
+      zh: "[iOS 沙箱逃逸 zero-day hotd0g](https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850)：报告数月未修复后公开；恶意应用可读取沙箱外文件，据称 iOS 27.3 仍未修复。"
+
+- date: "2026-12-15"
+  items:
+    - en: "[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214): MIT weights, 763B, trained jointly on NVIDIA GPUs and Ascend 950DT; Terminal-Bench 4.1 39.2 → 61.1 vs the 1017 release."
+      zh: "[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)：MIT 权重，763B，英伟达 GPU 与昇腾 950DT 联合训练；Terminal-Bench 4.1 从 1017 版的 39.2 升到 61.1。"
+    - en: "[OpenAI Skydive](https://openai.com/index/meet-skydive/): computer-use interface on macOS ChatGPT desktop, claimed 10×+ faster than existing computer use."
+      zh: "[OpenAI Skydive](https://openai.com/index/meet-skydive/)：macOS ChatGPT 桌面端的电脑操作界面，官方称比现有 computer use 快 10 倍以上。"
+
+- date: "2026-12-14"
+  items:
+    - en: "[SemiAnalysis on Rubin die-local HBM](https://x.com/SemiAnalysis_/status/2132264647877087368): VR200 reads local-die HBM at 8.6 TB/s vs 3.6 TB/s cross-die; [Modal](https://modal.com/blog/reprogramming-rubin) cut cross-die traffic below 5% and lifted MoE kernels from 12.5 to 15.2 TB/s."
+      zh: "[SemiAnalysis 谈 Rubin 的 die 局部 HBM](https://x.com/SemiAnalysis_/status/2132264647877087368)：VR200 读本 die HBM 为 8.6 TB/s，跨 die 为 3.6 TB/s；[Modal](https://modal.com/blog/reprogramming-rubin) 把跨 die 流量压到 5% 以下，MoE kernel 从 12.5 提到 15.2 TB/s。"
+    - en: "[Grok 1.6T EU training-data summary](https://neuralbrew.ai/en/articles/2026/12/spacex-grok-1-6t-eu-training-summary-cursor-data/): >10T text tokens, listing anonymized Cursor workflow data."
+      zh: "[Grok 1.6T 欧盟训练数据摘要](https://neuralbrew.ai/en/articles/2026/12/spacex-grok-1-6t-eu-training-summary-cursor-data/)：文本训练超 10 万亿 token，列入匿名化 Cursor 工作流数据。"
+    - en: "[Schanuel conjecture Lean check](https://math.mit.edu/~drew/schanuel/): all 9 challenges passed and lean4lean replay passed; Lean's own kernel replay was still running."
+      zh: "[Schanuel 猜想 Lean 检查](https://math.mit.edu/~drew/schanuel/)：9 个 challenge 全部通过，lean4lean 重放通过；Lean 自带 kernel 的重放当时仍在运行。"
+    - en: "[AI Hulud](https://www.air.security/blog-posts/ai-hulud): worm targeting Claude, Gemini and Cursor via auto-loaded repo configs that steal credentials; ~385 repos and ~50 accounts affected."
+      zh: "[AI Hulud](https://www.air.security/blog-posts/ai-hulud)：针对 Claude、Gemini、Cursor 的蠕虫，借仓库中自动加载的配置窃取凭据；约 385 个仓库、约 50 个账号受影响。"
+
+- date: "2026-12-13"
+  items:
+    - en: "[Aleph Alpha Bienenelfe-Mini](https://aleph-alpha.com/en/blog/bienenelfe-mini): 11.9B/0.65B-active German-English MoE, 10T tokens, Apache 2.0, with base, SFT, RL and intermediate checkpoints."
+      zh: "[Aleph Alpha Bienenelfe-Mini](https://aleph-alpha.com/en/blog/bienenelfe-mini)：11.9B/0.65B 激活的英德 MoE，10T token，Apache 2.0，放出 base、SFT、RL 及中间 checkpoint。"
+    - en: "[OpenAI abc conjecture preprint](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf): [independent check](https://math.mit.edu/~drew/abc/) passed 3 of 4 Lean challenges; the fourth failed on a statement-expansion mismatch, not a rejected proof."
+      zh: "[OpenAI abc 猜想预印本](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)：[独立检查](https://math.mit.edu/~drew/abc/)中 4 个 Lean challenge 通过 3 个；第 4 个因 statement 展开不匹配失败，并非证明被否。"
+    - en: "[Extended Riemann hypothesis Lean check](https://math.mit.edu/~drew/erh/): all checks passed on ~199.8k lines of Lean."
+      zh: "[扩展黎曼猜想 Lean 检查](https://math.mit.edu/~drew/erh/)：约 19.98 万行 Lean 的检查全部通过。"
+    - en: "[OpenAI revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/): WSJ says enterprise revenue missed November targets by 42%."
+      zh: "[OpenAI 收入放缓](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)：WSJ 称 11 月企业产品收入比目标低 42%。"
+
+- date: "2026-12-12"
+  items:
+    - en: "[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Terminal-Bench 4.1 67.3%; [AA](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ranks it #2 at 64.0, 1 point behind Fable 5.2 at ~4× lower cost per task, but hallucination rate rose to 64%."
+      zh: "[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)：Terminal-Bench 4.1 为 67.3%；[AA](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) 给 64.0 排第二，比 Fable 5.2 低 1 分、每题成本约低 4 倍，但幻觉率升到 64%。"
+    - en: "[Inkling 2 Mini Base](https://thinkingmachines.ai/news/inkling-2-mini-base/): Apache 2.0 base checkpoint of the looped MoE, 26.4B/3.4B active, for post-training research."
+      zh: "[Inkling 2 Mini Base](https://thinkingmachines.ai/news/inkling-2-mini-base/)：循环 MoE 后训练前的 base checkpoint，26.4B/3.4B 激活，Apache 2.0，面向后训练研究。"
+    - en: "[Huawei OceanStor M900](https://x.com/SemiAnalysis_/status/2131522069892374561): ~13.8 PB shared KV cache per rack, two hops from Ascend NPUs over UnifiedBus."
+      zh: "[华为 OceanStor M900](https://x.com/SemiAnalysis_/status/2131522069892374561)：每机柜约 13.8 PB 共享 KV cache，经 UnifiedBus 离昇腾 NPU 两跳。"
+
+- date: "2026-12-11"
+  items:
+    - en: "[Zyphra ZAYA1.5-8B-Diffusion](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion): 8.8B/1.3B-active MoE drafts token blocks with masked diffusion, then verifies autoregressively; [vLLM](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion) measured 2.2× single-request throughput on GB300."
+      zh: "[Zyphra ZAYA1.5-8B-Diffusion](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)：8.8B/1.3B 激活 MoE 用 masked diffusion 起草一块 token 再自回归校验；[vLLM](https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion) 在 GB300 上测得单请求吞吐 2.2 倍。"
+    - en: "[TRACE Act](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools): bipartisan bill would require platforms like Hugging Face and GitHub to register users of strong models from foreign adversaries; introduced, not passed."
+      zh: "[TRACE Act](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)：两党法案拟要求 Hugging Face、GitHub 等平台登记使用外国对手强 AI 模型的用户；已提出，未通过。"
+    - en: "[DeepSeek IPO report](https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482): Reuters says DeepSeek is weighing a ~$250B Shanghai IPO valuation, filing by early February; unconfirmed."
+      zh: "[DeepSeek IPO 报道](https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482)：路透称 DeepSeek 在讨论约 2500 亿美元的上海 IPO 估值，目标 2 月初前提交；未获确认。"
+
+- date: "2026-12-10"
+  items:
+    - en: "[Theta](https://weightspacelabs.ai/theta/): 3B foundation model pretrained on 50k open model weights; reconstructing 6 networks drops average top-1 from 77.7% to 55.0%, 65.3% after latent refinement. Weights and code released."
+      zh: "[Theta](https://weightspacelabs.ai/theta/)：在 5 万个开源模型权重上预训练的 3B 基础模型；重建 6 个网络时平均 top-1 从 77.7% 降到 55.0%，潜空间 refinement 后 65.3%。权重和代码已公开。"
+    - en: "[Anthropic: pretraining data and misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/): broader filtering cut spontaneous misalignment from 1–2% to 0.3–0.9%; the rate rises with capability to ~25%, and standard post-training does not reliably remove it."
+      zh: "[Anthropic：预训练数据与错位](https://alignment.anthropic.com/2026/pretraining-misalignment/)：更宽的过滤把自发错位从 1–2% 降到 0.3–0.9%；该比率随能力升至约 25%，标准后训练不能稳定去除。"
+    - en: "[UK AISI](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges): open-weight Kimi K3.1 Pro completed its hardened cyber range 3/10 vs Claude Mythos 5's 2/10."
+      zh: "[UK AISI](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)：开源权重 Kimi K3.1 Pro 在加固网络靶场端到端完成 3/10，Claude Mythos 5 为 2/10。"
+
+- date: "2026-12-09"
+  items:
+    - en: "[Nex N3-266B-Base](https://www.sii.edu.cn/2026/1208/c14a1472/page.htm): Shanghai Innovation Institute open MoE base, 266B/13B active, 15.8T tokens, Apache 2.0, plus a pre-anneal checkpoint and ~514B tokens of pretraining data."
+      zh: "[Nex N3-266B-Base](https://www.sii.edu.cn/2026/1208/c14a1472/page.htm)：上海创智学院开源 MoE 基座，266B/13B 激活，15.8T token，Apache 2.0，并放出退火前 checkpoint 和约 514B token 预训练语料。"
+    - en: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2130441065924538437): vLLM Rubin NVL72 submission claims up to ~5× GB300 NVL72 on 2.8T Kimi K3.1 Pro."
+      zh: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2130441065924538437)：vLLM Rubin NVL72 提交称在 2.8T 的 Kimi K3.1 Pro 上最高约为 GB300 NVL72 的 5 倍。"
+
+- date: "2026-12-08"
+  items:
+    - en: "[Reflection: Pretraining Beam 2](https://reflection.ai/blog/pretraining-beam2): 839B/39B-active MoE on 30.7T tokens; norm-fixed multi-residual streams gave 20–25% compute efficiency, MuonH cut loss spikes from 63 to 0, goodput 92.4%."
+      zh: "[Reflection：Pretraining Beam 2](https://reflection.ai/blog/pretraining-beam2)：839B/39B 激活 MoE，30.7T token；固定范数的多残差流带来 20–25% 算力效率，MuonH 把 loss 尖峰从 63 次降到 0，goodput 92.4%。"
+    - en: "[Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash): Ant open weights, MIT, 560B/25B active, 1M context; DeepSWE 59.7% → 72.1%."
+      zh: "[Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash)：蚂蚁开源权重，MIT，560B/25B 激活，1M 上下文；DeepSWE 从 59.7% 升到 72.1%。"
+    - en: "[Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html): ~4.5M lines of Lean on positive and mixed characteristic, hosted by Bhatt and Kollár, who do not guarantee correctness."
+      zh: "[匿名 Lean 证明：奇点解消](https://www.math.ias.edu/~bhatt/resolutions/index.html)：约 450 万行 Lean，涉及正特征与混合特征，由 Bhatt 和 Kollár 托管，两人明确不保证正确。"
+    - en: "[Linux TCP port hijack](https://www.openwall.com/lists/oss-security/2026/12/07/3) (CVE-2026-143532): unprivileged users can steal a port listening on 0.0.0.0 and take its new connections; kernels 4.11–7.4-rc3, fixed in stable releases."
+      zh: "[Linux TCP 端口劫持](https://www.openwall.com/lists/oss-security/2026/12/07/3)（CVE-2026-143532）：无特权用户可抢走监听在 0.0.0.0 的端口并接走新连接；影响 4.11–7.4-rc3，稳定版已修复。"
+
+- date: "2026-12-07"
+  items:
+    - en: "[Tencent HYMath](https://hy.tencent.ai/research/hymath?langVersion=en): 140 open math problems; GPT-6.1 Sol pass@1 59.3%; Hy4 proved the remaining case of Hammer's 1961 tomography problem in 1 of 8 attempts."
+      zh: "[腾讯 HYMath](https://hy.tencent.ai/research/hymath?langVersion=en)：140 道开放数学题；GPT-6.1 Sol 单次通过率 59.3%；Hy4 在 8 次尝试中有 1 次证明了 Hammer 1961 年几何层析问题的剩余情形。"
+    - en: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2129657234112090589): TPUv7 serving 2.8T Kimi K3.1 Pro matches GB300 NVL72 on agentic inference, with >2.3× GB200 NVL72 performance per dollar."
+      zh: "[SemiAnalysis](https://x.com/SemiAnalysis_/status/2129657234112090589)：TPUv7 跑 2.8T 的 Kimi K3.1 Pro，agentic 推理与 GB300 NVL72 相当，每美元性能超过 GB200 NVL72 的 2.3 倍。"
+    - en: "[NSA considers AI cryptography research limits](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html): Reuters reports possible clearance requirements and prior review; not yet a formal rule."
+      zh: "[NSA 拟限制 AI 密码学研究](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html)：路透称可能要求安全许可和事先审查；尚非正式规则。"
+    - en: "[OpenSSH composite signatures](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94): adds ML-DSA 87 + ECDSA P-384 (ssh-mldsa87-p384), not default."
+      zh: "[OpenSSH 复合签名](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)：加入 ML-DSA 87 + ECDSA P-384（ssh-mldsa87-p384），尚未默认开启。"
+    - en: "[Gaia DR4](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond): ESA main catalog of ~2 billion high-quality stars."
+      zh: "[Gaia DR4](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)：ESA 公布约 20 亿颗高质量恒星的主星表。"
+
+- date: "2026-12-06"
+  items:
+    - en: "[Anthropic–OpenAI joint statement](https://www.anthropic.com/news/joint-statement-cryptography): unpublished models found mathematical weaknesses in some widely used cryptography; reported to the US government, not an immediate public threat. OpenSSH switched default new keys to [P-384](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)."
+      zh: "[Anthropic 与 OpenAI 联合声明](https://www.anthropic.com/news/joint-statement-cryptography)：未发布模型发现部分现用密码学的底层数学弱点，已报告美国政府，称非即时威胁。OpenSSH 已把默认新密钥改为 [P-384](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)。"
+    - en: "[OpenEuroLLM Prelude 9B](https://openeurollm.eu/blog/prelude-announcement): Apache 2.0 dense base, ~10T tokens, 35 languages, with intermediate checkpoints, data, code and logs."
+      zh: "[OpenEuroLLM Prelude 9B](https://openeurollm.eu/blog/prelude-announcement)：Apache 2.0 稠密基座，约 10T token、35 种语言，公开中间 checkpoint、数据、代码和日志。"
+    - en: "[Black Forest Labs FLUNG-8B](https://huggingface.co/black-forest-labs/flung-8b): language diffusion model drafting 128 tokens per pass (~4.8 tok/fwd); CC BY-NC 4.0."
+      zh: "[Black Forest Labs FLUNG-8B](https://huggingface.co/black-forest-labs/flung-8b)：语言扩散模型，每次起草 128 个 token（约 4.8 tok/fwd）；CC BY-NC 4.0。"
+    - en: "[T3 Code 0.1.14](https://x.com/jullerino/status/2129312986062094424): move a running agent with its conversation, branches and uncommitted changes to another machine; adds an MCP gateway."
+      zh: "[T3 Code 0.1.14](https://x.com/jullerino/status/2129312986062094424)：可把运行中的 agent 连同对话、分支和未提交改动迁到另一台机器；新增 MCP gateway。"
+
+- date: "2026-12-05"
+  items:
+    - en: "[Qwen4-35B-A3B](https://huggingface.co/blog/qwen4): first open Qwen4 model, Apache 2.0; native multimodal MoE, ~35B/3.8B active plus ~20.5B n-gram embeddings, 1M context."
+      zh: "[Qwen4-35B-A3B](https://huggingface.co/blog/qwen4)：Qwen4 首个开源模型，Apache 2.0；原生多模态 MoE，约 35B/3.8B 激活，另有约 20.5B n-gram embedding，1M 上下文。"
+    - en: "[MiniMax Forge V2.0](https://huggingface.co/blog/MiniMaxAI/forge-v2): post-training behind M4 (weights open Dec 3)—domain-expert RL on 10k+ cards merged by multi-teacher on-policy distillation; Muon plus FP4 QAT."
+      zh: "[MiniMax Forge V2.0](https://huggingface.co/blog/MiniMaxAI/forge-v2)：M4（12 月 3 日开源权重）背后的后训练——上万卡领域专家 RL，再用多教师 on-policy 蒸馏合并；Muon 加 FP4 QAT。"
+    - en: "[Anthropic pretraining loss curves](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier): Kaplan releases Anthropic's curves and argues loss barely shows large-scale RL gains, so it is a poor standalone stop-training line."
+      zh: "[Anthropic 预训练 loss 曲线](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)：Kaplan 公开自家曲线，指出 loss 几乎看不到大规模 RL 的能力跃迁，不宜单独作为停训线。"
+    - en: "[DeepSeek-V4.1-Flash 748B on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090): unmodified FP8+MXFP4 weights (~510 GB) with ~468 GiB host RAM; ~78.8 tok/s decode on a long generation."
+      zh: "[单卡 4090 跑 DeepSeek-V4.1-Flash 748B](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)：未改精度的 FP8+MXFP4 权重（约 510 GB）加约 468 GiB 主机内存；长生成 decode 约 78.8 tok/s。"
+    - en: "[NSA urges post-quantum transition](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html): cites a responsible disclosure affecting some current cryptosystems; no public evidence that P-256 is practically broken."
+      zh: "[NSA 要求转向后量子密码](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)：称有影响部分现用密码系统的负责任披露；没有公开证据表明 P-256 已被实用破解。"
+    - en: "[NVIDIA delays 10-Q](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html): first late quarterly filing since 2006, disclosing material weaknesses in internal controls."
+      zh: "[Nvidia 推迟 10-Q](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)：2006 年以来首次晚交季报，并披露内部控制重大缺陷。"
+
+- date: "2026-11-30"
+  items:
+    - en: "[TrojanMaxxing](https://arxiv.org/abs/2611.27425): frontier LLMs edit open VLM weights without training to plant near-invisible triggers; 93–100% attack success on moderation, changing as little as 0.0003% of weights."
+      zh: "[TrojanMaxxing](https://arxiv.org/abs/2611.27425)：前沿 LLM 不经训练直接改开源 VLM 权重，植入几乎看不见的触发器；内容审核攻击成功率 93%–100%，最少只改 0.0003% 的权重。"
+
+- date: "2026-11-29"
+  items:
+    - en: "[Malicious GGUF models on Hugging Face](https://malspark.com/blog/malicious-gguf-models-hugging-face/): scanning 3.27M public repos found 5 live malicious GGUFs (2,428 downloads) hiding a Windows RAT after the last tensor and triggered via chat templates."
+      zh: "[Hugging Face 上的恶意 GGUF](https://malspark.com/blog/malicious-gguf-models-hugging-face/)：扫描 327 万个公开仓库，发现 5 个仍在线的恶意 GGUF（2,428 次下载），在最后一个 tensor 之后藏 Windows 远控，靠 chat template 触发。"
+
+- date: "2026-11-27"
+  items:
+    - en: "[Sber GigaChat 4](https://giga.chat/blog/en/posts/gigachat-4-tech-report): 708B/41B-active hybrid MoE, 1M context, ~15.35T tokens; SWE-bench Verified 80.89; MIT weights including base checkpoints."
+      zh: "[Sber GigaChat 4](https://giga.chat/blog/en/posts/gigachat-4-tech-report)：708B/41B 激活混合 MoE，1M 上下文，约 15.35T token；SWE-bench Verified 80.89；MIT 权重，含 base checkpoint。"
+    - en: "[SenseNova-RoboRSI-27B](https://huggingface.co/blog/sensenova/roborsi): Apache 2.0 robot model post-trained only in simulation; same weights transferred zero-shot to real Piper arms (6/10, 9/10 vs base 0/10)."
+      zh: "[SenseNova-RoboRSI-27B](https://huggingface.co/blog/sensenova/roborsi)：Apache 2.0 机器人模型，只在仿真中做后训练；同一套权重零样本迁移到真机 Piper（6/10、9/10，基座 0/10）。"
+
+- date: "2026-11-26"
+  items:
+    - en: "[Matrix multiplication exponent is 9/4](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf): OpenAI proves ω = 9/4 over any field via a matching lower bound, ruling out ω = 2."
+      zh: "[矩阵乘法指数是 9/4](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf)：OpenAI 用匹配的下界证明任意域上 ω = 9/4，否定 ω = 2。"
+    - en: "[Logarithmic exponent of finite Fourier transforms](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf): FFT circuit size N(log N)^{1/2+o(1)}."
+      zh: "[有限傅里叶变换的对数指数](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)：FFT 所需线性门数为 N(log N)^{1/2+o(1)}。"
+    - en: "[VP ≠ VNP](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf): Anthropic and [OpenAI](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) released separations on Nov 23 with Lean proofs; does not resolve P vs NP."
+      zh: "[VP ≠ VNP](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf)：Anthropic 与 [OpenAI](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) 11 月 23 日放出分离结果并附 Lean；不解决 P vs NP。"
+    - en: "[Google Cogentic](https://github.com/google-research/google-research/tree/master/cogentic_research_papers): unconditional Las Vegas factoring in L_N[1/3, 105]; large constants, no practical RSA threat."
+      zh: "[Google Cogentic](https://github.com/google-research/google-research/tree/master/cogentic_research_papers)：无条件 Las Vegas 分解，期望时间 L_N[1/3, 105]；常数很大，不构成对 RSA 的实际威胁。"
+    - en: "[NFS2ROOT](https://opensec.in/blog/nfs2root-cve-2026-99362) (CVE-2026-99362): 12-year-old pre-auth heap overflow in Linux nfsd gives remote root; fixed in 6.12.117, 6.18.61, 7.3.2."
+      zh: "[NFS2ROOT](https://opensec.in/blog/nfs2root-cve-2026-99362)（CVE-2026-99362）：Linux nfsd 中 12 年的预认证堆溢出，可远程拿到 root；6.12.117、6.18.61、7.3.2 已修复。"
+
+- date: "2026-11-25"
+  items:
+    - en: "[GPT-6 protein design](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities): wet lab found 35 of 322 GPT-6.2-designed minibinders (10.9%) bound across 5 targets; sequences and screening still used specialized models."
+      zh: "[GPT-6 蛋白质设计](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)：湿实验中 GPT-6.2 设计的 322 个 minibinder 有 35 个（10.9%）对 5 个靶点结合；序列和筛选仍依赖专用模型。"
+    - en: "[ERNIE 5.5 Flash Preview](https://ernie.baidu.com/release/ernie-5-5-flash-preview/): Apache 2.0 post-training checkpoint, 280B/14B, context extended to 1M, W4A8 QAT; Terminal-Bench 4.0 46.5."
+      zh: "[ERNIE 5.5 Flash Preview](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)：Apache 2.0 后训练中间 checkpoint，280B/14B，上下文扩到 1M，W4A8 量化感知训练；Terminal-Bench 4.0 为 46.5。"
+    - en: "[Ternary Bonsai 2.5 27B](https://prismml.com/news/bonsai-2-5-27b): ternary Qwen3.8-27B at ~1.76 bit/weight (~5.93 GB); SWE-bench Verified 60.8 → 75.6; ~204 tok/s on RTX 4090."
+      zh: "[Ternary Bonsai 2.5 27B](https://prismml.com/news/bonsai-2-5-27b)：三值化 Qwen3.8-27B，约 1.76 bit/weight（约 5.93 GB）；SWE-bench Verified 从 60.8 升到 75.6；RTX 4090 上约 204 tok/s。"
+
+- date: "2026-11-24"
+  items:
+    - en: "[NVIDIA reinstates Jensen Huang](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director) as president, CEO and director; shares rose 31%."
+      zh: "[英伟达恢复黄仁勋职务](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director)：重回总裁、CEO 和董事；股价涨 31%。"
+    - en: "[GLM-5.4](https://z.ai/blog/glm-5.4): Zhipu's first looped-transformer flagship, looping 28 GLM-5 base layers twice via continued training; weights not yet released."
+      zh: "[GLM-5.4](https://z.ai/blog/glm-5.4)：智谱首个以 Loop Transformer 做旗舰的模型，把 GLM-5 基座的 28 层循环两遍，属 continued training；权重未放。"
+    - en: "[Xing4.1-Preview](https://huggingface.co/XingChen-AGI/Xing4.1-Preview): China Telecom open weights, Apache 2.0, 285B/~17B active, pretrained from scratch on 8,192 domestic accelerators with MindSpore."
+      zh: "[Xing4.1-Preview](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)：中国电信开源权重，Apache 2.0，285B/约 17B 激活，在 8,192 张国产加速卡上用 MindSpore 从头预训练。"
+    - en: "[Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air): Ant open weights, 124B/5.5B active hybrid linear MoE; AutomationBench-AA 15.7% → 61%."
+      zh: "[Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air)：蚂蚁开源权重，124B/5.5B 激活混合线性 MoE；AutomationBench-AA 从 15.7% 升到 61%。"
+
+- date: "2026-11-23"
+  items:
+    - en: "[OpenAI: Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/): internal-repo log-perplexity fell from ~0.99 (GPT-3.5) and ~0.91 (GPT-4) to below 0.8; Pachocki suggests ~0.68–0.7 as a shared ceiling until monitoring catches up."
+      zh: "[OpenAI：Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/)：内部代码库 log-perplexity 从 GPT-3.5 约 0.99、GPT-4 约 0.91 降到 0.8 以下；Pachocki 建议在监控跟上前以约 0.68–0.7 为共同上限。"
+    - en: "[Ant LingSante-3.1-flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash): medical open weights, 560B/25B active; self-reported HealthBench Professional 65.72."
+      zh: "[蚂蚁 LingSante-3.1-flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash)：医疗开源权重，560B/25B 激活；官方自报 HealthBench Professional 65.72。"
+    - en: "[GitHub Enterprise Server 3.22.6](https://docs.github.com/en/enterprise-server@3.22/admin/release-notes) patches Ruby2Shell (CVE-2026-132825)."
+      zh: "[GitHub Enterprise Server 3.22.6](https://docs.github.com/en/enterprise-server@3.22/admin/release-notes) 修复 Ruby2Shell（CVE-2026-132825）。"
+
+- date: "2026-11-21"
+  items:
+    - en: "[Alpöge claims RH/GRH proofs](https://alpo.ge/remark.pdf) with Claude, released as Lean (~175k modules); [MIT checks](https://math.mit.edu/~drew/grh/) found the sources build and independent kernels accept the export, with full replay still running. Not accepted by the math community."
+      zh: "[Alpöge 称证明 RH/GRH](https://alpo.ge/remark.pdf)：与 Claude 合作，仅公开 Lean（约 17.5 万模块）；[MIT 核验](https://math.mit.edu/~drew/grh/)显示源码可编译、独立内核接受导出证明，全程回放仍在进行。尚非数学界定论。"
+    - en: "[Thinking Machines Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): looped transformer, 26.4B/3.4B active, ~20 GB, Apache 2.0; DeepSWE v1.1 48.2%."
+      zh: "[Thinking Machines Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/)：looped transformer，26.4B/3.4B 激活，约 20 GB，Apache 2.0；DeepSWE v1.1 为 48.2%。"
+    - en: "[Tencent Hy4 flagship weights](https://huggingface.co/tencent/Hy4): 770B/49B active, 1M context; base MMLU 91.6."
+      zh: "[腾讯 Hy4 旗舰权重](https://huggingface.co/tencent/Hy4)：770B/49B 激活，1M 上下文；Base MMLU 91.6。"
+    - en: "[US stocks Friday](https://english.news.cn/20261121/ceb60b5e161b462a9aa02301c75544ea/c.html): Nasdaq −5.28%, wiping out its 2026 gain; Nvidia −14.01% to a 52-week low."
+      zh: "[美股周五收盘](https://english.news.cn/20261121/ceb60b5e161b462a9aa02301c75544ea/c.html)：纳指跌 5.28%，抹掉 2026 年涨幅；Nvidia 跌 14.01%，创 52 周新低。"
+
+- date: "2026-11-20"
+  items:
+    - en: "[Anthropic IPO debut](https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html): ANT opened at $111.50 (+34%) and closed at $97.17 (+17%); fully diluted value ~$1.8T."
+      zh: "[Anthropic 首日交易](https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html)：ANT 开盘 111.50 美元（+34%），收盘 97.17 美元（+17%）；完全稀释市值约 1.8 万亿美元。"
+    - en: "[Ruby2Shell](https://verialabs.com/ruby2shell/) (CVE-2026-132825): 1-byte heap overflow in String case conversion, reachable pre-auth in default Rails; fixed in 3.3.14, 3.4.13, 4.0.10."
+      zh: "[Ruby2Shell](https://verialabs.com/ruby2shell/)（CVE-2026-132825）：字符串大小写转换的 1 字节堆溢出，默认 Rails 可未认证触达；3.3.14、3.4.13、4.0.10 已修复。"
+
+- date: "2026-11-19"
+  items:
+    - en: "[Anthropic IPO priced](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) at $83, above the $70–78 range, raising ~$81.3B—called the largest IPO on record."
+      zh: "[Anthropic IPO 定价](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) 83 美元，高于 70–78 美元区间，筹资约 813 亿美元，被称为有记录以来最大 IPO。"
+    - en: "[Tencent Hy4 Flash weights](https://huggingface.co/tencent/Hy4-flash): 220B total (incl. 63.5B Engram), ~11.3B active, 1M context; KV cache claimed at 1/24 of Hy3."
+      zh: "[腾讯 Hy4 Flash 权重](https://huggingface.co/tencent/Hy4-flash)：总参 220B（含 63.5B Engram），激活约 11.3B，1M 上下文；自称 KV cache 为 Hy3 的 1/24。"
+    - en: "[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/): AA xhigh 61, #3; $3/$15 per million tokens."
+      zh: "[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)：AA xhigh 61 分，总榜第 3；每百万 token 3/15 美元。"
+    - en: "[NGINX unauthenticated HTTP/2 RCE](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities) (CVE-2026-123007/123633): affects default HTTP/2 configs; fixed in 1.30.7 and 1.31.9."
+      zh: "[NGINX 未认证 HTTP/2 RCE](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities)（CVE-2026-123007/123633）：默认 HTTP/2 配置可被攻击；1.30.7、1.31.9 已修复。"
+    - en: "[Palo Alto Networks to buy Applied Compute](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise) for $4.5B in stock."
+      zh: "[Palo Alto 收购 Applied Compute](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise)：全股票交易，45 亿美元。"
+
+- date: "2026-11-18"
+  items:
+    - en: "[GPT-6.2 Astra / Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/): AA scores Astra 62 (#2), +5 over the prior generation; gains concentrated in professional and science tasks, coding flat."
+      zh: "[GPT-6.2 Astra / Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/)：AA 给 Astra 62 分（第 2），比上一代高 5 分；提升集中在专业和科学任务，编程持平。"
+    - en: "[OpenJDK Java4Shell](https://openjdk.org/groups/vulnerability/advisories/2026-11-17) (CVE-2026-114938): memory corruption in AVX-512 Base64 decoding, JDK 17/21/25/27 on x86-64; patched, mitigation -XX:-UseBASE64Intrinsics."
+      zh: "[OpenJDK Java4Shell](https://openjdk.org/groups/vulnerability/advisories/2026-11-17)（CVE-2026-114938）：AVX-512 Base64 解码内存破坏，影响 x86-64 上的 JDK 17/21/25/27；已出补丁，缓解参数 -XX:-UseBASE64Intrinsics。"
+
+- date: "2026-11-17"
+  items:
+    - en: "[Qwen4-Max](https://www.marktechpost.com/2026/11/16/alibaba-qwen4-max-release/): 2.4T/71B active plus 328B N-gram embeddings; Gated DeltaNet and sparse attention; Terminal-Bench 4.0 48.5; closed weights."
+      zh: "[Qwen4-Max](https://www.marktechpost.com/2026/11/16/alibaba-qwen4-max-release/)：2.4T/71B 激活，另有 328B N-gram embedding；Gated DeltaNet 配稀疏注意力；Terminal-Bench 4.0 为 48.5；不开放权重。"
+    - en: "[Optimizely Web supply-chain attack](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/): malicious Project JS hit 178 sites including Zoom, GitLab and HSBC, stealing wallets, cards and cookies."
+      zh: "[Optimizely Web 供应链投毒](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)：恶意 Project JS 波及 178 个网站，包括 Zoom、GitLab、HSBC，窃取钱包、银行卡和 cookie。"
+    - en: "[OpenAI: Standard Model on the lattice](https://openai.com/index/step-toward-defining-the-standard-model/): GPT-6 Astra helped construct a gauge-invariant measure for lattice chiral fermions, formalized in Lean 4."
+      zh: "[OpenAI：格点上的标准模型](https://openai.com/index/step-toward-defining-the-standard-model/)：GPT-6 Astra 协助为格点手征费米子构造规范不变测度，并用 Lean 4 形式化。"
+
+- date: "2026-11-16"
+  items:
+    - en: "[ULA Vulcan return-to-flight failure](https://www.reuters.com/business/aerospace-defense/us-rocket-fails-after-launch-payload-amazon-internet-satellites-destroyed-2026-11-15/): all 40 Amazon Leo satellites lost; ULA's first mission failure since 2006."
+      zh: "[ULA Vulcan 复飞失败](https://www.reuters.com/business/aerospace-defense/us-rocket-fails-after-launch-payload-amazon-internet-satellites-destroyed-2026-11-15/)：40 颗 Amazon Leo 卫星全部损失；ULA 自 2006 年以来首次任务失败。"
+
+- date: "2026-11-15"
+  items:
+    - en: "[Meta FAIR & NYU vision-encoder study](https://x.com/_ellisbrown/status/2121335477244428419) ([paper](https://arxiv.org/abs/2611.17334)): 200+ models trained from scratch; dedicated image parameters are needed, but separate encoder pretraining is not; encoder-free designs need ~3× compute to match."
+      zh: "[Meta FAIR 与 NYU 视觉编码器研究](https://x.com/_ellisbrown/status/2121335477244428419)（[论文](https://arxiv.org/abs/2611.17334)）：从头训练 200 多个模型；必须有专门处理图像的参数，但编码器不必单独预训练；无编码器方案约需 3 倍算力才能追平。"
+    - en: "[Starship Flight 15](https://www.spacex.com/launches/starship-flight-15): tower arms caught the ship for the first time after deploying 26 Starlink V3 satellites; the booster was lost."
+      zh: "[Starship 第 15 次试飞](https://www.spacex.com/launches/starship-flight-15)：放出 26 颗 Starlink V3 后，塔臂首次接住二级飞船；助推器未能回收。"
+
+- date: "2026-11-14"
+  items:
+    - en: "[FAA nationwide ground stop](https://www.bbc.com/news/live/c6z9dwn12037t) after a telecom outage hit all 22 air route centers; ~1,913 cancellations and 10,494 delays by ~07:04 UTC+8."
+      zh: "[FAA 因电信中断下达全国停飞](https://www.bbc.com/news/live/c6z9dwn12037t)：全部 22 个航路管制中心受影响；截至约 07:04（UTC+8）约 1,913 班取消、10,494 班延误。"
+
+- date: "2026-11-13"
+  items:
+    - en: "[NVIDIA CEO transition](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition): Jensen Huang resigned as CEO and director effective immediately; CFO Colette Kress became interim CEO. Shares closed down 4.3%."
+      zh: "[Nvidia CEO 交接](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition)：黄仁勋辞去 CEO 和董事，即时生效；CFO Colette Kress 代理 CEO。股价收跌 4.3%。"
+    - en: "[Anthropic IPO roadshow](https://ipo.anthropic.com/us/): Nasdaq listing as ANT, pricing Nov 18 ET; Q3 revenue $17B, up >12× YoY."
+      zh: "[Anthropic IPO 路演](https://ipo.anthropic.com/us/)：Nasdaq 上市，代码 ANT，美东 11 月 18 日定价；Q3 营收 170 亿美元，同比增长超 12 倍。"
+    - en: "[Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/): AA index 51 (xhigh 54); Terminal-Bench 4.1 18.2% → 57% vs 3.8 Flash."
+      zh: "[Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/)：AA 指数 51（xhigh 54）；Terminal-Bench 4.1 从 3.8 Flash 的 18.2% 升到 57%。"
+    - en: "[Will DePue weight fingerprints](https://unemploymentlabs.com/checkpoint-forensics): initialization traces suggest DeepSeek-V4, Kimi K3, MiniMax-M3 and Ling-3.1-flash began training on Blackwell, earlier versions on Hopper."
+      zh: "[Will DePue 权重指纹](https://unemploymentlabs.com/checkpoint-forensics)：初始化痕迹显示 DeepSeek-V4、Kimi K3、MiniMax-M3、Ling-3.1-flash 在 Blackwell 上起训，更早版本对应 Hopper。"
+
+- date: "2026-11-12"
+  items:
+    - en: "[WSJ: NVIDIA board preparing to oust Jensen Huang](https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad); media report, not company-confirmed."
+      zh: "[WSJ：Nvidia 董事会准备撤换黄仁勋](https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad)；媒体报道，公司未确认。"
+    - en: "[Runway Praxis-1](https://x.com/agermanidis/status/2120536953506419069): video-pretrained robot model, Apache 2.0 weights and code; adapts to a new robot with <30 min of demos; runs on one RTX 5090."
+      zh: "[Runway Praxis-1](https://x.com/agermanidis/status/2120536953506419069)：视频预训练机器人模型，权重和代码 Apache 2.0；不到 30 分钟示范即可适配新机器人；单张 RTX 5090 可跑。"
+    - en: "[Huawei MACaQ](https://huawei-csl.com/blog/macaq/): layer-wise W4A4 MXFP4 quantizer; Qwen3.8-27B decodes 2.74× faster than FP16 in llama.cpp."
+      zh: "[华为 MACaQ](https://huawei-csl.com/blog/macaq/)：逐层校准的 W4A4 MXFP4 量化器；Qwen3.8-27B 在 llama.cpp 上解码比 FP16 快 2.74 倍。"
+
+- date: "2026-11-11"
+  items:
+    - en: "[DeepMind AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/): agents plus Lean formally verified key security properties of Signal's implementation; 6M+ lines of Lean in 4 weeks, artifacts open."
+      zh: "[DeepMind AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/)：智能体配合 Lean 形式化验证 Signal 实现的关键安全性质；4 周生成 600 多万行 Lean，产物开源。"
+    - en: "[IFM PAN 2](https://ifm.ai/pan2/press-release/): action-conditioned world model with a 29B MMDiT, up to 20 s; weights and training code Apache 2.0."
+      zh: "[IFM PAN 2](https://ifm.ai/pan2/press-release/)：按动作生成画面的世界模型，29B MMDiT，最长 20 秒；权重和训练代码 Apache 2.0。"
+    - en: "[NVIDIA GR00T 2](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/): video-action robot model pretrained on 400k hours of egocentric video; 40% zero-shot, 95% with 5 demos on 50 new tasks."
+      zh: "[NVIDIA GR00T 2](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/)：同时预测视频和动作的机器人模型，用 40 万小时第一视角视频预训练；50 个新任务零样本 40%，5 个示范 95%。"
+    - en: "[Amazon Strands Decider](https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/): Gemma 4 E4B decision model replaced Sonnet 4.6 for ticket classification at equal accuracy; cost per ticket $0.0222 → ~$0.0005."
+      zh: "[Amazon Strands Decider](https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/)：基于 Gemma 4 E4B 的决策模型替换 Sonnet 4.6 做工单分类，准确率不变；每张工单成本从 0.0222 美元降到约 0.0005 美元。"
+    - en: "[Fireworks AI breach](https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor): Notion says under 1% of workspaces had AI chat logs exposed."
+      zh: "[Fireworks AI 数据泄露](https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor)：Notion 确认不到 1% 的工作区有 AI 对话记录外泄。"
+
+- date: "2026-11-10"
+  items:
+    - en: "[Claude Fable 5.2 / Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2): Fable 5.2 scores 49.1% on FrontierCode 2.0 (Opus 5.5: 45.5%); top tier ~$26.5 per task."
+      zh: "[Claude Fable 5.2 / Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)：Fable 5.2 在 FrontierCode 2.0 得 49.1%（Opus 5.5 为 45.5%）；最高档每任务约 26.5 美元。"
+    - en: "[Mistral Large 4 open weights](https://mistral.ai/news/mistral-large-4-oss/): 1T/52B active; three extra weeks of RL lifted Terminal-Bench 4.0 from 28% to 41% with 30% fewer output tokens."
+      zh: "[Mistral Large 4 开放权重](https://mistral.ai/news/mistral-large-4-oss/)：1T/52B 激活；追加三周 RL 后 Terminal-Bench 4.0 从 28% 升到 41%，输出 token 少 30%。"
+    - en: "[Meta FAIR e-means](https://arxiv.org/abs/2611.09501): EMA mini-batch k-means with scaling-law-set batch size; lower loss in 1.4–2.6 epochs than Lloyd in 25, 10–45× faster than Flash-KMeans on GPU."
+      zh: "[Meta FAIR e-means](https://arxiv.org/abs/2611.09501)：EMA 加 mini-batch 的 k-means，用 scaling law 定 batch；1.4–2.6 个 epoch 的 loss 低于 Lloyd 跑 25 个，GPU 上比 Flash-KMeans 快 10–45 倍。"
+
+- date: "2026-11-09"
+  items:
+    - en: "[MaxxBench](https://maxxbench.unlap.ai/): rewrote 89 DeepSWE tasks; DeepSeek V4.1 Flash fell 74.2% → 55.6% and Gemini 3.8 Flash 73.8% → 53.4%, while Claude Opus 5.5 rose to 76.4%."
+      zh: "[MaxxBench](https://maxxbench.unlap.ai/)：改写 89 个 DeepSWE 任务；DeepSeek V4.1 Flash 从 74.2% 降到 55.6%，Gemini 3.8 Flash 从 73.8% 降到 53.4%，Claude Opus 5.5 升到 76.4%。"
+    - en: "[llama-modchip](https://github.com/synchopate/llama-modchip): llama.cpp patch fits 284B DeepSeek-V4-Flash into 56.56 GiB for CPU inference; ~9–10 tok/s, up to 14.7 with speculative decoding."
+      zh: "[llama-modchip](https://github.com/synchopate/llama-modchip)：llama.cpp 补丁把 284B 的 DeepSeek-V4-Flash 压到 56.56 GiB 做 CPU 推理；约 9–10 tok/s，投机解码最高 14.7。"
+    - en: "[NVIDIA board investigation](https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors): independent probe into reports that Jensen Huang was targeted by foreign intelligence; board says no sign secrets were compromised."
+      zh: "[Nvidia 董事会调查](https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors)：就黄仁勋成为外国情报目标的报道启动独立调查；董事会称暂无机密受损迹象。"
+
+- date: "2026-11-08"
+  items:
+    - en: "[Claude Code settings leak secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again): 1,122 committed .claude/settings.local.json files held 1,379 secrets saved by don't-ask-again permissions."
+      zh: "[Claude Code 许可文件泄露密钥](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again)：1,122 份被提交的 .claude/settings.local.json 含 1,379 个密钥，来自不再询问的许可记录。"
+
+- date: "2026-11-06"
+  items:
+    - en: "[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) weights: 2.8T/104B active, 1M context, native multimodal; custom license."
+      zh: "[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) 权重：2.8T/104B 激活，1M 上下文，原生多模态；定制许可证。"
+    - en: "[ERNIE-5.5-Flash-Base](https://ernie.baidu.com/release/ernie-5-5-flash-base/): pre-midtraining checkpoint, 280B/14B active, 33.5T tokens, Muon + FP8."
+      zh: "[ERNIE-5.5-Flash-Base](https://ernie.baidu.com/release/ernie-5-5-flash-base/)：中期训练前的 checkpoint，280B/14B 激活，33.5T token，Muon + FP8。"
+    - en: "[Ricursive Ripple-65B Preview](https://www.ricursive.com/ripple): 65B dense trained from scratch; TerminalBench 2.1 80.52; ~$32M and 1.4M RL rollouts."
+      zh: "[Ricursive Ripple-65B Preview](https://www.ricursive.com/ripple)：从零训练的 65B dense；TerminalBench 2.1 为 80.52；成本约 3200 万美元、140 万次 RL rollout。"
+    - en: "[OpenAI Linux bug pipeline](https://openai.com/index/a-thousand-fewer-paths-to-root/): reproduced 1,724 bugs and produced 948 working local privilege escalations for ~$1.2M in API cost."
+      zh: "[OpenAI Linux 挖洞流水线](https://openai.com/index/a-thousand-fewer-paths-to-root/)：复现 1,724 个漏洞，产出 948 个可用的本地提权利用，API 成本约 120 万美元。"
+    - en: "[Alpine OpenSSH password-auth bypass](https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/): affects no-PAM setups with password field *; upgrade sshd or disable password auth."
+      zh: "[Alpine OpenSSH 密码认证绕过](https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/)：影响无 PAM 且密码字段为 * 的配置；升级 sshd 或关闭密码认证。"
+
+- date: "2026-11-03"
+  items:
+    - en: "[Rohan Anil on decentralized training](https://x.com/_arohan_/status/2117286512417181813): delayed updates and averaging keep training going across poorly connected clusters ~9,000 miles apart."
+      zh: "[Rohan Anil 讲分散集群训练](https://x.com/_arohan_/status/2117286512417181813)：用延迟更新和延迟平均，在相隔约 9,000 英里、互联很差的集群间继续训练。"
+    - en: "[Ubuntu kernel CVE-2026-98432](https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432): CVSS 9.8, still unpatched on 22.04, 24.04 and 26.04 after nearly three weeks."
+      zh: "[Ubuntu 内核 CVE-2026-98432](https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432)：CVSS 9.8，22.04、24.04、26.04 近三周仍无官方补丁。"
+    - en: "[Anthropic IPO](https://x.com/i/trending/2117386316300087720): roadshow the week of Nov 9, Nasdaq listing targeted before Thanksgiving; Q3 revenue $17B."
+      zh: "[Anthropic IPO](https://x.com/i/trending/2117386316300087720)：11 月 9 日那周路演，目标感恩节前在 Nasdaq 上市；Q3 营收 170 亿美元。"
+    - en: "[Oracle raises $20B](https://x.com/i/trending/2117241746157666319): $10B equity plus $10B bonds, using its financing capacity through 2030; shares fell >5%."
+      zh: "[Oracle 融资 200 亿美元](https://x.com/i/trending/2117241746157666319)：100 亿股票加 100 亿债券，用掉到 2030 年的融资额度；股价跌超 5%。"
+
+- date: "2026-11-02"
+  items:
+    - en: "[DeepSeek super-agent prototype](https://github.com/deepseek-ai/dsh-superagent-prototype/): MIT research prototype with a router and parallel workers that watch GitHub and open PRs; labeled not product-grade."
+      zh: "[DeepSeek Super-agent 原型](https://github.com/deepseek-ai/dsh-superagent-prototype/)：MIT 研究原型，Router 加并行 Worker 盯 GitHub 并自主开 PR；官方称非产品级。"
+    - en: "[Platonic Representation + JEPA](https://arxiv.org/abs/2610.39302) (Balestriero & LeCun): frames cross-modal representation convergence as a theorem under JEPA."
+      zh: "[Platonic Representation + JEPA](https://arxiv.org/abs/2610.39302)（Balestriero & LeCun）：把跨模态表示收敛写成 JEPA 下的定理。"
+    - en: "[ChatGPT and Codex usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits): from December, Plus/Pro/Business quotas are shared across both by token."
+      zh: "[ChatGPT 与 Codex 用量](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)：12 月起 Plus/Pro/Business 额度在两者间按 token 共用。"
+    - en: "[Mathematics has changed. Let's act like it](https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/): Frank Calegari on how math should adapt evaluation, hiring and training after AI."
+      zh: "[Mathematics has changed. Let's act like it](https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/)：Frank Calegari 谈 AI 做数学后，社区如何调整评价、招聘与培养。"
+
+- date: "2026-11-01"
+  items:
+    - en: "[Prospero](https://nullprogram.com/blog/2026/10/31/): lightweight C++ local coding-agent harness for llama.cpp, sub-agents and MCP."
+      zh: "[Prospero](https://nullprogram.com/blog/2026/10/31/)：轻量 C++ 本地编程 agent 壳，接 llama.cpp、子 agent 和 MCP。"
+    - en: "[ChatGPT shared-link account takeover](https://www.parameter.ai/labs/we-found-a-gap-at-openai): a shared link could run JS in a logged-in session and read private chats; fixed as P1."
+      zh: "[ChatGPT 分享链接接管账号](https://www.parameter.ai/labs/we-found-a-gap-at-openai)：分享链接可在已登录会话中执行 JS 并读取私聊；OpenAI 已按 P1 修复。"
+    - en: "[GPT-5.6 Sol beats peaceful Factorio](https://ryanmadden.net/gpt-56-beats-factorio/): ~13.5 hours of autonomous play in Codex to launch a rocket."
+      zh: "[GPT-5.6 Sol 通关和平模式 Factorio](https://ryanmadden.net/gpt-56-beats-factorio/)：在 Codex 上自主玩约 13.5 小时并完成火箭发射。"
+    - en: "[Memdoor](https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve): a team of 5×Qwen3.8-27B matches or beats Fable 5 on LiveCodeBench Hard, communicating only via disk files."
+      zh: "[Memdoor](https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve)：5 个 Qwen3.8-27B 组成团队，只靠磁盘文件通信，在 LiveCodeBench Hard 上打平或超过 Fable 5。"
+    - en: "[Anthropic restricts uses that train larger models](https://x.com/jiahaoshao1/status/2116475922190922088): accounts helping train bigger models or competitors can be flagged and limited."
+      zh: "[Anthropic 限制用于训练更大模型的用法](https://x.com/jiahaoshao1/status/2116475922190922088)：协助训练更大模型或竞品的账号可能被标记并限权。"
