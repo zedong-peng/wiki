@@ -1,4 +1,12 @@
 # The Timeline page, timeline/ and zh/timeline/: newest first, short untitled entries by Zedong.
+- id: optimus-v3-demo-2026
+  date: "2026-12-31"
+  en: Optimus V3 demo.
+  zh: Optimus V3 演示。
+  quote: "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself."
+  url: https://x.com/Tesla/status/2138675713834365309
+  source: "@Tesla"
+
 - id: t3-code-wrapped-2026
   date: "2026-12-26"
   en: T3 Code Wrapped 2026.
