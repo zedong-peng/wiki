@@ -25,3 +25,11 @@
 .w-box { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 20px; margin: 0 0 32px; padding: 16px 0; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); font-family: var(--sans); font-size: var(--size-small); line-height: 1.54; letter-spacing: 0.01em; }
 .w-box dt { color: var(--muted); }
 .w-box dd { margin: 0; }
+.d-day { margin: 0 0 24px; }
+.d-day:first-child .d-date { margin-top: 0; }
+.d-date { margin: 0 0 6px; font-size: 1rem; font-weight: 600; }
+.d-date a { text-decoration: none; color: inherit; }
+.d-date a:hover { text-decoration: underline; }
+.prose .d-items { margin: 0; padding: 0 0 0 1.25em; }
+.prose .d-items li { margin: 0 0 4px; line-height: 1.5; }
+.prose .d-items li:last-child { margin-bottom: 0; }
