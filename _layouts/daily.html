@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+<header class="col page-head">
+  <div class="post-meta">
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a> &gt; {{ page.title }} · <a href="{{ '/daily/feed.xml' | relative_url }}">RSS</a></p>
+    {% include lang.html %}
+  </div>
+</header>
+<div class="col prose">
+  {% for day in site.data.daily %}
+  <section class="d-day" id="{{ day.date }}">
+    <h2 class="d-date"><a href="#{{ day.date }}">{{ day.date }}</a></h2>
+    <ul class="d-items">
+      {% for item in day.items %}
+      <li>{% if zh and item.zh %}{{ item.zh | markdownify | remove: '<p>' | remove: '</p>' }}{% elsif item.en %}{{ item.en | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
