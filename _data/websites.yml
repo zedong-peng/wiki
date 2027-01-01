@@ -29,6 +29,13 @@
       url: https://flow.kydo.sh/
       en: Who makes the AI chips, who owns them and who uses them, with the investments between the companies.
       zh: AI 芯片由谁造、归谁、给谁用，以及这些公司之间的投资关系。
+- en: Health
+  zh: 健康
+  sites:
+    - name: HowToLiveLonger
+      url: https://geekan.github.io/HowToLiveLonger/
+      en: A programmer's guide to longevity. Studies on food, movement, sleep and daily habits, each with who was studied, the finding and its source.
+      zh: 程序员延寿指南，整理饮食、运动、睡眠和日常习惯的研究，每条写明研究对象、结论和来源。
 - en: People
   zh: 人
   sites:
