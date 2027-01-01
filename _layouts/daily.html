@@ -10,14 +10,24 @@ layout: default
   </div>
 </header>
 <div class="col prose">
+  {{ content }}
   {% for day in site.data.daily %}
   <section class="d-day" id="{{ day.date }}">
     <h2 class="d-date"><a href="#{{ day.date }}">{{ day.date }}</a></h2>
+    {% if day.items %}
     <ul class="d-items">
       {% for item in day.items %}
       <li>{% if zh and item.zh %}{{ item.zh | markdownify | remove: '<p>' | remove: '</p>' }}{% elsif item.en %}{{ item.en | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}</li>
       {% endfor %}
     </ul>
+    {% endif %}
+    {% if day.articles %}
+    <ul class="d-articles">
+      {% for a in day.articles %}
+      <li><a href="{{ a.slug }}/">{% if zh and a.zh %}{{ a.zh }}{% else %}{{ a.en }}{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
   </section>
   {% endfor %}
 </div>

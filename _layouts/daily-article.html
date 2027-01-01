@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign zh = false %}{% if page.lang contains 'zh' %}{% assign zh = true %}{% endif %}
+{% if zh %}{% assign root = '/zh/' %}{% else %}{% assign root = '/' %}{% endif %}
+{% if page.math %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js" crossorigin="anonymous" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+{% endif %}
+<header class="col page-head">
+  <div class="post-meta">
+    <p class="eyebrow"><a href="{{ root | relative_url }}">Wiki</a> &gt; <a href="{{ root | append: 'daily/' | relative_url }}">{% if zh %}每日{% else %}Daily{% endif %}</a> &gt; {{ page.title }}</p>
+    {% include lang.html %}
+  </div>
+</header>
+<div class="col prose">
+  {{ content }}
+</div>
