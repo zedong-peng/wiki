@@ -11,6 +11,7 @@ permalink: /daily/feed.xml
   <updated>{% if site.data.daily.size > 0 %}{{ site.data.daily.first.date }}T00:00:00Z{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
   <author><name>Zedong Peng</name></author>
   {% for day in site.data.daily %}
+  {% if day.items %}
   <entry>
     <title>{{ day.date }}{% if day.items.size > 0 %} — {{ day.items.first.en | strip_html | strip_newlines | truncate: 80 | xml_escape }}{% endif %}</title>
     <link href="{{ '/daily/' | absolute_url }}#{{ day.date }}" rel="alternate" type="text/html"/>
@@ -18,5 +19,15 @@ permalink: /daily/feed.xml
     <updated>{{ day.date }}T00:00:00Z</updated>
     <content type="html">{% capture body %}<ul>{% for item in day.items %}<li>{{ item.en | markdownify }}</li>{% endfor %}</ul>{% endcapture %}{{ body | xml_escape }}</content>
   </entry>
+  {% endif %}
+  {% if day.articles %}{% for a in day.articles %}
+  <entry>
+    <title>{{ a.en | xml_escape }}</title>
+    <link href="{{ '/daily/' | append: a.slug | append: '/' | absolute_url }}" rel="alternate" type="text/html"/>
+    <id>{{ '/daily/' | append: a.slug | append: '/' | absolute_url }}</id>
+    <updated>{{ day.date }}T00:00:00Z</updated>
+    <content type="html">{{ a.en | xml_escape }}</content>
+  </entry>
+  {% endfor %}{% endif %}
   {% endfor %}
 </feed>
