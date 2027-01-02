@@ -1,4 +1,0 @@
----
-layout: timeline
-title: Timeline
----
