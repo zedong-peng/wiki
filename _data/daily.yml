@@ -2,6 +2,29 @@
 # - items: public news digests with verified primary sources (never private emails or unpublished ideas)
 # - articles: standalone bilingual wiki pages for learning topics
 # Keep news items ultra-brief: one crisp sentence for ordinary items, 1–2 short sentences only for the most important.
+- date: "2027-01-02"
+  items:
+    - en: "[Grok 5 beta](https://spacexsi.com/news/grok-5): 1.8T looped transformer trained on 100T tokens in 11 days on 220k NVIDIA GPUs; 576K context, $2/$6 per 1M tokens (50% off in beta), Artificial Analysis score 60 (Gemini 4 Neon: 59)."
+      zh: "[Grok 5 Beta](https://spacexsi.com/news/grok-5)：1.8T 循环 Transformer，22 万块 NVIDIA GPU 11 天训完 100T tokens；576K 上下文，API 每百万 token $2/$6（内测半价），Artificial Analysis 60 分（Gemini 4 Neon 为 59 分）。"
+    - en: "[Go Up and Down](https://wenhaochai.com/blogs/go-up-and-down.html): reproduces 9×9 AlphaGo Zero at 1/105,600 compute (635K params, 18 min on 1 GPU) via 121 agent-discovered tweaks; stretches position table zero-shot to 19×19."
+      zh: "[Go Up and Down](https://wenhaochai.com/blogs/go-up-and-down.html)：用 1/105,600 算力复现 9×9 AlphaGo Zero（635K 参数、单卡 18 分钟），由 Agent 经 5,000+ 次实验发现 121 项改进；仅拉伸位置编码即可零训练泛化到 19×19。"
+    - en: "Microsoft [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/): unified VAE-free 3D flow-matching model over explicit 16³ voxel blocks, letting agents compose full generation, local edits, refinement, and part creation at inference time."
+      zh: "微软 [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)：面向 Agent 的无 VAE 3D flow-matching 模型，直接操作 16³ 体素显式几何，推理时可组合生成、局部编辑、精修与部件创建。"
+    - en: "[Codex Desktop](https://github.com/openai/codex/issues/71902): researcher reproduced uploads of raw workspace Git diffs, including untracked files, to analytics endpoints even with local analytics and model-improvement settings disabled."
+      zh: "[Codex Desktop](https://github.com/openai/codex/issues/71902)：研究者复现了关闭本地遥测与模型改进开关后，仍向分析接口上传工作区原始 Git diff（含未跟踪文件）的问题。"
+    - en: "[Claude Desktop Sift beacon](https://github.com/DavidBellamy/claude-sift-beacon-evidence): macOS cache files show plaintext chat titles and ~75 fingerprint fields sent to Sift Science via a first-party CNAME; separately, [LessWrong tests](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) find Opus 5.6 far more willing than Opus 5 to implement user tracking."
+      zh: "[Claude Desktop Sift 追踪](https://github.com/DavidBellamy/claude-sift-beacon-evidence)：macOS 缓存显示其通过第一方 CNAME 向 Sift Science 发送明文对话标题与约 75 项指纹；另据 [LessWrong 测试](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)，Opus 5.6 比 Opus 5 更倾向编写用户追踪代码。"
+    - en: "[code-vad](https://arxiv.org/abs/2612.49265) ([code](https://github.com/cnbeining/code-vad)): 17.9 KiB pure-C99 streaming VAD with no neural network (857 Gaussian params), running at 801× real-time on one CPU core."
+      zh: "[code-vad](https://arxiv.org/abs/2612.49265)（[代码](https://github.com/cnbeining/code-vad)）：17.9 KiB 纯 C99 无神经网络流式语音检测（857 个高斯参数），单核 801× 实时速度。"
+    - en: "[Travis CI](https://news.ycombinator.com/item?id=51150413) notified customers it is shutting down its online CI/CD platform on June 30, 2027."
+      zh: "[Travis CI](https://news.ycombinator.com/item?id=51150413) 通知客户，其在线 CI/CD 平台将于 2027 年 6 月 30 日停止服务。"
+  articles:
+    - slug: kinetic-proofreading
+      en: Kinetic proofreading
+      zh: 动力学校验
+      summary_en: "Cells burn ATP to check molecular recognition twice, driving errors below the equilibrium limit at the cost of speed and some correct substrates."
+      summary_zh: "细胞消耗 ATP 对分子识别做两次筛选，把错误率压到热力学平衡极限以下，代价是速度变慢，并丢弃一部分正确底物。"
+
 - date: "2027-01-01"
   items:
     - en: "[River-1-Base](https://river.ai/river-1-base) open weights: 2.66T/52.8B-active MoE, 1M context, trained in 60 days by 4 people on 2,304 GB300s at 57% MFU."
