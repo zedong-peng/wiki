@@ -16,6 +16,12 @@ Andrej Karpathy 的 [autoresearch][karpathy-autoresearch-2026] 把同样的循�
 
 同样的循环也用在 [GPU kernel](../../infrastructure/agents-writing-kernels/) 和[机器人的奖励](../../robotics/#reward-design)上。
 
+## 用代码代替权重 {#heuristic-learning}
+
+翁家翌提出的[启发式学习][weng-learning-beyond-gradients-2026]（Heuristic Learning）沿用同样的循环，但不要神经网络：编程 agent 读奖励、日志和回放，直接改一段程序策略，不做梯度更新。用 Codex，基于规则的 Breakout 策略拿到满分 864，纯 Python 的 Ant 控制器超过 6000；在 57 个 Atari 游戏上，约一百万步环境交互时的人类归一化分数中位数高于同步数的 PPO 基线。这个比较没有算 agent 自己花的算力。Montezuma's Revenge 只靠一条 86 个宏动作的开环路线拿到分数，翁家翌也不认为纯代码能解决 ImageNet 这类感知任务。他把它当作持续学习的一条路：旧能力可以存成回归测试和回放，而不是存在权重里。
+
+2026 年 12 月，翁家翌[列出][weng-solved-jepa-2026]六个人用约 2 到 6 KB 的程序解决或基本解决了五个机器人操作 demo（按他自己的评测），并[提醒][weng-seed-overfit-2026]：如果不随机化初始位置、不划分训练集和测试集，agent 会对固定的随机种子过拟合。[HeurTS][heurts-2026] 把这个思路用在时间序列预测上：两个大模型写的程序不含训练出来的权重，取平均后在七个数据集上比十三个训练好的网络里最好的那个平方误差低 9.0%。作者也说明，大模型能背出公开数据集里的部分数值。
+
 ## AI 加速 AI 研究
 
 按 METR 的测量，Anthropic 在明确定义的任务上改进模型的速度约为以前的两倍，主要是因为 AI。训练中最重要的部分，AI 还不能自己做。

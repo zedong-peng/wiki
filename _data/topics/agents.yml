@@ -437,3 +437,32 @@
   year: 2025
   venue: "Anthropic (blog)"
   url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+- id: "weng-learning-beyond-gradients-2026"
+  title: "Learning Beyond Gradients"
+  aka: "Heuristic Learning"
+  authors: ["Jiayi Weng"]
+  year: 2026
+  venue: "Jiayi Weng (blog)"
+  kind: "blog"
+  url: "https://trinkle23897.github.io/learning-beyond-gradients/"
+  code: "https://github.com/Trinkle23897/learning-beyond-gradients"
+- id: "weng-solved-jepa-2026"
+  title: "Six people solved the five \"solved jepa\" demos with heuristic learning"
+  authors: ["Jiayi Weng"]
+  year: 2026
+  venue: "X"
+  url: "https://x.com/Trinkle23897/status/2138156935421755597"
+- id: "weng-seed-overfit-2026"
+  title: "Randomise seeds and split train and test, or Codex gives you slop"
+  authors: ["Jiayi Weng"]
+  year: 2026
+  venue: "X"
+  url: "https://x.com/Trinkle23897/status/2137818220208046514"
+- id: "heurts-2026"
+  title: "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense"
+  aka: "HeurTS"
+  authors: ["Du Yin", "Yue Tan", "Lindong Xie", "Jing Du", "Xiachong Lin", "Ruiyi Yang", "Wilson Wongso", "Toan Nguyen", "Xiaobao Song", "Hao Xue", "Flora Salim"]
+  year: 2026
+  venue: "arXiv"
+  url: "https://arxiv.org/abs/2612.50186"
+  code: "https://github.com/lixus7/HeurTS"
